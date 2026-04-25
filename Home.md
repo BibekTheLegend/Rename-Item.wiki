@@ -7,6 +7,8 @@ When you rename an item in an anvil, the resource pack detects the exact name an
 
 ![Demo](https://i.postimg.cc/QtpxzRQY/Rename-Item-Demo.gif)
 
+**💡 Tip: Use Ctrl + F to quickly search for an item.**
+
 | Item | Rename | Command |
 |------|--------|----------|
 | baked_potato | Golden Baked Potato | `/give @s minecraft:baked_potato[minecraft:custom_name="Golden Baked Potato"]` |
