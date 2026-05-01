@@ -1,4 +1,4 @@
-## ## Navigation
+## Navigation
 ## - [Golden Food](#golden-food)
 ## - [Pokeball](#pokeball)
 ## - [Heads](#heads)
