@@ -15,7 +15,7 @@ When you rename an item in an anvil, the resource pack detects the exact name an
 
 ---
 
-##💡 Tip: Use Ctrl + F to quickly search for an item.## Golden Food
+## 💡 Tip: Use Ctrl + F to quickly search for an item.## Golden Food
 <details>
   <summary>Click to view 23 items in Golden Food</summary>
 
