@@ -7,9 +7,6 @@ When you rename an item in an anvil, the resource pack detects the exact name an
 
 ![Demo](https://i.postimg.cc/QtpxzRQY/Rename-Item-Demo.gif)
 
-**💡 Tip: Use Ctrl + F to quickly search for an item.**
-# Minecraft Rename Reference
-
 ## Navigation
 - [Golden Food](#golden-food)
 - [Pokeball](#pokeball)
@@ -18,11 +15,11 @@ When you rename an item in an anvil, the resource pack detects the exact name an
 
 ---
 
-## Golden Food
+##💡 Tip: Use Ctrl + F to quickly search for an item.## Golden Food
 <details>
   <summary>Click to view 23 items in Golden Food</summary>
 
-| Item | Rename |
+| ━━━━━━━━ Item ━━━━━━━━ | ━━━━━━━━ Rename ━━━━━━━━ |
 | :--- | :--- |
 | baked_potato | Golden Baked Potato |
 | beetroot | Golden Beetroot |
@@ -54,7 +51,7 @@ When you rename an item in an anvil, the resource pack detects the exact name an
 <details>
   <summary>Click to view 50 items in Pokeball</summary>
 
-| Item | Rename |
+| ━━━━━━━━ Item ━━━━━━━━ | ━━━━━━━━ Rename ━━━━━━━━ |
 | :--- | :--- |
 | ender_pearl | Pokeball Ancient Great |
 | ender_pearl | Pokeball Ancient Poke |
@@ -113,7 +110,7 @@ When you rename an item in an anvil, the resource pack detects the exact name an
 <details>
   <summary>Click to view 1099 items in Heads</summary>
 
-| Item | Rename |
+| ━━━━━━━━ Item ━━━━━━━━ | ━━━━━━━━ Rename ━━━━━━━━ |
 | :--- | :--- |
 | carved_pumpkin | Head Abiu |
 | carved_pumpkin | Head Abiu Sliced |
@@ -1221,7 +1218,7 @@ When you rename an item in an anvil, the resource pack detects the exact name an
 <details>
   <summary>Click to view 23 items in Other</summary>
 
-| Item | Rename |
+| ━━━━━━━━ Item ━━━━━━━━ | ━━━━━━━━ Rename ━━━━━━━━ |
 | :--- | :--- |
 | diamond_axe | Emerald Axe |
 | diamond_axe | Ruby Axe |
@@ -1248,6 +1245,7 @@ When you rename an item in an anvil, the resource pack detects the exact name an
 | firework_rocket | Yellow Firework Rocket |
 
 </details>
+
 
 
 
