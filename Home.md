@@ -7,12 +7,12 @@ When you rename an item in an anvil, the resource pack detects the exact name an
 
 ![Demo](https://i.postimg.cc/QtpxzRQY/Rename-Item-Demo.gif)
 
-Item: **3821** total custom renames!
+Item: **4737** total custom renames!
 
 ## Navigation
 - [Golden Food](#golden-food) (23 items)
 - [Pokeball](#pokeball) (50 items)
-- [Heads](#heads) (3725 items)
+- [Heads](#heads) (4641 items)
 - [Other](#other) (23 items)
 
 ---
@@ -112,10 +112,14 @@ Item: **3821** total custom renames!
 
 ## Heads
 <details>
-  <summary>Click to view 3725 items in Heads</summary>
+  <summary>Click to view 4641 items in Heads</summary>
 
 | ━━━━━━━━ Item ━━━━━━━━ | ━━━━━━━━ Rename ━━━━━━━━ |
 | :--- | :--- |
+| carved_pumpkin | Head 10 Year Cake |
+| carved_pumpkin | Head 3 Musketeers Chocolate Bar |
+| carved_pumpkin | Head 7up |
+| carved_pumpkin | Head 8 Bit Burger |
 | carved_pumpkin | Head Abalone |
 | carved_pumpkin | Head Abiu |
 | carved_pumpkin | Head Abiu Sliced |
@@ -139,6 +143,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Acacia Sapling |
 | carved_pumpkin | Head Acacia Slabs |
 | carved_pumpkin | Head Acacia Wood |
+| carved_pumpkin | Head Acookiegod |
 | carved_pumpkin | Head Acorn |
 | carved_pumpkin | Head Acorn Squash |
 | carved_pumpkin | Head Active Trial Spawner |
@@ -148,6 +153,8 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Albino Bat |
 | carved_pumpkin | Head Albino Capybara |
 | carved_pumpkin | Head Albino Cat |
+| carved_pumpkin | Head Alex Meal |
+| carved_pumpkin | Head Alfajor |
 | carved_pumpkin | Head Algal Bricks |
 | carved_pumpkin | Head Algal Lamp |
 | carved_pumpkin | Head Alice |
@@ -157,9 +164,12 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Alien Fungi |
 | carved_pumpkin | Head Alien Grass |
 | carved_pumpkin | Head Alien Pug |
+| carved_pumpkin | Head Allergy Friendly Mixed Nuts |
 | carved_pumpkin | Head Alligator |
 | carved_pumpkin | Head Alliums |
 | carved_pumpkin | Head Almond |
+| carved_pumpkin | Head Almond Breeze Original Almond Milk |
+| carved_pumpkin | Head Almond Water Can |
 | carved_pumpkin | Head Aloe Vera Plant |
 | carved_pumpkin | Head Aluminum Block |
 | carved_pumpkin | Head Aluminum Ore |
@@ -169,7 +179,10 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Amber Block |
 | carved_pumpkin | Head Amber Gem |
 | carved_pumpkin | Head Amber Ore |
+| carved_pumpkin | Head Ambrosia |
 | carved_pumpkin | Head Ambrosium Ore |
+| carved_pumpkin | Head American Pie |
+| carved_pumpkin | Head Americano |
 | carved_pumpkin | Head Amethyst |
 | carved_pumpkin | Head Amethyst Block |
 | carved_pumpkin | Head Amethyst Fox |
@@ -178,37 +191,71 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Amethyst Ore |
 | carved_pumpkin | Head Amethyst Tower |
 | carved_pumpkin | Head Amy Rose |
+| carved_pumpkin | Head Anchovy Pizza |
 | carved_pumpkin | Head Ancient Debris |
 | carved_pumpkin | Head Ancient Debris Block |
 | carved_pumpkin | Head Ancient Fruit |
 | carved_pumpkin | Head Ancient Prismarine |
 | carved_pumpkin | Head Andesite |
 | carved_pumpkin | Head Andesite Bricks |
+| carved_pumpkin | Head Angel Food Cake |
+| carved_pumpkin | Head Angelfruit |
 | carved_pumpkin | Head Anglerfish |
 | carved_pumpkin | Head Angry Bee Queen |
+| carved_pumpkin | Head Anniversary Cake 15 Years Of Minecraft |
+| carved_pumpkin | Head Anniversary Cake 15 Years Of Minecraft Blue |
+| carved_pumpkin | Head Anniversary Cake 15 Years Of Minecraft Brown |
+| carved_pumpkin | Head Anniversary Cake 15 Years Of Minecraft Cyan |
+| carved_pumpkin | Head Anniversary Cake 15 Years Of Minecraft Green |
+| carved_pumpkin | Head Anniversary Cake 15 Years Of Minecraft Light Blue |
+| carved_pumpkin | Head Anniversary Cake 15 Years Of Minecraft Lime |
+| carved_pumpkin | Head Anniversary Cake 15 Years Of Minecraft Magenta |
+| carved_pumpkin | Head Anniversary Cake 15 Years Of Minecraft Orange |
+| carved_pumpkin | Head Anniversary Cake 15 Years Of Minecraft Pink |
+| carved_pumpkin | Head Anniversary Cake 15 Years Of Minecraft Purple |
+| carved_pumpkin | Head Anniversary Cake 15 Years Of Minecraft Red |
+| carved_pumpkin | Head Anniversary Cake 15 Years Of Minecraft Yellow |
 | carved_pumpkin | Head Annoyed Pumpkin |
 | carved_pumpkin | Head Ant |
 | carved_pumpkin | Head Anthracite Ore |
 | carved_pumpkin | Head Apalled Pumpkin |
 | carved_pumpkin | Head Aphmau |
 | carved_pumpkin | Head Apple |
+| carved_pumpkin | Head Apple Cake |
 | carved_pumpkin | Head Apple Golden |
 | carved_pumpkin | Head Apple Green |
+| carved_pumpkin | Head Apple Jacks |
+| carved_pumpkin | Head Apple Juice |
+| carved_pumpkin | Head Apple Juice Box |
+| carved_pumpkin | Head Apple Lattice Pie |
+| carved_pumpkin | Head Apple Pie |
+| carved_pumpkin | Head Apple Pie Slice |
 | carved_pumpkin | Head Apple Red |
 | carved_pumpkin | Head Apple Sideways |
+| carved_pumpkin | Head Apple Sidra |
 | carved_pumpkin | Head Apple Tree |
 | carved_pumpkin | Head Apricot |
 | carved_pumpkin | Head Apricote |
+| carved_pumpkin | Head Aquafina Purified Bottled Water |
 | carved_pumpkin | Head Aquamarine Block |
 | carved_pumpkin | Head Aquamarine Gem |
 | carved_pumpkin | Head Aquamarine Tower |
 | carved_pumpkin | Head Aquatic Wood Log |
+| carved_pumpkin | Head Arancina Italy |
+| carved_pumpkin | Head Arancino |
 | carved_pumpkin | Head Ardite Block |
+| carved_pumpkin | Head Aristocrat Bread |
+| carved_pumpkin | Head Aristocratic Bread |
 | carved_pumpkin | Head Aristocratic Dog |
 | carved_pumpkin | Head Aristocratic Fly |
 | carved_pumpkin | Head Aristocratic Pig |
+| carved_pumpkin | Head Arizona |
+| carved_pumpkin | Head Arm Hammer Pure Baking Soda |
 | carved_pumpkin | Head Armadillo |
 | carved_pumpkin | Head Armadillo Grayed |
+| carved_pumpkin | Head Arnold Whole Grains Whole Wheat Bread |
+| carved_pumpkin | Head Artificial Tiffin |
+| carved_pumpkin | Head Asexual Cake |
 | carved_pumpkin | Head Ash Block |
 | carved_pumpkin | Head Ash Wood |
 | carved_pumpkin | Head Ashen Wolf |
@@ -229,6 +276,8 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Avian Starbound |
 | carved_pumpkin | Head Avo Planks |
 | carved_pumpkin | Head Avocado |
+| carved_pumpkin | Head Aw Fries |
+| carved_pumpkin | Head Aw Root Beer |
 | carved_pumpkin | Head Awakened Draconium |
 | carved_pumpkin | Head Axolotl |
 | carved_pumpkin | Head Axolotl Bucket |
@@ -325,6 +374,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Baby Rabbit Toast |
 | carved_pumpkin | Head Baby Rabbit White |
 | carved_pumpkin | Head Baby Rabbit White Splotched |
+| carved_pumpkin | Head Baby Ruth Chocolate Bar |
 | carved_pumpkin | Head Baby Snow Fox |
 | carved_pumpkin | Head Baby Squid |
 | carved_pumpkin | Head Baby Trader Llama Brown |
@@ -342,24 +392,55 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Baby Wolf Striped |
 | carved_pumpkin | Head Baby Wolf Woods |
 | carved_pumpkin | Head Baby Yellow Sheep |
+| carved_pumpkin | Head Bacon Brown Sugar Muffin |
+| carved_pumpkin | Head Bacon Pizza |
+| carved_pumpkin | Head Bacon Soup |
+| carved_pumpkin | Head Bacon Soup Can |
+| carved_pumpkin | Head Bag Of Churros |
+| carved_pumpkin | Head Bag Of Flour |
+| carved_pumpkin | Head Bag Of Salt |
+| carved_pumpkin | Head Bag Of Semolina |
+| carved_pumpkin | Head Bag Of Sugar |
+| carved_pumpkin | Head Bagels In Display Box |
+| carved_pumpkin | Head Baguette |
+| carved_pumpkin | Head Baja Blast |
+| carved_pumpkin | Head Baked Beans |
+| carved_pumpkin | Head Baked Onions |
+| carved_pumpkin | Head Baked Potato |
+| carved_pumpkin | Head Baklava |
 | carved_pumpkin | Head Bald Eagle |
+| carved_pumpkin | Head Balsamic Vinegar |
 | carved_pumpkin | Head Bamboo |
 | carved_pumpkin | Head Bamboo Block |
 | carved_pumpkin | Head Bamboo Block Old Design |
+| carved_pumpkin | Head Bamboo Charcoal Cake |
+| carved_pumpkin | Head Bamboo Charcoal Cupcake |
 | carved_pumpkin | Head Bamboo Mosaic |
 | carved_pumpkin | Head Bamboo Mosaic Tessera |
 | carved_pumpkin | Head Bamboo Planks |
 | carved_pumpkin | Head Bamboo Sapling |
 | carved_pumpkin | Head Bamboo Wood |
 | carved_pumpkin | Head Banana Bunch |
+| carved_pumpkin | Head Banana Cake |
+| carved_pumpkin | Head Banana Chocoolate Cake Slice |
+| carved_pumpkin | Head Banana Cream Cake |
+| carved_pumpkin | Head Banana Cupcake |
+| carved_pumpkin | Head Banana Frappe |
+| carved_pumpkin | Head Banana Ice Cream Scoop |
+| carved_pumpkin | Head Banana Milkshake |
+| carved_pumpkin | Head Banana Nut Muffin |
 | carved_pumpkin | Head Banana Slug |
 | carved_pumpkin | Head Banana Squash |
 | carved_pumpkin | Head Bananas |
 | carved_pumpkin | Head Baphomet |
 | carved_pumpkin | Head Bara Bara No Mi |
 | carved_pumpkin | Head Barash Smeshariki |
+| carved_pumpkin | Head Barbecue Chips |
+| carved_pumpkin | Head Barbecue Grill |
+| carved_pumpkin | Head Barilla Pasta |
 | carved_pumpkin | Head Barley |
 | carved_pumpkin | Head Barnaby B Beagle |
+| carved_pumpkin | Head Barney |
 | carved_pumpkin | Head Barrier |
 | carved_pumpkin | Head Barrier Block |
 | carved_pumpkin | Head Basalt |
@@ -367,11 +448,19 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Basalt Sideways |
 | carved_pumpkin | Head Basalt Tile |
 | carved_pumpkin | Head Basic Bee |
+| carved_pumpkin | Head Basket With Bread Rolls |
+| carved_pumpkin | Head Basket With Glow Berries |
+| carved_pumpkin | Head Basket With Pumpkins |
 | carved_pumpkin | Head Bass |
 | carved_pumpkin | Head Bastet |
 | carved_pumpkin | Head Bat |
 | carved_pumpkin | Head Bat Grayed |
+| carved_pumpkin | Head Batman Lunch Box |
+| carved_pumpkin | Head Bbq Pringles |
 | carved_pumpkin | Head Beagle |
+| carved_pumpkin | Head Beans |
+| carved_pumpkin | Head Beans Can Golden |
+| carved_pumpkin | Head Beans Can Iron |
 | carved_pumpkin | Head Bear |
 | carved_pumpkin | Head Bear Bee |
 | carved_pumpkin | Head Bear Engineer |
@@ -391,29 +480,51 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Bee Lime |
 | carved_pumpkin | Head Bee Mushroom |
 | carved_pumpkin | Head Bee Warrior |
+| carved_pumpkin | Head Beef Jerky |
+| carved_pumpkin | Head Beef Steak |
 | carved_pumpkin | Head Beehive |
 | carved_pumpkin | Head Beehive Honey |
+| carved_pumpkin | Head Beehive On A Plate |
+| carved_pumpkin | Head Beer |
+| carved_pumpkin | Head Beer Bottle |
+| carved_pumpkin | Head Beer Mug |
 | carved_pumpkin | Head Beetle |
 | carved_pumpkin | Head Beetle King |
 | carved_pumpkin | Head Beetlejuice Boar |
 | carved_pumpkin | Head Beetroot |
 | carved_pumpkin | Head Beetroot Crops |
 | carved_pumpkin | Head Beetroot Sliced |
+| carved_pumpkin | Head Beetroot Soup |
 | carved_pumpkin | Head Bell Pepper |
+| carved_pumpkin | Head Bell Pepper Pizza |
 | carved_pumpkin | Head Bengal Cat |
+| carved_pumpkin | Head Bento Box |
+| carved_pumpkin | Head Bento Box Blue |
+| carved_pumpkin | Head Bepis |
+| carved_pumpkin | Head Berkoukes In Milk And Butter |
 | carved_pumpkin | Head Berry |
 | carved_pumpkin | Head Berry Blue |
 | carved_pumpkin | Head Berry Bush |
+| carved_pumpkin | Head Berry Cherry Limeade Buzzball |
 | carved_pumpkin | Head Berry Green |
 | carved_pumpkin | Head Berry Lemon |
 | carved_pumpkin | Head Berry Pink |
 | carved_pumpkin | Head Berry Purple |
 | carved_pumpkin | Head Berry Red |
 | carved_pumpkin | Head Berry White |
+| carved_pumpkin | Head Bertie Botts Every Flavour Beans |
+| carved_pumpkin | Head Betty Crocker Buttercream Frosting |
+| carved_pumpkin | Head Betty Crocker Chocolate Frosting |
+| carved_pumpkin | Head Betty Crocker Confetti Frosting |
+| carved_pumpkin | Head Betty Crocker Lemon Frosting |
+| carved_pumpkin | Head Betty Crocker Strawberry Frosting |
+| carved_pumpkin | Head Bibekthelegend |
 | carved_pumpkin | Head Big |
 | carved_pumpkin | Head Big Grin Pumpkin |
+| carved_pumpkin | Head Big Mac |
 | carved_pumpkin | Head Bilberry |
 | carved_pumpkin | Head Bingus |
+| carved_pumpkin | Head Bionic |
 | carved_pumpkin | Head Birch Bark |
 | carved_pumpkin | Head Birch Leaves |
 | carved_pumpkin | Head Birch Leaves Orange |
@@ -433,8 +544,35 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Bird Samurai |
 | carved_pumpkin | Head Bird Scientist |
 | carved_pumpkin | Head Bird Skull |
+| carved_pumpkin | Head Birthday Cake |
+| carved_pumpkin | Head Birthday Cake Black |
+| carved_pumpkin | Head Birthday Cake Blue |
+| carved_pumpkin | Head Birthday Cake Blue Candles |
+| carved_pumpkin | Head Birthday Cake Brown |
+| carved_pumpkin | Head Birthday Cake Cyan |
+| carved_pumpkin | Head Birthday Cake Gray |
+| carved_pumpkin | Head Birthday Cake Green |
+| carved_pumpkin | Head Birthday Cake Green Candles |
+| carved_pumpkin | Head Birthday Cake Ice Cream Scoop |
+| carved_pumpkin | Head Birthday Cake Light Blue |
+| carved_pumpkin | Head Birthday Cake Light Gray |
+| carved_pumpkin | Head Birthday Cake Lime |
+| carved_pumpkin | Head Birthday Cake Magenta |
+| carved_pumpkin | Head Birthday Cake Orange |
+| carved_pumpkin | Head Birthday Cake Pink |
+| carved_pumpkin | Head Birthday Cake Pink Candles |
+| carved_pumpkin | Head Birthday Cake Purple |
+| carved_pumpkin | Head Birthday Cake Purple Candles |
+| carved_pumpkin | Head Birthday Cake Red |
+| carved_pumpkin | Head Birthday Cake White |
+| carved_pumpkin | Head Birthday Cake Yellow |
+| carved_pumpkin | Head Biscuit |
+| carved_pumpkin | Head Biscuits |
+| carved_pumpkin | Head Bite Late Night |
 | carved_pumpkin | Head Black Apple |
 | carved_pumpkin | Head Black Butterfly Wings |
+| carved_pumpkin | Head Black Cake |
+| carved_pumpkin | Head Black Cake Slice |
 | carved_pumpkin | Head Black Cat |
 | carved_pumpkin | Head Black Collared Ashen Wolf |
 | carved_pumpkin | Head Black Collared Black Wolf |
@@ -447,8 +585,10 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Black Currant |
 | carved_pumpkin | Head Black Currants |
 | carved_pumpkin | Head Black Flower |
+| carved_pumpkin | Head Black Forest Cake |
 | carved_pumpkin | Head Black Grape |
 | carved_pumpkin | Head Black Hole Sheep |
+| carved_pumpkin | Head Black Ice Cream Sundae |
 | carved_pumpkin | Head Black Mushroom |
 | carved_pumpkin | Head Black Opal Dye |
 | carved_pumpkin | Head Black Pumpkin |
@@ -464,10 +604,17 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Black Wool |
 | carved_pumpkin | Head Blackberries |
 | carved_pumpkin | Head Blackberry |
+| carved_pumpkin | Head Blackberry Cake |
+| carved_pumpkin | Head Blackberry Cupcake Dark Denim |
+| carved_pumpkin | Head Blackberry Frap |
+| carved_pumpkin | Head Blackberry Ice Cream Scoop |
+| carved_pumpkin | Head Blackberry Lattice |
 | carved_pumpkin | Head Blackberry Leaf |
+| carved_pumpkin | Head Blackberry Muffin |
 | carved_pumpkin | Head Blackstone |
 | carved_pumpkin | Head Blackstone Bricks |
 | carved_pumpkin | Head Blaidd |
+| carved_pumpkin | Head Blair Beer |
 | carved_pumpkin | Head Blast Fungus |
 | carved_pumpkin | Head Blastberry |
 | carved_pumpkin | Head Blaze |
@@ -475,26 +622,31 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Blazewood |
 | carved_pumpkin | Head Block Blue |
 | carved_pumpkin | Head Block Green |
+| carved_pumpkin | Head Block Of Bamboo |
+| carved_pumpkin | Head Block Of Bamboo Old Design Sideways |
+| carved_pumpkin | Head Block Of Copper |
+| carved_pumpkin | Head Block Of Dried Kelp |
+| carved_pumpkin | Head Block Of Netherite |
+| carved_pumpkin | Head Block Of Raw Iron |
+| carved_pumpkin | Head Block Of Resin |
+| carved_pumpkin | Head Block Of Stripped Bamboo |
+| carved_pumpkin | Head Block Of Stripped Bamboo Sideways |
+| carved_pumpkin | Head Block Of Tofu |
 | carved_pumpkin | Head Block Purple |
 | carved_pumpkin | Head Block Red |
 | carved_pumpkin | Head Block White |
 | carved_pumpkin | Head Block Yellow |
-| carved_pumpkin | Head Block of Bamboo |
-| carved_pumpkin | Head Block of Bamboo Old Design Sideways |
-| carved_pumpkin | Head Block of Copper |
-| carved_pumpkin | Head Block of Dried Kelp |
-| carved_pumpkin | Head Block of Netherite |
-| carved_pumpkin | Head Block of Raw Iron |
-| carved_pumpkin | Head Block of Resin |
-| carved_pumpkin | Head Block of Stripped Bamboo |
-| carved_pumpkin | Head Block of Stripped Bamboo Sideways |
+| carved_pumpkin | Head Blondie Brownie |
+| carved_pumpkin | Head Blood Donut |
 | carved_pumpkin | Head Blood Flower |
 | carved_pumpkin | Head Blood Hawk |
 | carved_pumpkin | Head Blood Lime |
 | carved_pumpkin | Head Blood Orange |
 | carved_pumpkin | Head Blood Orange Sliced |
+| carved_pumpkin | Head Blood Potion |
 | carved_pumpkin | Head Blood Vines |
 | carved_pumpkin | Head Bloody Bird |
+| carved_pumpkin | Head Bloody Gingerbread Man |
 | carved_pumpkin | Head Bloody Pumpkin |
 | carved_pumpkin | Head Bloody Technoblade |
 | carved_pumpkin | Head Blooper |
@@ -507,6 +659,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Blossom Teal |
 | carved_pumpkin | Head Blossom Yellow |
 | carved_pumpkin | Head Blossoms |
+| carved_pumpkin | Head Blt Sandwich |
 | carved_pumpkin | Head Blue Amethyst |
 | carved_pumpkin | Head Blue Berry |
 | carved_pumpkin | Head Blue Bird |
@@ -514,8 +667,15 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Blue Brick |
 | carved_pumpkin | Head Blue Bricks |
 | carved_pumpkin | Head Blue Butterfly Wings |
+| carved_pumpkin | Head Blue Cake |
+| carved_pumpkin | Head Blue Candy |
 | carved_pumpkin | Head Blue Cat |
+| carved_pumpkin | Head Blue Cheese Goblin Omlette |
 | carved_pumpkin | Head Blue Cheetah |
+| carved_pumpkin | Head Blue Chocolate Cake |
+| carved_pumpkin | Head Blue Chocolate Cake Black |
+| carved_pumpkin | Head Blue Chocolate Cake Blue |
+| carved_pumpkin | Head Blue Chocolate Cupcake Blue |
 | carved_pumpkin | Head Blue Collared Ashen Wolf |
 | carved_pumpkin | Head Blue Collared Black Wolf |
 | carved_pumpkin | Head Blue Collared Chestnut Wolf |
@@ -526,15 +686,24 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Blue Collared Woods Wolf |
 | carved_pumpkin | Head Blue Corn |
 | carved_pumpkin | Head Blue Crystal Bee |
+| carved_pumpkin | Head Blue Cupcake |
+| carved_pumpkin | Head Blue Cupcake Black |
+| carved_pumpkin | Head Blue Cupcake Blue |
 | carved_pumpkin | Head Blue Dog |
+| carved_pumpkin | Head Blue Egg In Eggcup |
 | carved_pumpkin | Head Blue Fish |
 | carved_pumpkin | Head Blue Flower |
 | carved_pumpkin | Head Blue Fox |
+| carved_pumpkin | Head Blue Glazed Donut |
 | carved_pumpkin | Head Blue Glowstone |
+| carved_pumpkin | Head Blue Gummy Bear |
 | carved_pumpkin | Head Blue Hedgehog |
 | carved_pumpkin | Head Blue Honeycomb |
 | carved_pumpkin | Head Blue Hydrangea |
 | carved_pumpkin | Head Blue Ice |
+| carved_pumpkin | Head Blue Jam |
+| carved_pumpkin | Head Blue Marshmallow |
+| carved_pumpkin | Head Blue Moon Ice Cream Scoop |
 | carved_pumpkin | Head Blue Mooshroom |
 | carved_pumpkin | Head Blue Mushroom |
 | carved_pumpkin | Head Blue Mushroom Texcture |
@@ -544,15 +713,37 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Blue Planks |
 | carved_pumpkin | Head Blue Pumpkin |
 | carved_pumpkin | Head Blue Raspberry |
+| carved_pumpkin | Head Blue Raspberry Slushie |
 | carved_pumpkin | Head Blue Ringed Octopus |
 | carved_pumpkin | Head Blue Rose |
 | carved_pumpkin | Head Blue Sand |
 | carved_pumpkin | Head Blue Slime Block |
+| carved_pumpkin | Head Blue Slurpee |
 | carved_pumpkin | Head Blue Stained Glass |
 | carved_pumpkin | Head Blue Stonebrick |
 | carved_pumpkin | Head Blue Team Block |
+| carved_pumpkin | Head Blue Tortillas |
+| carved_pumpkin | Head Blue Vanilla Cake |
+| carved_pumpkin | Head Blue Vanilla Cake Black |
+| carved_pumpkin | Head Blue Vanilla Cake Blue |
+| carved_pumpkin | Head Blue Vanilla Cupcake Blue |
+| carved_pumpkin | Head Blue Waffles |
 | carved_pumpkin | Head Blue Wool |
 | carved_pumpkin | Head Blueberry |
+| carved_pumpkin | Head Blueberry Bubble Tea |
+| carved_pumpkin | Head Blueberry Cake |
+| carved_pumpkin | Head Blueberry Cake Slice |
+| carved_pumpkin | Head Blueberry Frap |
+| carved_pumpkin | Head Blueberry Frappe |
+| carved_pumpkin | Head Blueberry Ice Cream Scoop |
+| carved_pumpkin | Head Blueberry Juice Box |
+| carved_pumpkin | Head Blueberry Lemonade |
+| carved_pumpkin | Head Blueberry Milkshake |
+| carved_pumpkin | Head Blueberry Muffin |
+| carved_pumpkin | Head Blueberry Pancakes |
+| carved_pumpkin | Head Blueberry Pie |
+| carved_pumpkin | Head Blueberry Shortcake |
+| carved_pumpkin | Head Blueberry Shortcake Blue |
 | carved_pumpkin | Head Bluejay |
 | carved_pumpkin | Head Bluestar |
 | carved_pumpkin | Head Bluestone Block |
@@ -563,26 +754,88 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Blushing Pumpkin |
 | carved_pumpkin | Head Boar |
 | carved_pumpkin | Head Boar King |
+| carved_pumpkin | Head Boars Head American Cheese |
 | carved_pumpkin | Head Bob |
+| carved_pumpkin | Head Boba Bubble Tea |
 | carved_pumpkin | Head Boba Fett |
+| carved_pumpkin | Head Boiled Blue Egg In Eggcup |
+| carved_pumpkin | Head Boiled Brown Egg In Eggcup |
+| carved_pumpkin | Head Boiled Egg |
+| carved_pumpkin | Head Boiled Egg In Eggcup |
 | carved_pumpkin | Head Bomb Flower |
+| carved_pumpkin | Head Bomu Bomu No Mi |
 | carved_pumpkin | Head Bone Block |
 | carved_pumpkin | Head Bone Block Sideways |
 | carved_pumpkin | Head Bone Piranha Plant |
 | carved_pumpkin | Head Bone Piranha Plant Facing Up |
+| carved_pumpkin | Head Bonk Atomic Punch |
+| carved_pumpkin | Head Bonnie Bites |
 | carved_pumpkin | Head Bonsai Wood Log |
 | carved_pumpkin | Head Boomerang Flower |
 | carved_pumpkin | Head Border Block |
 | carved_pumpkin | Head Border Wall |
 | carved_pumpkin | Head Borneo Elephant |
+| carved_pumpkin | Head Borscht |
 | carved_pumpkin | Head Bossk |
+| carved_pumpkin | Head Boston Cream Pie |
+| carved_pumpkin | Head Bottle Of Butterbeer |
+| carved_pumpkin | Head Bottle Of Champagne |
+| carved_pumpkin | Head Bottle Of Honey |
+| carved_pumpkin | Head Bottle Of Tequila |
+| carved_pumpkin | Head Bottle Of Water |
+| carved_pumpkin | Head Bottle Of Whiskey |
+| carved_pumpkin | Head Bottle Of Wine |
+| carved_pumpkin | Head Bottles |
+| carved_pumpkin | Head Bottles Of Wine |
 | carved_pumpkin | Head Boulder |
 | carved_pumpkin | Head Bouquet |
+| carved_pumpkin | Head Bowl Christmas Edition Salad |
+| carved_pumpkin | Head Bowl Of Cereal |
+| carved_pumpkin | Head Bowl Of Hummus |
+| carved_pumpkin | Head Bowl Of Lemon Soup |
+| carved_pumpkin | Head Bowl Of Noodles |
+| carved_pumpkin | Head Bowl Of Pancake Batter |
+| carved_pumpkin | Head Bowl Of Pasta |
+| carved_pumpkin | Head Bowl Of Pasta With Tomato Sauce |
+| carved_pumpkin | Head Bowl Of Rice Balls |
+| carved_pumpkin | Head Bowl Of Salad And Radish |
+| carved_pumpkin | Head Bowl Of Salad And Tomato |
+| carved_pumpkin | Head Bowl Of Salad Tomato And Radish |
+| carved_pumpkin | Head Bowl Of Shakshuka |
+| carved_pumpkin | Head Bowl Of Soup |
+| carved_pumpkin | Head Bowl Of Stew |
+| carved_pumpkin | Head Bowl Of Takoyaki |
+| carved_pumpkin | Head Bowl Of Tomato And Radish |
+| carved_pumpkin | Head Bowl With Soup |
+| carved_pumpkin | Head Box Of Chocolate Closed |
+| carved_pumpkin | Head Box Of Chocolate Open |
 | carved_pumpkin | Head Boykisser |
+| carved_pumpkin | Head Brachs Candy Corn |
+| carved_pumpkin | Head Brachs Mellowcreme Pumpkins |
 | carved_pumpkin | Head Brain |
 | carved_pumpkin | Head Brain Coral |
 | carved_pumpkin | Head Brain Coral Dead |
+| carved_pumpkin | Head Brain On A Plate |
+| carved_pumpkin | Head Bran Muffin |
+| carved_pumpkin | Head Bread |
+| carved_pumpkin | Head Bread Blue |
+| carved_pumpkin | Head Bread Bun |
+| carved_pumpkin | Head Bread In A Basket |
+| carved_pumpkin | Head Bread Mixed With Black Sesame |
+| carved_pumpkin | Head Bread Mixed With Blueberry |
+| carved_pumpkin | Head Bread Mixed With Chocolate |
+| carved_pumpkin | Head Bread Mixed With Matcha |
+| carved_pumpkin | Head Bread Mixed With Orange |
+| carved_pumpkin | Head Bread Mixed With Strawberry |
+| carved_pumpkin | Head Bread Monster |
+| carved_pumpkin | Head Bread Monster Body |
+| carved_pumpkin | Head Bread Of The Dead |
+| carved_pumpkin | Head Bread On A Plate |
+| carved_pumpkin | Head Bread Roll |
+| carved_pumpkin | Head Bread With Holly |
+| carved_pumpkin | Head Bread With Sunglasses |
 | carved_pumpkin | Head Breadfruit |
+| carved_pumpkin | Head Breakfast Meal |
 | carved_pumpkin | Head Brian Griffin |
 | carved_pumpkin | Head Brick |
 | carved_pumpkin | Head Brick Block |
@@ -590,6 +843,9 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Brick Bordure |
 | carved_pumpkin | Head Bricks |
 | carved_pumpkin | Head Broccoli |
+| carved_pumpkin | Head Broken Blue Egg |
+| carved_pumpkin | Head Broken Brown Egg |
+| carved_pumpkin | Head Broken Egg |
 | carved_pumpkin | Head Bronze Block |
 | carved_pumpkin | Head Brown Axolotl |
 | carved_pumpkin | Head Brown Butterfly Wings |
@@ -603,6 +859,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Brown Collared Woods Wolf |
 | carved_pumpkin | Head Brown Cow |
 | carved_pumpkin | Head Brown Doge |
+| carved_pumpkin | Head Brown Egg In Eggcup |
 | carved_pumpkin | Head Brown Mooshroom |
 | carved_pumpkin | Head Brown Mushroom |
 | carved_pumpkin | Head Brown Mushroom Block |
@@ -612,6 +869,8 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Brown Rabbit |
 | carved_pumpkin | Head Brown Stained Glass |
 | carved_pumpkin | Head Brown Wool |
+| carved_pumpkin | Head Brownie |
+| carved_pumpkin | Head Brownie Oreo |
 | carved_pumpkin | Head Brownstone |
 | carved_pumpkin | Head Brownstone Tile |
 | carved_pumpkin | Head Brushed Suspicious Gravel |
@@ -620,15 +879,33 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Bubble |
 | carved_pumpkin | Head Bubble Coral |
 | carved_pumpkin | Head Bubble Coral Dead |
+| carved_pumpkin | Head Bubble Tea |
+| carved_pumpkin | Head Bubble Yum Original |
+| carved_pumpkin | Head Bubblegum Blue |
+| carved_pumpkin | Head Bubblegum Green |
+| carved_pumpkin | Head Bubblegum Ice Cream Scoop |
+| carved_pumpkin | Head Bubblegum Orange |
+| carved_pumpkin | Head Bubblegum Purple |
+| carved_pumpkin | Head Bubblegum Red |
+| carved_pumpkin | Head Bubblegum Yellow |
+| carved_pumpkin | Head Bubbly Pop Soda Can |
+| carved_pumpkin | Head Buccaneer Bounty |
+| carved_pumpkin | Head Bucket Of Milk With Berries |
+| carved_pumpkin | Head Bucket Of Slop |
 | carved_pumpkin | Head Buckeye |
+| carved_pumpkin | Head Bud Light |
 | carved_pumpkin | Head Budding Amethyst |
 | carved_pumpkin | Head Budding Amethyst Block |
+| carved_pumpkin | Head Buddy Fruits Apple Sauce Pouch |
 | carved_pumpkin | Head Budgie Blue |
+| carved_pumpkin | Head Buffalo Ranch Pringles |
 | carved_pumpkin | Head Builder Bear |
 | carved_pumpkin | Head Builder Bee |
 | carved_pumpkin | Head Bull |
 | carved_pumpkin | Head Bulrush |
-| carved_pumpkin | Head Bunch of Jungle Logs |
+| carved_pumpkin | Head Bunch Of Chives |
+| carved_pumpkin | Head Bunch Of Jungle Logs |
+| carved_pumpkin | Head Bundaberg Ginger Brew |
 | carved_pumpkin | Head Bundle Cut Tulips Black |
 | carved_pumpkin | Head Bundle Cut Tulips Blue |
 | carved_pumpkin | Head Bundle Cut Tulips Light Blue |
@@ -639,8 +916,18 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Bundle Cut Tulips Red |
 | carved_pumpkin | Head Bundle Cut Tulips White |
 | carved_pumpkin | Head Bundle Cut Tulips Yellow |
+| carved_pumpkin | Head Bundle Of Asparagus |
+| carved_pumpkin | Head Bundle Of Leeks |
+| carved_pumpkin | Head Bunny Bread White |
+| carved_pumpkin | Head Bunny Cupcake |
+| carved_pumpkin | Head Bunny Ice Cream Cake |
+| carved_pumpkin | Head Bunny Vanilla Layer Cake |
 | carved_pumpkin | Head Bunzo Bunny |
 | carved_pumpkin | Head Buoyant Bee |
+| carved_pumpkin | Head Burger |
+| carved_pumpkin | Head Burger On A Plate |
+| carved_pumpkin | Head Burger On Plate |
+| carved_pumpkin | Head Burgie |
 | carved_pumpkin | Head Burgundy Rose |
 | carved_pumpkin | Head Burning Fruit |
 | carved_pumpkin | Head Burning Healthy Fruit |
@@ -659,6 +946,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Burning Hedgehog Selenium |
 | carved_pumpkin | Head Burning Hedgehog Strontium |
 | carved_pumpkin | Head Burning Netherrack |
+| carved_pumpkin | Head Burnt Stuffed Bell Pepper |
 | carved_pumpkin | Head Burst Blueberry |
 | carved_pumpkin | Head Bush |
 | carved_pumpkin | Head Bush Elephant |
@@ -670,9 +958,21 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Bush With Purple Flowers |
 | carved_pumpkin | Head Bush With Red Flowers |
 | carved_pumpkin | Head Bush With Yellow Flowers |
+| carved_pumpkin | Head Butter |
+| carved_pumpkin | Head Butter Cake |
+| carved_pumpkin | Head Butter For One |
+| carved_pumpkin | Head Butter Pecan Ice Cream Scoop |
 | carved_pumpkin | Head Butter Squid |
+| carved_pumpkin | Head Buttercream Chocolate Cupcake Purple |
+| carved_pumpkin | Head Buttercream Cupcake |
+| carved_pumpkin | Head Buttered Popcorn |
+| carved_pumpkin | Head Butterfinger Candy Bar |
 | carved_pumpkin | Head Butterfly Pea |
+| carved_pumpkin | Head Butterfly Pea Flower Bubble Tea |
 | carved_pumpkin | Head Butternut Squash |
+| carved_pumpkin | Head Butterscotch Candy |
+| carved_pumpkin | Head Butterscotch Ice Cream Scoop |
+| carved_pumpkin | Head Butterscotch Pudding Cup |
 | carved_pumpkin | Head Cabbage |
 | carved_pumpkin | Head Cabbage Red |
 | carved_pumpkin | Head Cabbage White |
@@ -684,7 +984,44 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Cactus Monster |
 | carved_pumpkin | Head Cactus With Bandana |
 | carved_pumpkin | Head Cactus With Cactus Flower |
+| carved_pumpkin | Head Cadbury Milk Chocolate |
+| carved_pumpkin | Head Cake |
+| carved_pumpkin | Head Cake Bear |
+| carved_pumpkin | Head Cake Brown |
+| carved_pumpkin | Head Cake Cat |
+| carved_pumpkin | Head Cake Clock |
+| carved_pumpkin | Head Cake Cyan |
+| carved_pumpkin | Head Cake Frosting |
+| carved_pumpkin | Head Cake Grass Block |
+| carved_pumpkin | Head Cake Green |
+| carved_pumpkin | Head Cake Green Blue Candles |
+| carved_pumpkin | Head Cake Halloween |
+| carved_pumpkin | Head Cake In Glass |
+| carved_pumpkin | Head Cake Light Blue |
+| carved_pumpkin | Head Cake Light Gray |
+| carved_pumpkin | Head Cake Mint |
 | carved_pumpkin | Head Cake Moth |
+| carved_pumpkin | Head Cake On A Plate |
+| carved_pumpkin | Head Cake On Plate |
+| carved_pumpkin | Head Cake On Wood Board |
+| carved_pumpkin | Head Cake Pink |
+| carved_pumpkin | Head Cake Purple |
+| carved_pumpkin | Head Cake Red |
+| carved_pumpkin | Head Cake Reverse |
+| carved_pumpkin | Head Cake Robot |
+| carved_pumpkin | Head Cake Slice |
+| carved_pumpkin | Head Cake Slice Blueberry |
+| carved_pumpkin | Head Cake Slice Lemon |
+| carved_pumpkin | Head Cake Slice Lime |
+| carved_pumpkin | Head Cake Slice Matcha |
+| carved_pumpkin | Head Cake Slice Of The Century |
+| carved_pumpkin | Head Cake Slice Red Velvet |
+| carved_pumpkin | Head Cake Slice Strawberry |
+| carved_pumpkin | Head Cake Snail Day |
+| carved_pumpkin | Head Cake Snail Night |
+| carved_pumpkin | Head Cake White |
+| carved_pumpkin | Head Cake With Holly |
+| carved_pumpkin | Head Cake Yellow |
 | carved_pumpkin | Head Calamansi |
 | carved_pumpkin | Head Calcite |
 | carved_pumpkin | Head Calcite Bricks |
@@ -693,26 +1030,135 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Calendula Bush |
 | carved_pumpkin | Head Calibrated Sculk Sensor |
 | carved_pumpkin | Head Calico Cat |
+| carved_pumpkin | Head California Sushi Roll |
+| carved_pumpkin | Head Calpis |
 | carved_pumpkin | Head Camel |
 | carved_pumpkin | Head Camel Grayed |
 | carved_pumpkin | Head Camel Husk |
+| carved_pumpkin | Head Camman18 |
+| carved_pumpkin | Head Can |
+| carved_pumpkin | Head Can Blue |
+| carved_pumpkin | Head Can Green |
+| carved_pumpkin | Head Can Light Blue |
+| carved_pumpkin | Head Can Of Black Beans |
+| carved_pumpkin | Head Can Of Black Eyed Peas |
+| carved_pumpkin | Head Can Of Chili Beans |
+| carved_pumpkin | Head Can Of Chili Seed |
+| carved_pumpkin | Head Can Of Collard Greens |
+| carved_pumpkin | Head Can Of Crystal Pepsi |
+| carved_pumpkin | Head Can Of Cut Green Beans |
+| carved_pumpkin | Head Can Of Dark Red Kidney Beans |
+| carved_pumpkin | Head Can Of Diced Tomatoes |
+| carved_pumpkin | Head Can Of Golden Whole Kernel Corn |
+| carved_pumpkin | Head Can Of Great Northern Beans |
+| carved_pumpkin | Head Can Of Green Lima Beans |
+| carved_pumpkin | Head Can Of Leaf Spinach |
+| carved_pumpkin | Head Can Of Light Red Kidney Beans |
+| carved_pumpkin | Head Can Of Lima Beans |
+| carved_pumpkin | Head Can Of Navy Beans |
+| carved_pumpkin | Head Can Of Nesquik |
+| carved_pumpkin | Head Can Of Pear Halves |
+| carved_pumpkin | Head Can Of Pinapple Chunks |
+| carved_pumpkin | Head Can Of Pink Beans |
+| carved_pumpkin | Head Can Of Pinto Beans |
+| carved_pumpkin | Head Can Of Red Beans |
+| carved_pumpkin | Head Can Of Sliced Beets |
+| carved_pumpkin | Head Can Of Sliced Carrots |
+| carved_pumpkin | Head Can Of Sliced Mango |
+| carved_pumpkin | Head Can Of Sliced Peaches |
+| carved_pumpkin | Head Can Of Sliced Squash |
+| carved_pumpkin | Head Can Of Soup |
+| carved_pumpkin | Head Can Of Sweet Peas |
+| carved_pumpkin | Head Can Of V Meat |
+| carved_pumpkin | Head Can Of White Kidney Beans |
+| carved_pumpkin | Head Can Orange |
+| carved_pumpkin | Head Can Purple |
+| carved_pumpkin | Head Can Red |
+| carved_pumpkin | Head Can Yellow |
 | carved_pumpkin | Head Canary Melon |
+| carved_pumpkin | Head Candied Yams |
+| carved_pumpkin | Head Candy |
+| carved_pumpkin | Head Candy Bowl Black |
+| carved_pumpkin | Head Candy Bowl Glass |
+| carved_pumpkin | Head Candy Bowl Pumpkin |
+| carved_pumpkin | Head Candy Bowl White |
+| carved_pumpkin | Head Candy Box |
+| carved_pumpkin | Head Candy Cane |
+| carved_pumpkin | Head Candy Cane Bee |
+| carved_pumpkin | Head Candy Cane Blue |
+| carved_pumpkin | Head Candy Cane Green |
+| carved_pumpkin | Head Candy Cane Jar |
+| carved_pumpkin | Head Candy Cane Orange |
+| carved_pumpkin | Head Candy Cane Pink |
+| carved_pumpkin | Head Candy Cane Purple |
+| carved_pumpkin | Head Candy Cane Sundae |
+| carved_pumpkin | Head Candy Cane White |
+| carved_pumpkin | Head Candy Cane Yellow |
 | carved_pumpkin | Head Candy Cat |
+| carved_pumpkin | Head Candy Cookie |
+| carved_pumpkin | Head Candy Corn |
+| carved_pumpkin | Head Candy Drink |
+| carved_pumpkin | Head Candy Drink Sideways |
+| carved_pumpkin | Head Candy Jar |
+| carved_pumpkin | Head Candy Machine Mms |
+| carved_pumpkin | Head Candy Machine Mms Blue |
+| carved_pumpkin | Head Candy Machine Mms Green |
+| carved_pumpkin | Head Candy Machine Mms Orange |
+| carved_pumpkin | Head Candy Machine Mms Pink |
+| carved_pumpkin | Head Candy Machine Mms Purple |
+| carved_pumpkin | Head Candy Machine Mms Yellow |
+| carved_pumpkin | Head Candy Machine Popcorn |
+| carved_pumpkin | Head Candy Machine Reeses Pieces |
+| carved_pumpkin | Head Candy Machine Reeses Pieces Blue |
+| carved_pumpkin | Head Candy Machine Reeses Pieces Green |
+| carved_pumpkin | Head Candy Machine Reeses Pieces Orange |
+| carved_pumpkin | Head Candy Machine Reeses Pieces Pink |
+| carved_pumpkin | Head Candy Machine Reeses Pieces Purple |
+| carved_pumpkin | Head Candy Machine Reeses Pieces Yellow |
 | carved_pumpkin | Head Candy Pumpkin |
+| carved_pumpkin | Head Candy Straws Bowl |
+| carved_pumpkin | Head Candycomb |
 | carved_pumpkin | Head Cannabis Nugget |
+| carved_pumpkin | Head Canned Cranberry Sauce |
+| carved_pumpkin | Head Canned Drink |
 | carved_pumpkin | Head Cantaloupe Melon |
 | carved_pumpkin | Head Cantaloupe Melon Sliced |
 | carved_pumpkin | Head Cao Tinh |
+| carved_pumpkin | Head Capn Crunch |
+| carved_pumpkin | Head Capn Crunchs Crunch Berries |
 | carved_pumpkin | Head Captain Penguin |
 | carved_pumpkin | Head Captain Phasma |
+| carved_pumpkin | Head Captainsparklez |
 | carved_pumpkin | Head Capybara |
 | carved_pumpkin | Head Car |
 | carved_pumpkin | Head Caracal |
+| carved_pumpkin | Head Caramel Apple Gold |
+| carved_pumpkin | Head Caramel Apple Green |
+| carved_pumpkin | Head Caramel Apple Red |
+| carved_pumpkin | Head Caramel Frap With Chocolate |
+| carved_pumpkin | Head Caramel Ice Cream Scoop |
+| carved_pumpkin | Head Caramel Latte |
+| carved_pumpkin | Head Caramel Macchiato |
+| carved_pumpkin | Head Caramel Milkshake |
+| carved_pumpkin | Head Caramel Popcorn |
+| carved_pumpkin | Head Caramel Ribbon Crunch |
+| carved_pumpkin | Head Caramel Ribbon Crunch Frap |
+| carved_pumpkin | Head Caramel Sundae Swirl |
+| carved_pumpkin | Head Caramel Syrup |
 | carved_pumpkin | Head Carbonado |
 | carved_pumpkin | Head Carnelian Block |
 | carved_pumpkin | Head Carnival Squash |
 | carved_pumpkin | Head Carolina Reaper Chili |
 | carved_pumpkin | Head Carpenter Bee |
+| carved_pumpkin | Head Carrot |
+| carved_pumpkin | Head Carrot Cake |
+| carved_pumpkin | Head Carrot Cake Reverse |
+| carved_pumpkin | Head Carrot Cake Slice |
+| carved_pumpkin | Head Carrot Cupcake Green |
+| carved_pumpkin | Head Carrot Cupcake Orange |
+| carved_pumpkin | Head Carrot Muffin |
+| carved_pumpkin | Head Carrot Sundae |
+| carved_pumpkin | Head Carrotdrop Candy |
 | carved_pumpkin | Head Carrots |
 | carved_pumpkin | Head Carved Melon |
 | carved_pumpkin | Head Carved Pumpkin |
@@ -733,28 +1179,75 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Cat Pumpkin |
 | carved_pumpkin | Head Catfish |
 | carved_pumpkin | Head Catnap |
+| carved_pumpkin | Head Cauldron With Tomato Soup |
 | carved_pumpkin | Head Cauliflower |
 | carved_pumpkin | Head Caution Block |
 | carved_pumpkin | Head Celeste Strawberry |
+| carved_pumpkin | Head Cereal Box Cheerios |
+| carved_pumpkin | Head Cereal Box Corn Flakes |
+| carved_pumpkin | Head Cereal Box Raisin Bran |
+| carved_pumpkin | Head Cereal Box Special K |
 | carved_pumpkin | Head Certes Quartz Block |
 | carved_pumpkin | Head Certus Quartz Chiseled Block |
+| carved_pumpkin | Head Chad |
+| carved_pumpkin | Head Challah |
 | carved_pumpkin | Head Chameleon |
 | carved_pumpkin | Head Chamomile |
 | carved_pumpkin | Head Charcoal |
 | carved_pumpkin | Head Charcoal Block |
 | carved_pumpkin | Head Charged Abyssaline Bricks |
+| carved_pumpkin | Head Cheddar Cheese Pringles |
+| carved_pumpkin | Head Cheddar Sour Cream Pringles |
 | carved_pumpkin | Head Cheep Cheep |
+| carved_pumpkin | Head Cheese |
+| carved_pumpkin | Head Cheese Burger |
+| carved_pumpkin | Head Cheese Cauliflower |
+| carved_pumpkin | Head Cheese Pizza |
+| carved_pumpkin | Head Cheese Popcorn |
+| carved_pumpkin | Head Cheese Puff |
+| carved_pumpkin | Head Cheese Wheel |
+| carved_pumpkin | Head Cheesebite |
+| carved_pumpkin | Head Cheeseburger |
+| carved_pumpkin | Head Cheeseburger Seedless |
+| carved_pumpkin | Head Cheesecake |
+| carved_pumpkin | Head Cheesecake Mixed Berry |
+| carved_pumpkin | Head Cheesecake Strawberry |
 | carved_pumpkin | Head Cheetah |
+| carved_pumpkin | Head Cheeto Puffs |
+| carved_pumpkin | Head Cheetos Crunchy |
+| carved_pumpkin | Head Cheetos Crunchy Cheddar Jalapeno |
+| carved_pumpkin | Head Cheetos Crunchy Flamin Hot |
+| carved_pumpkin | Head Cheetos Crunchy Flamin Hot Limon |
+| carved_pumpkin | Head Cheetos Mexican Street Corn |
+| carved_pumpkin | Head Cheez It Cheddar Jack |
+| carved_pumpkin | Head Cheez It Four Cheese |
+| carved_pumpkin | Head Cheez It Original |
+| carved_pumpkin | Head Cheez It Pepper Jack |
+| carved_pumpkin | Head Cheez It White Cheddar |
+| carved_pumpkin | Head Chef Boyardee Beef Lasagna |
+| carved_pumpkin | Head Chef Boyardee Beef Ravioli In Tomato Sauce |
+| carved_pumpkin | Head Chef Boyardee Beefaroni |
+| carved_pumpkin | Head Chemical Burger |
 | carved_pumpkin | Head Cherry |
 | carved_pumpkin | Head Cherry Blossom |
 | carved_pumpkin | Head Cherry Blossom Seed |
 | carved_pumpkin | Head Cherry Blossom Tree |
 | carved_pumpkin | Head Cherry Blossoms |
+| carved_pumpkin | Head Cherry Cake |
+| carved_pumpkin | Head Cherry Cupcake Burgundy Pink |
+| carved_pumpkin | Head Cherry Drink |
+| carved_pumpkin | Head Cherry Drink Sideways |
+| carved_pumpkin | Head Cherry Ice Cream |
+| carved_pumpkin | Head Cherry Ice Cream Scoop |
 | carved_pumpkin | Head Cherry Leaves |
 | carved_pumpkin | Head Cherry Leaves Pink |
+| carved_pumpkin | Head Cherry Lemonade |
 | carved_pumpkin | Head Cherry Log |
 | carved_pumpkin | Head Cherry Log Rounded |
+| carved_pumpkin | Head Cherry Milkshake |
+| carved_pumpkin | Head Cherry Muffin |
 | carved_pumpkin | Head Cherry Planks |
+| carved_pumpkin | Head Cherry Slushie |
 | carved_pumpkin | Head Cherry Wood |
 | carved_pumpkin | Head Cherry Wood Log |
 | carved_pumpkin | Head Chestnut |
@@ -763,23 +1256,45 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Chestnut Wolf Angry |
 | carved_pumpkin | Head Chesto Berry |
 | carved_pumpkin | Head Chewbacca |
+| carved_pumpkin | Head Chewy Treat |
+| carved_pumpkin | Head Chex Mix Muddy Buddies |
+| carved_pumpkin | Head Chex Mix Traditional |
 | carved_pumpkin | Head Chibi Pumpkin |
+| carved_pumpkin | Head Chica Chug |
+| carved_pumpkin | Head Chica Of The Sea |
 | carved_pumpkin | Head Chick |
 | carved_pumpkin | Head Chick Black |
 | carved_pumpkin | Head Chick Blue |
 | carved_pumpkin | Head Chick Pink |
 | carved_pumpkin | Head Chicken |
+| carved_pumpkin | Head Chicken Cake |
 | carved_pumpkin | Head Chicken Cold |
 | carved_pumpkin | Head Chicken Cold Grayed |
+| carved_pumpkin | Head Chicken Fries |
 | carved_pumpkin | Head Chicken Grayed |
+| carved_pumpkin | Head Chicken Nugget |
+| carved_pumpkin | Head Chicken Nuggets |
+| carved_pumpkin | Head Chicken Nuggets Box |
+| carved_pumpkin | Head Chicken On A Plate |
+| carved_pumpkin | Head Chicken Shawarma |
 | carved_pumpkin | Head Chicken Temperate |
+| carved_pumpkin | Head Chicken Tenders |
+| carved_pumpkin | Head Chicken Teriyaki Sub |
 | carved_pumpkin | Head Chicken Warm |
 | carved_pumpkin | Head Chicken Warm Grayed |
+| carved_pumpkin | Head Chicken Wings |
 | carved_pumpkin | Head Chicken With Mushrooms |
 | carved_pumpkin | Head Chili |
+| carved_pumpkin | Head Chili Chocolate Cake |
+| carved_pumpkin | Head Chili Mango Buzzball |
 | carved_pumpkin | Head Chill Guy |
+| carved_pumpkin | Head Chinese Dim Sum |
 | carved_pumpkin | Head Chipmunk |
 | carved_pumpkin | Head Chipotle Chili |
+| carved_pumpkin | Head Chips Ahoy Chocolate Chip Cookies Chewy |
+| carved_pumpkin | Head Chips Ahoy Chocolate Chip Cookies Chunky |
+| carved_pumpkin | Head Chips Ahoy Chocolate Chip Cookies Original |
+| carved_pumpkin | Head Chips Ahoy Chocolate Chip Cookies Original Thins |
 | carved_pumpkin | Head Chiseled Basalt Tiles |
 | carved_pumpkin | Head Chiseled Calcite |
 | carved_pumpkin | Head Chiseled Cinnabar |
@@ -808,8 +1323,73 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Chiselled Algal Bricks |
 | carved_pumpkin | Head Chiselled Copper |
 | carved_pumpkin | Head Chlorophyte Brick |
+| carved_pumpkin | Head Chobani Non Fat Vanilla Greek Yogurt |
+| carved_pumpkin | Head Choc Tease Buzzball |
 | carved_pumpkin | Head Chocoberry |
 | carved_pumpkin | Head Chocobo |
+| carved_pumpkin | Head Chocoflan |
+| carved_pumpkin | Head Chocolate |
+| carved_pumpkin | Head Chocolate Ball |
+| carved_pumpkin | Head Chocolate Blueberry Cake Slice |
+| carved_pumpkin | Head Chocolate Bread |
+| carved_pumpkin | Head Chocolate Bunny |
+| carved_pumpkin | Head Chocolate Buttercream Cupcake Purple |
+| carved_pumpkin | Head Chocolate Cake |
+| carved_pumpkin | Head Chocolate Cake Slice |
+| carved_pumpkin | Head Chocolate Candy Corn |
+| carved_pumpkin | Head Chocolate Chick |
+| carved_pumpkin | Head Chocolate Chip Cookie |
+| carved_pumpkin | Head Chocolate Chip Ice Cream |
+| carved_pumpkin | Head Chocolate Chip Muffin |
+| carved_pumpkin | Head Chocolate Covered Cherry |
+| carved_pumpkin | Head Chocolate Cream Cake Slice |
+| carved_pumpkin | Head Chocolate Cupcake |
+| carved_pumpkin | Head Chocolate Cupcake Blue |
+| carved_pumpkin | Head Chocolate Cupcake Green |
+| carved_pumpkin | Head Chocolate Cupcake Orange |
+| carved_pumpkin | Head Chocolate Cupcake Pink |
+| carved_pumpkin | Head Chocolate Cupcake Purple |
+| carved_pumpkin | Head Chocolate Cupcake Red |
+| carved_pumpkin | Head Chocolate Cupcake Yellow |
+| carved_pumpkin | Head Chocolate Donut |
+| carved_pumpkin | Head Chocolate Donut Oreo |
+| carved_pumpkin | Head Chocolate Donut Pink |
+| carved_pumpkin | Head Chocolate Donut White |
+| carved_pumpkin | Head Chocolate Drizzled Donut White |
+| carved_pumpkin | Head Chocolate Egg |
+| carved_pumpkin | Head Chocolate Eyeball Unwrapped Blue |
+| carved_pumpkin | Head Chocolate Eyeball Unwrapped Green |
+| carved_pumpkin | Head Chocolate Eyeball Unwrapped Purple |
+| carved_pumpkin | Head Chocolate Eyeball Unwrapped Red |
+| carved_pumpkin | Head Chocolate Eyeball Unwrapped Yellow |
+| carved_pumpkin | Head Chocolate Eyeball Wrapped Blue |
+| carved_pumpkin | Head Chocolate Eyeball Wrapped Green |
+| carved_pumpkin | Head Chocolate Eyeball Wrapped Purple |
+| carved_pumpkin | Head Chocolate Eyeball Wrapped Red |
+| carved_pumpkin | Head Chocolate Eyeball Wrapped Yellow |
+| carved_pumpkin | Head Chocolate Frappe |
+| carved_pumpkin | Head Chocolate Frog Box |
+| carved_pumpkin | Head Chocolate Furby |
+| carved_pumpkin | Head Chocolate Glazed Donut |
+| carved_pumpkin | Head Chocolate Heart |
+| carved_pumpkin | Head Chocolate Heart Unwrapped |
+| carved_pumpkin | Head Chocolate Ice Cream Scoop |
+| carved_pumpkin | Head Chocolate In A Pumpkin |
+| carved_pumpkin | Head Chocolate Milkshake |
+| carved_pumpkin | Head Chocolate Muffin |
+| carved_pumpkin | Head Chocolate Muffin Reverse |
+| carved_pumpkin | Head Chocolate Pancakes |
+| carved_pumpkin | Head Chocolate Popcorn |
+| carved_pumpkin | Head Chocolate Pumpkin |
+| carved_pumpkin | Head Chocolate Pumpkin Unwrapped |
+| carved_pumpkin | Head Chocolate Pumpkin Wrapped |
+| carved_pumpkin | Head Chocolate Skull |
+| carved_pumpkin | Head Chocolate Strawberry |
+| carved_pumpkin | Head Chocolate Strawberry Cake Slice |
+| carved_pumpkin | Head Chocolate Syrup |
+| carved_pumpkin | Head Chocolate Truffle |
+| carved_pumpkin | Head Chocolate Truffle With Sprinkes |
+| carved_pumpkin | Head Chocolate Waffle Cone |
 | carved_pumpkin | Head Chokeberry |
 | carved_pumpkin | Head Chomper |
 | carved_pumpkin | Head Chorus Flower |
@@ -817,24 +1397,34 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Chorus Flower Growing |
 | carved_pumpkin | Head Chorus Fruit |
 | carved_pumpkin | Head Chorus Plant |
+| carved_pumpkin | Head Chorus Soup |
 | carved_pumpkin | Head Chorus Stem |
 | carved_pumpkin | Head Christmas Bear |
 | carved_pumpkin | Head Christmas Cactus |
+| carved_pumpkin | Head Christmas Cake |
 | carved_pumpkin | Head Christmas Donkey Kong |
 | carved_pumpkin | Head Christmas Fox |
 | carved_pumpkin | Head Christmas Frog |
 | carved_pumpkin | Head Christmas Gray Parrot |
+| carved_pumpkin | Head Christmas Ham |
 | carved_pumpkin | Head Christmas Llama |
 | carved_pumpkin | Head Christmas Parrot |
+| carved_pumpkin | Head Christmas Pudding |
 | carved_pumpkin | Head Christmas Pumpkin |
 | carved_pumpkin | Head Christmas Sloth |
 | carved_pumpkin | Head Christmas Tree |
 | carved_pumpkin | Head Christmas Tree Wybel |
 | carved_pumpkin | Head Christmas Wumpus |
+| carved_pumpkin | Head Chrysanthemum Tea |
 | carved_pumpkin | Head Chuck E Cheese |
+| carved_pumpkin | Head Chug Splash |
 | carved_pumpkin | Head Cindershade |
 | carved_pumpkin | Head Cinnabar |
 | carved_pumpkin | Head Cinnabar Bricks |
+| carved_pumpkin | Head Cinnamon Muffin |
+| carved_pumpkin | Head Cinnamon Roll |
+| carved_pumpkin | Head Cinnamon Toast Crunch |
+| carved_pumpkin | Head Circus Peanuts |
 | carved_pumpkin | Head Citrine Ore |
 | carved_pumpkin | Head Citrine Tower |
 | carved_pumpkin | Head Citron |
@@ -852,6 +1442,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Clown Fox |
 | carved_pumpkin | Head Clown Porcupine |
 | carved_pumpkin | Head Clown Turtle |
+| carved_pumpkin | Head Clownpierce |
 | carved_pumpkin | Head Coal |
 | carved_pumpkin | Head Coal Block |
 | carved_pumpkin | Head Coal Ore |
@@ -868,6 +1459,10 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Cobblestone Green |
 | carved_pumpkin | Head Cobblestone Purple |
 | carved_pumpkin | Head Cobblestone Slabs |
+| carved_pumpkin | Head Coca Cola |
+| carved_pumpkin | Head Coca Cola Can Bottom |
+| carved_pumpkin | Head Coca Cola Can Top |
+| carved_pumpkin | Head Coca Cola Zero |
 | carved_pumpkin | Head Cockatiel White |
 | carved_pumpkin | Head Cockatoo White |
 | carved_pumpkin | Head Cockroach |
@@ -875,23 +1470,46 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Cocoa Bean Age 0 |
 | carved_pumpkin | Head Cocoa Bean Age 1 |
 | carved_pumpkin | Head Cocoa Bean Age 2 |
+| carved_pumpkin | Head Cocoa Bean Glitched |
+| carved_pumpkin | Head Cocoa Pebbles |
 | carved_pumpkin | Head Cocoa Pod |
 | carved_pumpkin | Head Cocoa Pod Stage 1 |
 | carved_pumpkin | Head Cocoa Pod Stage 2 |
 | carved_pumpkin | Head Cocoa Pod Stage 3 |
+| carved_pumpkin | Head Cocoa Puffs |
 | carved_pumpkin | Head Cocona Fruit |
 | carved_pumpkin | Head Coconut |
 | carved_pumpkin | Head Coconut Brown |
+| carved_pumpkin | Head Coconut Bubble Tea |
+| carved_pumpkin | Head Coconut Cake |
+| carved_pumpkin | Head Coconut Cupcake |
+| carved_pumpkin | Head Coconut Drink |
+| carved_pumpkin | Head Coconut Drink Green |
+| carved_pumpkin | Head Coconut Drink Red |
+| carved_pumpkin | Head Coconut Drink White |
 | carved_pumpkin | Head Coconut Green |
+| carved_pumpkin | Head Coconut Ice Cream Scoop |
+| carved_pumpkin | Head Coconut Juice |
+| carved_pumpkin | Head Coconut Water |
 | carved_pumpkin | Head Coconut Young |
 | carved_pumpkin | Head Cod Bucket |
 | carved_pumpkin | Head Cod Grayed |
 | carved_pumpkin | Head Cod King |
+| carved_pumpkin | Head Coffee |
+| carved_pumpkin | Head Coffee Bubble Tea |
+| carved_pumpkin | Head Coffee Cup |
+| carved_pumpkin | Head Coffee Ice Cream Scoop |
+| carved_pumpkin | Head Coffee In Blue Mug |
+| carved_pumpkin | Head Coffee Muffin |
+| carved_pumpkin | Head Coffee Mug |
+| carved_pumpkin | Head Cola |
+| carved_pumpkin | Head Cola Cup |
 | carved_pumpkin | Head Collared Black Cat Red |
 | carved_pumpkin | Head Compact Cobblestone |
 | carved_pumpkin | Head Compacted Moonflower |
 | carved_pumpkin | Head Compacted Sunflower |
 | carved_pumpkin | Head Compacted Wild Rose |
+| carved_pumpkin | Head Complete Breakfast |
 | carved_pumpkin | Head Compressed Ash |
 | carved_pumpkin | Head Compressed Cobblestone |
 | carved_pumpkin | Head Compressed Dirt |
@@ -934,8 +1552,36 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Concrete Yellow |
 | carved_pumpkin | Head Condensed Fermento |
 | carved_pumpkin | Head Condensed Helianthus |
+| carved_pumpkin | Head Condensed Milk |
+| carved_pumpkin | Head Cone |
+| carved_pumpkin | Head Confetti Cake Blue |
+| carved_pumpkin | Head Confetti Cake Chocolate |
+| carved_pumpkin | Head Confetti Cake Pink |
 | carved_pumpkin | Head Consecrated Soil |
+| carved_pumpkin | Head Cooked Acorn Squash |
+| carved_pumpkin | Head Cooked Chicken |
 | carved_pumpkin | Head Cooked Coffee Seed |
+| carved_pumpkin | Head Cooked Fish |
+| carved_pumpkin | Head Cooked Spinach |
+| carved_pumpkin | Head Cookie |
+| carved_pumpkin | Head Cookie Box |
+| carved_pumpkin | Head Cookie Cake |
+| carved_pumpkin | Head Cookie Crisp |
+| carved_pumpkin | Head Cookie Crumble Frap |
+| carved_pumpkin | Head Cookie Donkey Kong |
+| carved_pumpkin | Head Cookie Dough |
+| carved_pumpkin | Head Cookie Dough Ice Cream Scoop |
+| carved_pumpkin | Head Cookie Ice Cream |
+| carved_pumpkin | Head Cookie In A Bowl |
+| carved_pumpkin | Head Cookie Jar |
+| carved_pumpkin | Head Cookie Monster Cake |
+| carved_pumpkin | Head Cookie Sandwich Chocolate Chip |
+| carved_pumpkin | Head Cookie Sandwich Oreo |
+| carved_pumpkin | Head Cookie Stack |
+| carved_pumpkin | Head Cookies And Cream Sundae |
+| carved_pumpkin | Head Cookies And Creme Ice Cream Scoop |
+| carved_pumpkin | Head Cookpot |
+| carved_pumpkin | Head Cookpot Of Stew |
 | carved_pumpkin | Head Cool Pumpkin |
 | carved_pumpkin | Head Cool Sunflower |
 | carved_pumpkin | Head Copper Block |
@@ -950,8 +1596,13 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Copper Squid |
 | carved_pumpkin | Head Coral Zombie Nautilus |
 | carved_pumpkin | Head Corn |
+| carved_pumpkin | Head Corn Cob |
+| carved_pumpkin | Head Corn Tart |
 | carved_pumpkin | Head Corn With Huitlacoche |
+| carved_pumpkin | Head Corned Beef Cabbage And Carrots |
 | carved_pumpkin | Head Cornflowers |
+| carved_pumpkin | Head Cornucopia |
+| carved_pumpkin | Head Cornucopia Pumpkins |
 | carved_pumpkin | Head Corrugated Metal |
 | carved_pumpkin | Head Corrupt Hyena |
 | carved_pumpkin | Head Corrupt Technoblade |
@@ -959,8 +1610,17 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Cosmos Bloom |
 | carved_pumpkin | Head Cotton |
 | carved_pumpkin | Head Cotton Berry |
+| carved_pumpkin | Head Cotton Candy |
+| carved_pumpkin | Head Cotton Candy Bag Blue |
+| carved_pumpkin | Head Cotton Candy Bag Green |
+| carved_pumpkin | Head Cotton Candy Bag Multi |
+| carved_pumpkin | Head Cotton Candy Bag Pink |
+| carved_pumpkin | Head Cotton Candy Bag Pink And Blue |
+| carved_pumpkin | Head Cotton Candy Bag Yellow |
 | carved_pumpkin | Head Cotton Candy Grapes |
+| carved_pumpkin | Head Cotton Candy Ice Cream Scoop |
 | carved_pumpkin | Head Courage |
+| carved_pumpkin | Head Courgette Bundle |
 | carved_pumpkin | Head Court Magician Sorcerer |
 | carved_pumpkin | Head Cow |
 | carved_pumpkin | Head Cow Cold |
@@ -974,8 +1634,10 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Coyote |
 | carved_pumpkin | Head Crab |
 | carved_pumpkin | Head Crab Gray |
+| carved_pumpkin | Head Crab Stick |
 | carved_pumpkin | Head Cracked Deepslate Bricks |
 | carved_pumpkin | Head Cracked Deepslate Tiles |
+| carved_pumpkin | Head Cracked Flesh |
 | carved_pumpkin | Head Cracked Nether Bricks |
 | carved_pumpkin | Head Cracked Olivestone Bricks |
 | carved_pumpkin | Head Cracked Olivestone Tile |
@@ -987,12 +1649,19 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Cracked Stone Bricks |
 | carved_pumpkin | Head Crafting Table |
 | carved_pumpkin | Head Craftok Halloween Pumpkin |
+| carved_pumpkin | Head Cran Blaster Buzzball |
 | carved_pumpkin | Head Cranberry |
+| carved_pumpkin | Head Cranberry Juice |
+| carved_pumpkin | Head Cranberry Muffin |
+| carved_pumpkin | Head Cranberry Sauce |
+| carved_pumpkin | Head Cranberry Sauce Christmas Edi |
+| carved_pumpkin | Head Cranberry Sprite |
 | carved_pumpkin | Head Crawlipede |
 | carved_pumpkin | Head Crazy Banana |
 | carved_pumpkin | Head Crazy Duck |
 | carved_pumpkin | Head Crazy Fish |
 | carved_pumpkin | Head Crazy Frog |
+| carved_pumpkin | Head Crazy Hamburger |
 | carved_pumpkin | Head Crazy Pumpkin |
 | carved_pumpkin | Head Crazy Rat |
 | carved_pumpkin | Head Creaking Axolotl |
@@ -1002,10 +1671,20 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Creaking Turtle |
 | carved_pumpkin | Head Creaking Wolf Pilot |
 | carved_pumpkin | Head Cream |
+| carved_pumpkin | Head Cream Cake Slice |
+| carved_pumpkin | Head Cream Puff |
 | carved_pumpkin | Head Creambloom |
+| carved_pumpkin | Head Creamy Cup Pink |
+| carved_pumpkin | Head Creamy Pumpkin Soup In Pumpkin Diagonal |
+| carved_pumpkin | Head Creamy Pumpkin Soup In Pumpkin Swirl |
+| carved_pumpkin | Head Creeper Cake |
+| carved_pumpkin | Head Creeper Cake Gray |
+| carved_pumpkin | Head Creeper Cake Red |
+| carved_pumpkin | Head Creeper Cake Yellow |
 | carved_pumpkin | Head Creeper Jack Olantern |
 | carved_pumpkin | Head Creeper Ore |
 | carved_pumpkin | Head Creeper Pumpkin |
+| carved_pumpkin | Head Crepes |
 | carved_pumpkin | Head Crimsand Block |
 | carved_pumpkin | Head Crimsandstone Block |
 | carved_pumpkin | Head Crimson Cow |
@@ -1026,10 +1705,13 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Crimstone Block |
 | carved_pumpkin | Head Crimtane Brick |
 | carved_pumpkin | Head Crimtane Ore |
+| carved_pumpkin | Head Crispy Bass |
 | carved_pumpkin | Head Crocodile |
+| carved_pumpkin | Head Croissant |
 | carved_pumpkin | Head Cropie |
 | carved_pumpkin | Head Crow |
 | carved_pumpkin | Head Crow Skull |
+| carved_pumpkin | Head Crunch Chocolate Bar |
 | carved_pumpkin | Head Crying Obsidian |
 | carved_pumpkin | Head Crystal |
 | carved_pumpkin | Head Crystal Ball |
@@ -1042,8 +1724,23 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Crystalized Enderite |
 | carved_pumpkin | Head Cucumber |
 | carved_pumpkin | Head Cucumber Cut |
+| carved_pumpkin | Head Cup |
+| carved_pumpkin | Head Cup Of Milk |
+| carved_pumpkin | Head Cup Of Soda |
+| carved_pumpkin | Head Cup Of Soda Green |
+| carved_pumpkin | Head Cup Of Soda Light Blue |
+| carved_pumpkin | Head Cup Of Soda Orange |
+| carved_pumpkin | Head Cup Of Soda Purple |
+| carved_pumpkin | Head Cup Of Soda Red |
+| carved_pumpkin | Head Cup Of Soda Yellow |
+| carved_pumpkin | Head Cup Of Tea |
+| carved_pumpkin | Head Cup Of Water |
+| carved_pumpkin | Head Cup Of Water Spilled |
+| carved_pumpkin | Head Cupcake |
+| carved_pumpkin | Head Curly Fries |
 | carved_pumpkin | Head Currant Blue |
 | carved_pumpkin | Head Currant Red |
+| carved_pumpkin | Head Curry Cup |
 | carved_pumpkin | Head Cursed Sheep |
 | carved_pumpkin | Head Cut Copper |
 | carved_pumpkin | Head Cut Copper Slabs |
@@ -1051,6 +1748,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Cut Red Sandstone |
 | carved_pumpkin | Head Cut Sandstone |
 | carved_pumpkin | Head Cute Bee |
+| carved_pumpkin | Head Cute Bread |
 | carved_pumpkin | Head Cyan Butterfly Wings |
 | carved_pumpkin | Head Cyan Collared Ashen Wolf |
 | carved_pumpkin | Head Cyan Collared Black Wolf |
@@ -1070,8 +1768,13 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Cyborg Penguin |
 | carved_pumpkin | Head Cyborg Pumpkin |
 | carved_pumpkin | Head Daiden |
+| carved_pumpkin | Head Dalgona Cookie Circle |
+| carved_pumpkin | Head Dalgona Cookie Star |
+| carved_pumpkin | Head Dalgona Cookie Triangle |
+| carved_pumpkin | Head Dalgona Cookie Umbrella |
 | carved_pumpkin | Head Dandelion |
 | carved_pumpkin | Head Dandelions |
+| carved_pumpkin | Head Dantdm |
 | carved_pumpkin | Head Dark Dog |
 | carved_pumpkin | Head Dark Moth |
 | carved_pumpkin | Head Dark Oak Bark |
@@ -1097,7 +1800,9 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Dark Tiger |
 | carved_pumpkin | Head Darth Maul |
 | carved_pumpkin | Head Darth Vader |
+| carved_pumpkin | Head Dash Food |
 | carved_pumpkin | Head Date |
+| carved_pumpkin | Head Daytrip Gummies |
 | carved_pumpkin | Head Dead Bush |
 | carved_pumpkin | Head Dead Doge |
 | carved_pumpkin | Head Dead Duck |
@@ -1156,6 +1861,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Detective Frog |
 | carved_pumpkin | Head Devil Melon |
 | carved_pumpkin | Head Devil Melon Sliced |
+| carved_pumpkin | Head Devilish Delight |
 | carved_pumpkin | Head Devourer |
 | carved_pumpkin | Head Devourer Roots |
 | carved_pumpkin | Head Diamond |
@@ -1163,6 +1869,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Diamond Block Alpha |
 | carved_pumpkin | Head Diamond Cactus |
 | carved_pumpkin | Head Diamond Carrots |
+| carved_pumpkin | Head Diamond Frosting |
 | carved_pumpkin | Head Diamond Gem |
 | carved_pumpkin | Head Diamond Gem Lock |
 | carved_pumpkin | Head Diamond Minion Ix |
@@ -1185,12 +1892,17 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Dirtpath Block |
 | carved_pumpkin | Head Dirty Cobblestone |
 | carved_pumpkin | Head Dirty Fingernails |
+| carved_pumpkin | Head Disappointment Chips |
 | carved_pumpkin | Head Disordered Stone Tiles |
 | carved_pumpkin | Head Diver Axolotl |
+| carved_pumpkin | Head Djmm Techno Cooler |
+| carved_pumpkin | Head Dner Kebab |
 | carved_pumpkin | Head Do Not Eat Shroom |
 | carved_pumpkin | Head Doberman |
 | carved_pumpkin | Head Dodo |
+| carved_pumpkin | Head Doenjang Jjigae |
 | carved_pumpkin | Head Dog |
+| carved_pumpkin | Head Dog Cupcake |
 | carved_pumpkin | Head Dog King |
 | carved_pumpkin | Head Dog With 3d Glasses |
 | carved_pumpkin | Head Dog With Ball |
@@ -1204,20 +1916,61 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Dolan Duck |
 | carved_pumpkin | Head Dolphin |
 | carved_pumpkin | Head Dolphin Grayed |
+| carved_pumpkin | Head Domino Premium Cane Powdered Sugar |
+| carved_pumpkin | Head Domino Pure Cane Dark Brown Sugar |
+| carved_pumpkin | Head Domino Pure Cane Granulated Sugar |
+| carved_pumpkin | Head Domino Pure Cane Light Brown Sugar |
+| carved_pumpkin | Head Dominostein |
 | carved_pumpkin | Head Donald Duck |
+| carved_pumpkin | Head Donald Ducks Lunch Box |
 | carved_pumpkin | Head Donkey |
 | carved_pumpkin | Head Donkey Grayed |
+| carved_pumpkin | Head Donut |
+| carved_pumpkin | Head Donut Blue |
+| carved_pumpkin | Head Donut Cat |
+| carved_pumpkin | Head Donut Chocolate |
+| carved_pumpkin | Head Donut Doge |
+| carved_pumpkin | Head Donut Dragon |
+| carved_pumpkin | Head Donut Groudon |
+| carved_pumpkin | Head Donut Kyogre |
+| carved_pumpkin | Head Donut Matcha |
+| carved_pumpkin | Head Donut Mewtwo |
+| carved_pumpkin | Head Donut Pikachu |
+| carved_pumpkin | Head Donut Pink |
+| carved_pumpkin | Head Donut Purple |
+| carved_pumpkin | Head Donut White |
+| carved_pumpkin | Head Dorayaki |
+| carved_pumpkin | Head Doritos |
+| carved_pumpkin | Head Doritos Cool Ranch |
+| carved_pumpkin | Head Doritos Nacho Cheese |
+| carved_pumpkin | Head Doritos Spicy Nacho |
+| carved_pumpkin | Head Doritos Spicy Sweet Chili |
+| carved_pumpkin | Head Doritos Zesty Cheese |
+| carved_pumpkin | Head Double Cheese Burger |
 | carved_pumpkin | Head Double Cherry |
+| carved_pumpkin | Head Double Chocolate Ice Cream Scoop |
 | carved_pumpkin | Head Double Smooth Stone Slab |
+| carved_pumpkin | Head Dough Fruit Blox Fruits |
+| carved_pumpkin | Head Dove Dark Chocolate |
+| carved_pumpkin | Head Dove Milk Chocolate |
+| carved_pumpkin | Head Dr Pepper |
 | carved_pumpkin | Head Draconium |
+| carved_pumpkin | Head Dragon Drink |
 | carved_pumpkin | Head Dragon Fruit |
 | carved_pumpkin | Head Dragon Fruit Sliced |
 | carved_pumpkin | Head Dragon Pumpkin |
 | carved_pumpkin | Head Dragonblood Wood Log |
 | carved_pumpkin | Head Dragonfly |
+| carved_pumpkin | Head Dragonfruit |
+| carved_pumpkin | Head Dragons Breath |
+| carved_pumpkin | Head Dream |
 | carved_pumpkin | Head Dried Clay |
 | carved_pumpkin | Head Dried Clay Bricks |
 | carved_pumpkin | Head Dried Kelp Block |
+| carved_pumpkin | Head Drink |
+| carved_pumpkin | Head Drink Cup |
+| carved_pumpkin | Head Drip Cake |
+| carved_pumpkin | Head Drip Cake With Cream |
 | carved_pumpkin | Head Dripstone Block |
 | carved_pumpkin | Head Drretro |
 | carved_pumpkin | Head Dry Farmland |
@@ -1229,8 +1982,11 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Duck In Glass |
 | carved_pumpkin | Head Duck Knight |
 | carved_pumpkin | Head Duck Season Dog |
+| carved_pumpkin | Head Duff |
+| carved_pumpkin | Head Dumpling |
 | carved_pumpkin | Head Duolingo |
 | carved_pumpkin | Head Durian |
+| carved_pumpkin | Head Durr Burger |
 | carved_pumpkin | Head Duskbloom |
 | carved_pumpkin | Head Dusty Blue Rose |
 | carved_pumpkin | Head Dusty Burgundy Rose |
@@ -1246,19 +2002,43 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Dusty Pink Rose |
 | carved_pumpkin | Head Dusty Purple Rose |
 | carved_pumpkin | Head Dusty Turquoise Rose |
+| carved_pumpkin | Head Dwarven Os Block Bran |
+| carved_pumpkin | Head Dwarven Os Gemstone Grahams |
+| carved_pumpkin | Head Dwarven Os Metallic Minis |
+| carved_pumpkin | Head Dwarven Os Ore Oats |
 | carved_pumpkin | Head Eagle |
+| carved_pumpkin | Head Earth Balance Margarine Olive Oil |
+| carved_pumpkin | Head Earth Balance Margarine Organic Whipped |
+| carved_pumpkin | Head Earth Balance Margarine Original |
+| carved_pumpkin | Head Earth Balance Margarine Soy Free |
 | carved_pumpkin | Head Earth Panda |
 | carved_pumpkin | Head Earthquake Sheep |
+| carved_pumpkin | Head Easter Bunny Cake |
+| carved_pumpkin | Head Easter Chick Cake |
+| carved_pumpkin | Head Easter Egg Cupcake |
+| carved_pumpkin | Head Easter Ice Cream Scoop |
 | carved_pumpkin | Head Easter Lilies |
 | carved_pumpkin | Head Easter Orchid Bush |
 | carved_pumpkin | Head Easter Wreath |
+| carved_pumpkin | Head Eat N Cry |
 | carved_pumpkin | Head Eaten Mushroom |
 | carved_pumpkin | Head Ebonsand Block |
 | carved_pumpkin | Head Ebonsandstone Block |
 | carved_pumpkin | Head Ebonstone Block |
 | carved_pumpkin | Head Ebonstone Brick |
+| carved_pumpkin | Head Eclair |
 | carved_pumpkin | Head Eep Cheep |
+| carved_pumpkin | Head Egg |
+| carved_pumpkin | Head Egg Cup |
+| carved_pumpkin | Head Egg In Eggcup |
+| carved_pumpkin | Head Egg On A Plate |
+| carved_pumpkin | Head Eggnog |
+| carved_pumpkin | Head Eggnog Ice Cream Scoop |
+| carved_pumpkin | Head Eggos |
 | carved_pumpkin | Head Eggplant |
+| carved_pumpkin | Head Eggs On A Plate |
+| carved_pumpkin | Head El Chips Tortilla Chips |
+| carved_pumpkin | Head El Chips Tortilla Chips Bold And Spicy |
 | carved_pumpkin | Head Elder Prismarine |
 | carved_pumpkin | Head Elder Prismarine Brick |
 | carved_pumpkin | Head Elderberry |
@@ -1270,6 +2050,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Elephant Azure |
 | carved_pumpkin | Head Elephant Bedrock |
 | carved_pumpkin | Head Elephant Cherry |
+| carved_pumpkin | Head Elephant Fruit |
 | carved_pumpkin | Head Elephant Gold |
 | carved_pumpkin | Head Elephant Green |
 | carved_pumpkin | Head Elephant Inferno |
@@ -1289,7 +2070,14 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Emperor Penguin |
 | carved_pumpkin | Head Empty Block |
 | carved_pumpkin | Head Empty Block Smooth |
+| carved_pumpkin | Head Empty Cup |
+| carved_pumpkin | Head Empty Medieval Mug |
+| carved_pumpkin | Head Empty Popcorn |
+| carved_pumpkin | Head Empty Popcorn Buckets Stacked |
+| carved_pumpkin | Head Empty Soup Bowl |
+| carved_pumpkin | Head Enbian Cake |
 | carved_pumpkin | Head Enchanted Bananas |
+| carved_pumpkin | Head Enchanted Bread |
 | carved_pumpkin | Head Enchanted Coconut |
 | carved_pumpkin | Head Enchanted End Stone |
 | carved_pumpkin | Head Enchanted Golden Apple |
@@ -1302,6 +2090,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head End Dirt |
 | carved_pumpkin | Head End Fruit |
 | carved_pumpkin | Head End Gateway |
+| carved_pumpkin | Head End Island Cake |
 | carved_pumpkin | Head End Ore |
 | carved_pumpkin | Head End Portal Frame |
 | carved_pumpkin | Head End Stone |
@@ -1320,6 +2109,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Endercat Pink |
 | carved_pumpkin | Head Endercat Purpur |
 | carved_pumpkin | Head Endercat Red |
+| carved_pumpkin | Head Enderdragon Egg Soup |
 | carved_pumpkin | Head Enderite Debris |
 | carved_pumpkin | Head Enderite Ore |
 | carved_pumpkin | Head Enderium Block |
@@ -1331,11 +2121,16 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Entwine |
 | carved_pumpkin | Head Entwine Pillar |
 | carved_pumpkin | Head Equinox Doge |
+| carved_pumpkin | Head Espresso |
 | carved_pumpkin | Head Etherium Ore |
 | carved_pumpkin | Head Eucalyptus Log |
+| carved_pumpkin | Head Evian Natural Spring Water |
 | carved_pumpkin | Head Evil Carved Pumpkin |
 | carved_pumpkin | Head Evil Jack Olantern Soulfire |
 | carved_pumpkin | Head Evil Pumpkin |
+| carved_pumpkin | Head Exalted Lushlilac Bonbon |
+| carved_pumpkin | Head Exotic Beverage |
+| carved_pumpkin | Head Exotic Butters |
 | carved_pumpkin | Head Exotic Flower Blue |
 | carved_pumpkin | Head Exotic Flower Cyan |
 | carved_pumpkin | Head Exotic Flower Orange |
@@ -1353,18 +2148,38 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Exposed Copper Grate |
 | carved_pumpkin | Head Exposed Cut Copper |
 | carved_pumpkin | Head Expressionless Pumpkin |
+| carved_pumpkin | Head Extra Hot Pringles |
+| carved_pumpkin | Head Eye Bread Blue |
+| carved_pumpkin | Head Eye Bread Brown |
+| carved_pumpkin | Head Eye Bread Gray |
+| carved_pumpkin | Head Eye Bread Green |
+| carved_pumpkin | Head Eye Bread Purple |
+| carved_pumpkin | Head Eye Bread Red |
+| carved_pumpkin | Head Eye On A Plate |
+| carved_pumpkin | Head Eye Pudding |
+| carved_pumpkin | Head Eye Scream |
 | carved_pumpkin | Head Eyeblossom Open |
+| carved_pumpkin | Head Eystreem |
 | carved_pumpkin | Head Fake Soul Of Demeter |
+| carved_pumpkin | Head Falafel |
 | carved_pumpkin | Head Falcon |
 | carved_pumpkin | Head Fall Leaves |
 | carved_pumpkin | Head Fall Leaves Cat |
 | carved_pumpkin | Head Fancy Pumpkin |
+| carved_pumpkin | Head Fanta |
+| carved_pumpkin | Head Fanta Can |
+| carved_pumpkin | Head Fanta Can Bottom |
+| carved_pumpkin | Head Fanta Can Top |
+| carved_pumpkin | Head Fanta Cup |
+| carved_pumpkin | Head Fanta Uva |
 | carved_pumpkin | Head Farmer Fox |
 | carved_pumpkin | Head Farmer Frog |
 | carved_pumpkin | Head Farmer Pig |
 | carved_pumpkin | Head Farmer Scatha |
 | carved_pumpkin | Head Farmland |
 | carved_pumpkin | Head Farmland Moist |
+| carved_pumpkin | Head Fazbar |
+| carved_pumpkin | Head Fazzies |
 | carved_pumpkin | Head Feather Reed Grass |
 | carved_pumpkin | Head Fenrir |
 | carved_pumpkin | Head Fermento |
@@ -1374,8 +2189,12 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Festive Pumpkin |
 | carved_pumpkin | Head Field Mouse |
 | carved_pumpkin | Head Field Mouse With Bee Hat |
+| carved_pumpkin | Head Field Ration |
 | carved_pumpkin | Head Fiery Scuttler |
 | carved_pumpkin | Head Fig |
+| carved_pumpkin | Head Figgy Pudding |
+| carved_pumpkin | Head Fiji Water |
+| carved_pumpkin | Head Filled Rosewater Flask |
 | carved_pumpkin | Head Fir Log |
 | carved_pumpkin | Head Fir Planks |
 | carved_pumpkin | Head Fire Bee |
@@ -1383,6 +2202,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Fire Coral Dead |
 | carved_pumpkin | Head Fire Eel Magma |
 | carved_pumpkin | Head Fire Eel Magma Body |
+| carved_pumpkin | Head Fire Flakes |
 | carved_pumpkin | Head Fire Flower |
 | carved_pumpkin | Head Fire Peashooter |
 | carved_pumpkin | Head Fire Stick Cactus |
@@ -1391,19 +2211,45 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Firefly Bush |
 | carved_pumpkin | Head Firefly Frog |
 | carved_pumpkin | Head First Order Storm Commando |
+| carved_pumpkin | Head Fischers Honey |
 | carved_pumpkin | Head Fish |
+| carved_pumpkin | Head Fish Blue Tail |
+| carved_pumpkin | Head Fish Body |
+| carved_pumpkin | Head Fish Burger |
+| carved_pumpkin | Head Fish Can |
+| carved_pumpkin | Head Fish Chocolat A La Vapeur |
 | carved_pumpkin | Head Fish Eating Penguin |
 | carved_pumpkin | Head Fish Head |
 | carved_pumpkin | Head Fish Maid |
+| carved_pumpkin | Head Fish On A Plate Blue |
+| carved_pumpkin | Head Fish On A Plate Orange |
+| carved_pumpkin | Head Fish On A Plate Pink |
+| carved_pumpkin | Head Fish Purple Body |
+| carved_pumpkin | Head Fish Purple Head |
+| carved_pumpkin | Head Fish Purple Tail |
+| carved_pumpkin | Head Fish Tail |
+| carved_pumpkin | Head Fish Tail Teal |
 | carved_pumpkin | Head Fisherman Fish |
 | carved_pumpkin | Head Fishing Minion |
+| carved_pumpkin | Head Fizzy Faz Grape |
+| carved_pumpkin | Head Fizzy Faz Orange |
+| carved_pumpkin | Head Fizzy Faz Pink Lemonade |
+| carved_pumpkin | Head Fizzy Faz Sour Lime |
 | carved_pumpkin | Head Flaming Pea |
+| carved_pumpkin | Head Flan |
+| carved_pumpkin | Head Fleischmanns Instant Dry Yeast |
+| carved_pumpkin | Head Flesh |
+| carved_pumpkin | Head Flesh Chunk |
+| carved_pumpkin | Head Flesh Clumps |
 | carved_pumpkin | Head Fleshfruit |
 | carved_pumpkin | Head Flexing Pumpkin |
 | carved_pumpkin | Head Flint Corn |
+| carved_pumpkin | Head Flintstone Chewable Vitamins Complete |
+| carved_pumpkin | Head Flintstone Chewable Vitamins Iron |
 | carved_pumpkin | Head Floppy Sculk Sensor |
 | carved_pumpkin | Head Floral Expectorator |
 | carved_pumpkin | Head Floral Wybel |
+| carved_pumpkin | Head Flour |
 | carved_pumpkin | Head Flower |
 | carved_pumpkin | Head Flower Black |
 | carved_pumpkin | Head Flower Blue |
@@ -1427,8 +2273,10 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Flushed Pumpkin |
 | carved_pumpkin | Head Fly |
 | carved_pumpkin | Head Forest Maze Portal |
+| carved_pumpkin | Head Forgelabs |
 | carved_pumpkin | Head Fox |
 | carved_pumpkin | Head Fox Captain |
+| carved_pumpkin | Head Fox Cupcake |
 | carved_pumpkin | Head Fox Detective |
 | carved_pumpkin | Head Fox Grayed |
 | carved_pumpkin | Head Fox King |
@@ -1436,7 +2284,29 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Framed Bedrock |
 | carved_pumpkin | Head Framed Iron Block |
 | carved_pumpkin | Head Framed Water Cube |
+| carved_pumpkin | Head Frappuccino |
+| carved_pumpkin | Head Frappuccino Candy Cane |
+| carved_pumpkin | Head Frappuccino Chai |
+| carved_pumpkin | Head Frappuccino Lilac Infusion |
+| carved_pumpkin | Head Frappuccino Matcha Tea |
+| carved_pumpkin | Head Frappuccino Mocha |
+| carved_pumpkin | Head Frappuccino Unicorn |
+| carved_pumpkin | Head Freddy Fudgebar |
 | carved_pumpkin | Head French Fries |
+| carved_pumpkin | Head French Fries And Chicken Tenders |
+| carved_pumpkin | Head French Fries And Fried Catfish |
+| carved_pumpkin | Head French Fries And Steak |
+| carved_pumpkin | Head French Press Coffee |
+| carved_pumpkin | Head French Vanilla Milkshake |
+| carved_pumpkin | Head Fried Calamari |
+| carved_pumpkin | Head Fried Chicken |
+| carved_pumpkin | Head Fried Eggs And Bacon |
+| carved_pumpkin | Head Fried Eggs And Bacon With Toast |
+| carved_pumpkin | Head Fried Eggs And Chicken Tenders |
+| carved_pumpkin | Head Fried Eggs And Chicken Tenders With Toast |
+| carved_pumpkin | Head Fried Frozen Chicken |
+| carved_pumpkin | Head Fried Mushroom |
+| carved_pumpkin | Head Fries |
 | carved_pumpkin | Head Fritz The Cat |
 | carved_pumpkin | Head Frog |
 | carved_pumpkin | Head Frog Bamboo |
@@ -1462,13 +2332,34 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Froglight Pearlescent |
 | carved_pumpkin | Head Froglight Verdant |
 | carved_pumpkin | Head Frostberry |
+| carved_pumpkin | Head Frosted Flakes |
+| carved_pumpkin | Head Frosting |
+| carved_pumpkin | Head Frosting With Cherry |
 | carved_pumpkin | Head Frozen Bone Block |
+| carved_pumpkin | Head Frozen Bread |
+| carved_pumpkin | Head Frozen Breakfast Sandwich |
+| carved_pumpkin | Head Frozen Chicken Pot Pie |
+| carved_pumpkin | Head Frozen Coke |
 | carved_pumpkin | Head Frozen Penguin |
+| carved_pumpkin | Head Frozen Pineapple Passionfruit Lemonade With Cover |
+| carved_pumpkin | Head Frozen Pineapple Passionfruit Lemonade Without Cover |
+| carved_pumpkin | Head Frozen Pizza Rolls |
 | carved_pumpkin | Head Frozen Pumpkin |
 | carved_pumpkin | Head Frozen Slime Block |
+| carved_pumpkin | Head Frozen Strawberry Acai Lemonade |
 | carved_pumpkin | Head Fruit |
 | carved_pumpkin | Head Fruit Bowl |
+| carved_pumpkin | Head Fruit By The Foot Variety Pack |
+| carved_pumpkin | Head Fruit Cake |
 | carved_pumpkin | Head Fruit Lilac |
+| carved_pumpkin | Head Fruit Loops |
+| carved_pumpkin | Head Fruit Loops Bowl |
+| carved_pumpkin | Head Fruit Punch Bowl |
+| carved_pumpkin | Head Fruitcake |
+| carved_pumpkin | Head Fruity Pebbles |
+| carved_pumpkin | Head Fude Fude No Mi |
+| carved_pumpkin | Head Fun Dip Cherry Yum Diddly Dip |
+| carved_pumpkin | Head Fun Dip Razz Apple Magic Dip |
 | carved_pumpkin | Head Fundy |
 | carved_pumpkin | Head Fungling |
 | carved_pumpkin | Head Funky Bull Shrimp |
@@ -1488,6 +2379,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Funky Portal Red |
 | carved_pumpkin | Head Funky Portal White |
 | carved_pumpkin | Head Funky Portal Yellow |
+| carved_pumpkin | Head Fwhip |
 | carved_pumpkin | Head Galaxy Cow |
 | carved_pumpkin | Head Galaxy Horse |
 | carved_pumpkin | Head Galaxy Parrot |
@@ -1510,6 +2402,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Gem Red |
 | carved_pumpkin | Head Gem White |
 | carved_pumpkin | Head General Grievous |
+| carved_pumpkin | Head Georgenotfound |
 | carved_pumpkin | Head German Shepherd |
 | carved_pumpkin | Head German Wolf |
 | carved_pumpkin | Head Gerson Boom |
@@ -1630,12 +2523,13 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Golden Sunflower |
 | carved_pumpkin | Head Golden Wild Strawberry |
 | carved_pumpkin | Head Gomu Gomu No Mi |
+| carved_pumpkin | Head Goodtimewithscar |
 | carved_pumpkin | Head Goose |
 | carved_pumpkin | Head Gooseberry |
 | carved_pumpkin | Head Gooseberry Bush |
 | carved_pumpkin | Head Gorilla |
 | carved_pumpkin | Head Gorilla Knight |
-| carved_pumpkin | Head Grain of Sand |
+| carved_pumpkin | Head Grain Of Sand |
 | carved_pumpkin | Head Granite |
 | carved_pumpkin | Head Granite Block |
 | carved_pumpkin | Head Granite Bricks |
@@ -1744,6 +2638,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Green Wolf |
 | carved_pumpkin | Head Green Wool |
 | carved_pumpkin | Head Grey Rose |
+| carved_pumpkin | Head Grian |
 | carved_pumpkin | Head Griffin |
 | carved_pumpkin | Head Griffin Autumn |
 | carved_pumpkin | Head Griffin Spring |
@@ -1847,6 +2742,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Husk |
 | carved_pumpkin | Head Hydrated Farmland |
 | carved_pumpkin | Head Hyena |
+| carved_pumpkin | Head Ibxtoycat |
 | carved_pumpkin | Head Ice |
 | carved_pumpkin | Head Ice Block |
 | carved_pumpkin | Head Ice Brick |
@@ -1884,6 +2780,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Iron Ore Block |
 | carved_pumpkin | Head Irritated Pumpkin |
 | carved_pumpkin | Head Isabelle |
+| carved_pumpkin | Head Iskall85 |
 | carved_pumpkin | Head Jabba The Hutt |
 | carved_pumpkin | Head Jacaranda Log |
 | carved_pumpkin | Head Jacaranda Planks |
@@ -1949,6 +2846,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Jellyfish Sunset |
 | carved_pumpkin | Head Jellyfish Yellow |
 | carved_pumpkin | Head Jellyseed Fruit |
+| carved_pumpkin | Head Jeromeasf |
 | carved_pumpkin | Head Jerry Dye |
 | carved_pumpkin | Head Jerryflower |
 | carved_pumpkin | Head Jester Rabbit |
@@ -1981,6 +2879,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Karate Pig |
 | carved_pumpkin | Head Kashyyyk Scout Trooper |
 | carved_pumpkin | Head Kedamono |
+| carved_pumpkin | Head Keralis |
 | carved_pumpkin | Head Keroppi |
 | carved_pumpkin | Head Key Pumpkin |
 | carved_pumpkin | Head Khajiit |
@@ -2016,6 +2915,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Lava Ore |
 | carved_pumpkin | Head Lavafruit |
 | carved_pumpkin | Head Lavawood |
+| carved_pumpkin | Head Ldshadowlady |
 | carved_pumpkin | Head Lead Ore |
 | carved_pumpkin | Head Leaf Block |
 | carved_pumpkin | Head Leaf Litter |
@@ -2063,7 +2963,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Light Yellow Rose |
 | carved_pumpkin | Head Lightning Rod Tip |
 | carved_pumpkin | Head Lihzahrd Brick |
-| carved_pumpkin | Head Lilies of The Valley |
+| carved_pumpkin | Head Lilies Of The Valley |
 | carved_pumpkin | Head Lily Pad |
 | carved_pumpkin | Head Lime |
 | carved_pumpkin | Head Lime Butterfly Wings |
@@ -2113,6 +3013,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Log |
 | carved_pumpkin | Head Log With Carved Creeper |
 | carved_pumpkin | Head Log With Leaves |
+| carved_pumpkin | Head Logdotzip |
 | carved_pumpkin | Head Lonelily |
 | carved_pumpkin | Head Loona |
 | carved_pumpkin | Head Loquat |
@@ -2123,6 +3024,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Loyalty Kuudra Barbarian |
 | carved_pumpkin | Head Loyalty Kuudra Mage |
 | carved_pumpkin | Head Luigi Pug |
+| carved_pumpkin | Head Lukethenotable |
 | carved_pumpkin | Head Lum Berry |
 | carved_pumpkin | Head Luminite Brick |
 | carved_pumpkin | Head Luminite Ore |
@@ -2330,6 +3232,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Multi Ore |
 | carved_pumpkin | Head Multi Planks |
 | carved_pumpkin | Head Multiore |
+| carved_pumpkin | Head Mumbojumbo |
 | carved_pumpkin | Head Muncher |
 | carved_pumpkin | Head Mung Bean Sprout |
 | carved_pumpkin | Head Murloc |
@@ -2397,6 +3300,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Mycelium |
 | carved_pumpkin | Head Mystic Log |
 | carved_pumpkin | Head Mystical Fruit |
+| carved_pumpkin | Head Mysticat |
 | carved_pumpkin | Head Myth The Fish |
 | carved_pumpkin | Head Mythril Brick |
 | carved_pumpkin | Head Mythril Ore |
@@ -2517,10 +3421,10 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Orca Yellow |
 | carved_pumpkin | Head Ore |
 | carved_pumpkin | Head Ore Light Blue |
+| carved_pumpkin | Head Ore Of Shadow |
 | carved_pumpkin | Head Ore Purple |
 | carved_pumpkin | Head Ore Red |
 | carved_pumpkin | Head Ore Yellow |
-| carved_pumpkin | Head Ore of Shadow |
 | carved_pumpkin | Head Ornate Deepslate |
 | carved_pumpkin | Head Ornate Diamond Block |
 | carved_pumpkin | Head Ornate Dirt Block |
@@ -2600,7 +3504,6 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Pastel Bee |
 | carved_pumpkin | Head Pastelfruit |
 | carved_pumpkin | Head Path Block |
-| carved_pumpkin | Head Patrick |
 | carved_pumpkin | Head Patriotic Turkey |
 | carved_pumpkin | Head Pawbert Lynxley |
 | carved_pumpkin | Head Peach |
@@ -2646,6 +3549,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Petals On Rooted Dirt |
 | carved_pumpkin | Head Petals On Watered Farmland |
 | carved_pumpkin | Head Petey Piranha |
+| carved_pumpkin | Head Ph1lza |
 | carved_pumpkin | Head Phantomleaf |
 | carved_pumpkin | Head Pig |
 | carved_pumpkin | Head Pig Cold |
@@ -2720,6 +3624,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Pitcher Plant Age 2 |
 | carved_pumpkin | Head Pitcher Plant Age 3 |
 | carved_pumpkin | Head Pitcher Pod |
+| carved_pumpkin | Head Pixlriffs |
 | carved_pumpkin | Head Pj Pug A Pillar |
 | carved_pumpkin | Head Plain Flower Blue |
 | carved_pumpkin | Head Plain Flower Cyan |
@@ -2779,6 +3684,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Poppies |
 | carved_pumpkin | Head Poppy Partridge |
 | carved_pumpkin | Head Poppys Dress |
+| carved_pumpkin | Head Popularmmos |
 | carved_pumpkin | Head Porg |
 | carved_pumpkin | Head Potato |
 | carved_pumpkin | Head Potato Cyborg |
@@ -2814,6 +3720,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Powder Snow |
 | carved_pumpkin | Head Praying Mantis |
 | carved_pumpkin | Head Present Wybel |
+| carved_pumpkin | Head Prestonplayz |
 | carved_pumpkin | Head Primal Aspid |
 | carved_pumpkin | Head Prismarine |
 | carved_pumpkin | Head Prismarine Brick |
@@ -2917,6 +3824,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Raisin |
 | carved_pumpkin | Head Rambley The Raccoon |
 | carved_pumpkin | Head Rambutan Hedgehog |
+| carved_pumpkin | Head Ranboo |
 | carved_pumpkin | Head Rash Battletoads |
 | carved_pumpkin | Head Raspberry |
 | carved_pumpkin | Head Rat |
@@ -2996,7 +3904,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Redstone Orange |
 | carved_pumpkin | Head Redstone Ore |
 | carved_pumpkin | Head Redstone Ore Bee |
-| carved_pumpkin | Head Redstone Ore off |
+| carved_pumpkin | Head Redstone Ore Off |
 | carved_pumpkin | Head Redstone Purple |
 | carved_pumpkin | Head Redstone Torch Jack Olantern |
 | carved_pumpkin | Head Redstone Yellow |
@@ -3090,6 +3998,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Santa Doge |
 | carved_pumpkin | Head Saphire Ore |
 | carved_pumpkin | Head Saplings |
+| carved_pumpkin | Head Sapnap |
 | carved_pumpkin | Head Sapodilla |
 | carved_pumpkin | Head Sapphire Block |
 | carved_pumpkin | Head Sapphire Gem |
@@ -3098,6 +4007,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Satou Fruit |
 | carved_pumpkin | Head Savanna Elephant |
 | carved_pumpkin | Head Savoring Pumpkin |
+| carved_pumpkin | Head Sb737 |
 | carved_pumpkin | Head Scarecrow |
 | carved_pumpkin | Head Scared Pumpkin |
 | carved_pumpkin | Head Scarf Mouse |
@@ -3265,6 +4175,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Skaven |
 | carved_pumpkin | Head Skeleton Cat |
 | carved_pumpkin | Head Skeleton Horse |
+| carved_pumpkin | Head Skeppy |
 | carved_pumpkin | Head Skeptical Pig |
 | carved_pumpkin | Head Skunk |
 | carved_pumpkin | Head Sky Planks |
@@ -3286,6 +4197,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Slimy Mushroom Cap |
 | carved_pumpkin | Head Sloth |
 | carved_pumpkin | Head Slush Block |
+| carved_pumpkin | Head Smallishbeans |
 | carved_pumpkin | Head Smiling Potato |
 | carved_pumpkin | Head Smoking Bee |
 | carved_pumpkin | Head Smooth Basalt |
@@ -3407,6 +4319,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Squid Grayed |
 | carved_pumpkin | Head Squid King |
 | carved_pumpkin | Head Sri Lankan Elephant |
+| carved_pumpkin | Head Stampy |
 | carved_pumpkin | Head Stardust Cat |
 | carved_pumpkin | Head Starfruit |
 | carved_pumpkin | Head Starfruit Unripe |
@@ -3516,7 +4429,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Tadpole Grayed |
 | carved_pumpkin | Head Tadpole In A Pumpkin |
 | carved_pumpkin | Head Tails |
-| carved_pumpkin | Head Talking Block of Coal |
+| carved_pumpkin | Head Talking Block Of Coal |
 | carved_pumpkin | Head Tamarillo |
 | carved_pumpkin | Head Tamatoa |
 | carved_pumpkin | Head Tangerine |
@@ -3569,6 +4482,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Toast Rabbit |
 | carved_pumpkin | Head Tomato |
 | carved_pumpkin | Head Tomato Fish |
+| carved_pumpkin | Head Tommyinnit |
 | carved_pumpkin | Head Tony |
 | carved_pumpkin | Head Topaz Gem |
 | carved_pumpkin | Head Topaz Ore |
@@ -3628,6 +4542,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Unicorn |
 | carved_pumpkin | Head Unknown Pumpkin |
 | carved_pumpkin | Head Unripe Jerryseed |
+| carved_pumpkin | Head Unspeakable |
 | carved_pumpkin | Head Up Mushroom |
 | carved_pumpkin | Head Uranium Ore |
 | carved_pumpkin | Head Uwu Pumpkin |
@@ -3642,6 +4557,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Voidstone Tile |
 | carved_pumpkin | Head Volibear |
 | carved_pumpkin | Head Vulture |
+| carved_pumpkin | Head Wadzee |
 | carved_pumpkin | Head Walnut |
 | carved_pumpkin | Head Walnut Wood |
 | carved_pumpkin | Head Walrus |
@@ -3797,6 +4713,7 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Wukong |
 | carved_pumpkin | Head Wumpus |
 | carved_pumpkin | Head Xiaomi Mitu |
+| carved_pumpkin | Head Xnestorio |
 | carved_pumpkin | Head Yak |
 | carved_pumpkin | Head Yami Yami No Mi |
 | carved_pumpkin | Head Yellow Butterfly Wings |
@@ -3830,7 +4747,6 @@ Item: **3821** total custom renames!
 | carved_pumpkin | Head Zempasuchitl Flower |
 | carved_pumpkin | Head Zinc Ore |
 | carved_pumpkin | Head Zircon Gem |
-| carved_pumpkin | Head Zombie |
 | carved_pumpkin | Head Zombie Bee |
 | carved_pumpkin | Head Zombie Dog |
 | carved_pumpkin | Head Zombie Doge |
@@ -3875,6 +4791,8 @@ Item: **3821** total custom renames!
 | firework_rocket | Yellow Firework Rocket |
 
 </details>
+
+
 
 
 
