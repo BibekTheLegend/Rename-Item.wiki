@@ -1,3 +1,4 @@
+
 ### Welcome to the Rename-Item wiki!
 
 Take the correct base item
@@ -7,13 +8,14 @@ When you rename an item in an anvil, the resource pack detects the exact name an
 
 ![Demo](https://i.postimg.cc/QtpxzRQY/Rename-Item-Demo.gif)
 
-Item: **4737** total custom renames!
+Item: **5673** total custom renames!
 
 ## Navigation
 - [Golden Food](#golden-food) (23 items)
 - [Pokeball](#pokeball) (50 items)
-- [Heads](#heads) (4641 items)
-- [Other](#other) (23 items)
+- [Firework](#firework) (8 items)
+- [Heads](#heads) (5576 items)
+- [Other](#other) (16 items)
 
 ---
 
@@ -110,9 +112,26 @@ Item: **4737** total custom renames!
 
 </details>
 
+## Firework
+<details>
+  <summary>Click to view 8 items in Firework</summary>
+
+| ━━━━━━━━ Item ━━━━━━━━ | ━━━━━━━━ Rename ━━━━━━━━ |
+| :--- | :--- |
+| firework_rocket |  Firework Rocket Blue |
+| firework_rocket |  Firework Rocket Pink |
+| firework_rocket | Firework Rocket Aqua |
+| firework_rocket | Firework Rocket Black |
+| firework_rocket | Firework Rocket Green |
+| firework_rocket | Firework Rocket Orange |
+| firework_rocket | Firework Rocket Purple |
+| firework_rocket | Firework Rocket Yellow |
+
+</details>
+
 ## Heads
 <details>
-  <summary>Click to view 4641 items in Heads</summary>
+  <summary>Click to view 5576 items in Heads</summary>
 
 | ━━━━━━━━ Item ━━━━━━━━ | ━━━━━━━━ Rename ━━━━━━━━ |
 | :--- | :--- |
@@ -120,7 +139,19 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head 3 Musketeers Chocolate Bar |
 | carved_pumpkin | Head 7up |
 | carved_pumpkin | Head 8 Bit Burger |
+| carved_pumpkin | Head A Very Jerry New Year 2026 Barn |
 | carved_pumpkin | Head Abalone |
+| carved_pumpkin | Head Abiphone Flip Clockwork |
+| carved_pumpkin | Head Abiphone Flip Flower |
+| carved_pumpkin | Head Abiphone Flip Lunar |
+| carved_pumpkin | Head Abiphone X Blue |
+| carved_pumpkin | Head Abiphone X Red |
+| carved_pumpkin | Head Abiphone Xi Yellow |
+| carved_pumpkin | Head Abiphone Xii Amber |
+| carved_pumpkin | Head Abiphone Xii Amethyst |
+| carved_pumpkin | Head Abiphone Xiii Jade |
+| carved_pumpkin | Head Abiphone Xiii Sapphire |
+| carved_pumpkin | Head Abiphone Xiv Orange |
 | carved_pumpkin | Head Abiu |
 | carved_pumpkin | Head Abiu Sliced |
 | carved_pumpkin | Head Abstract Sprout |
@@ -143,17 +174,24 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Acacia Sapling |
 | carved_pumpkin | Head Acacia Slabs |
 | carved_pumpkin | Head Acacia Wood |
+| carved_pumpkin | Head Accident Black Spot China |
+| carved_pumpkin | Head Accident China |
 | carved_pumpkin | Head Acookiegod |
 | carved_pumpkin | Head Acorn |
 | carved_pumpkin | Head Acorn Squash |
 | carved_pumpkin | Head Active Trial Spawner |
 | carved_pumpkin | Head Adamantite Ore |
+| carved_pumpkin | Head Adventurer Plushie |
+| carved_pumpkin | Head Aed |
 | carved_pumpkin | Head Agarwood Bark |
 | carved_pumpkin | Head Agave Tequila Plant |
+| carved_pumpkin | Head Air Orb |
 | carved_pumpkin | Head Albino Bat |
 | carved_pumpkin | Head Albino Capybara |
 | carved_pumpkin | Head Albino Cat |
+| carved_pumpkin | Head Alex Action Figure |
 | carved_pumpkin | Head Alex Meal |
+| carved_pumpkin | Head Alex Plushie |
 | carved_pumpkin | Head Alfajor |
 | carved_pumpkin | Head Algal Bricks |
 | carved_pumpkin | Head Algal Lamp |
@@ -164,6 +202,8 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Alien Fungi |
 | carved_pumpkin | Head Alien Grass |
 | carved_pumpkin | Head Alien Pug |
+| carved_pumpkin | Head Alien Statue |
+| carved_pumpkin | Head All In Aloe |
 | carved_pumpkin | Head Allergy Friendly Mixed Nuts |
 | carved_pumpkin | Head Alligator |
 | carved_pumpkin | Head Alliums |
@@ -171,26 +211,38 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Almond Breeze Original Almond Milk |
 | carved_pumpkin | Head Almond Water Can |
 | carved_pumpkin | Head Aloe Vera Plant |
+| carved_pumpkin | Head Altar |
 | carved_pumpkin | Head Aluminum Block |
 | carved_pumpkin | Head Aluminum Ore |
 | carved_pumpkin | Head Amanatsu |
 | carved_pumpkin | Head Amaranth |
 | carved_pumpkin | Head Amaterasu |
+| carved_pumpkin | Head Amazon Alexa |
 | carved_pumpkin | Head Amber Block |
 | carved_pumpkin | Head Amber Gem |
 | carved_pumpkin | Head Amber Ore |
 | carved_pumpkin | Head Ambrosia |
 | carved_pumpkin | Head Ambrosium Ore |
+| carved_pumpkin | Head Ambulance |
 | carved_pumpkin | Head American Pie |
 | carved_pumpkin | Head Americano |
 | carved_pumpkin | Head Amethyst |
 | carved_pumpkin | Head Amethyst Block |
 | carved_pumpkin | Head Amethyst Fox |
 | carved_pumpkin | Head Amethyst Gem |
+| carved_pumpkin | Head Amethyst Geode |
+| carved_pumpkin | Head Amethyst In Stone |
 | carved_pumpkin | Head Amethyst Mushroom |
 | carved_pumpkin | Head Amethyst Ore |
+| carved_pumpkin | Head Amethyst Shard |
+| carved_pumpkin | Head Amethyst Skull |
 | carved_pumpkin | Head Amethyst Tower |
+| carved_pumpkin | Head Ammo |
+| carved_pumpkin | Head Ammo Box |
+| carved_pumpkin | Head Ampharosite |
+| carved_pumpkin | Head Amphora |
 | carved_pumpkin | Head Amy Rose |
+| carved_pumpkin | Head Anchor |
 | carved_pumpkin | Head Anchovy Pizza |
 | carved_pumpkin | Head Ancient Debris |
 | carved_pumpkin | Head Ancient Debris Block |
@@ -199,9 +251,16 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Andesite |
 | carved_pumpkin | Head Andesite Bricks |
 | carved_pumpkin | Head Angel Food Cake |
+| carved_pumpkin | Head Angel Plushie |
+| carved_pumpkin | Head Angel Statue |
 | carved_pumpkin | Head Angelfruit |
+| carved_pumpkin | Head Angler Belt |
+| carved_pumpkin | Head Angler Necklace |
 | carved_pumpkin | Head Anglerfish |
 | carved_pumpkin | Head Angry Bee Queen |
+| carved_pumpkin | Head Anguish Artifact |
+| carved_pumpkin | Head Anguish Ring |
+| carved_pumpkin | Head Anguish Talisman |
 | carved_pumpkin | Head Anniversary Cake 15 Years Of Minecraft |
 | carved_pumpkin | Head Anniversary Cake 15 Years Of Minecraft Blue |
 | carved_pumpkin | Head Anniversary Cake 15 Years Of Minecraft Brown |
@@ -218,6 +277,7 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Annoyed Pumpkin |
 | carved_pumpkin | Head Ant |
 | carved_pumpkin | Head Anthracite Ore |
+| carved_pumpkin | Head Anvil |
 | carved_pumpkin | Head Apalled Pumpkin |
 | carved_pumpkin | Head Aphmau |
 | carved_pumpkin | Head Apple |
@@ -236,13 +296,20 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Apple Tree |
 | carved_pumpkin | Head Apricot |
 | carved_pumpkin | Head Apricote |
+| carved_pumpkin | Head Aqua Man Plushie |
 | carved_pumpkin | Head Aquafina Purified Bottled Water |
 | carved_pumpkin | Head Aquamarine Block |
+| carved_pumpkin | Head Aquamarine Dye |
 | carved_pumpkin | Head Aquamarine Gem |
 | carved_pumpkin | Head Aquamarine Tower |
+| carved_pumpkin | Head Aquamaster Hydromax |
+| carved_pumpkin | Head Aquamaster X |
 | carved_pumpkin | Head Aquatic Wood Log |
 | carved_pumpkin | Head Arancina Italy |
 | carved_pumpkin | Head Arancino |
+| carved_pumpkin | Head Archery Trophy |
+| carved_pumpkin | Head Archfiend Dye |
+| carved_pumpkin | Head Arctic Ballora Plushie |
 | carved_pumpkin | Head Ardite Block |
 | carved_pumpkin | Head Aristocrat Bread |
 | carved_pumpkin | Head Aristocratic Bread |
@@ -252,14 +319,20 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Arizona |
 | carved_pumpkin | Head Arm Hammer Pure Baking Soda |
 | carved_pumpkin | Head Armadillo |
+| carved_pumpkin | Head Armadillo Action Figure |
 | carved_pumpkin | Head Armadillo Grayed |
+| carved_pumpkin | Head Armadillo Plushie |
+| carved_pumpkin | Head Armory Sign |
 | carved_pumpkin | Head Arnold Whole Grains Whole Wheat Bread |
+| carved_pumpkin | Head Arry And Bert |
+| carved_pumpkin | Head Artifact |
 | carved_pumpkin | Head Artificial Tiffin |
 | carved_pumpkin | Head Asexual Cake |
 | carved_pumpkin | Head Ash Block |
 | carved_pumpkin | Head Ash Wood |
 | carved_pumpkin | Head Ashen Wolf |
 | carved_pumpkin | Head Ashen Wolf Angry |
+| carved_pumpkin | Head Ashtray |
 | carved_pumpkin | Head Ashwreath |
 | carved_pumpkin | Head Asparagus Cube |
 | carved_pumpkin | Head Aspen Log |
@@ -267,10 +340,15 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Asphalt |
 | carved_pumpkin | Head Asphalt Block |
 | carved_pumpkin | Head Assassin Pig |
+| carved_pumpkin | Head Astolfo Plushie |
 | carved_pumpkin | Head Astonished Pumpkin |
+| carved_pumpkin | Head Astral Huntrap |
 | carved_pumpkin | Head Atlantic Ghost Crab |
+| carved_pumpkin | Head Atlas Plushie |
 | carved_pumpkin | Head Aubergine |
 | carved_pumpkin | Head Audrey Ii |
+| carved_pumpkin | Head Aura Plushie |
+| carved_pumpkin | Head Aurora Dye |
 | carved_pumpkin | Head Autumn Leaves |
 | carved_pumpkin | Head Aventurine Gem |
 | carved_pumpkin | Head Avian Starbound |
@@ -279,18 +357,25 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Aw Fries |
 | carved_pumpkin | Head Aw Root Beer |
 | carved_pumpkin | Head Awakened Draconium |
+| carved_pumpkin | Head Axle Weight Limit 10t China |
 | carved_pumpkin | Head Axolotl |
+| carved_pumpkin | Head Axolotl Action Figure |
 | carved_pumpkin | Head Axolotl Bucket |
+| carved_pumpkin | Head Axolotl Fish Tank |
 | carved_pumpkin | Head Axolotl Grayed |
 | carved_pumpkin | Head Axolotl In Bucket |
 | carved_pumpkin | Head Axolotl King |
+| carved_pumpkin | Head Axolotl Plushie |
 | carved_pumpkin | Head Axolotl Soldier |
+| carved_pumpkin | Head Axolotl Tank |
 | carved_pumpkin | Head Azalea |
+| carved_pumpkin | Head Azalea Barrel |
 | carved_pumpkin | Head Azalea Leaves |
 | carved_pumpkin | Head Azalea Leaves With Flowers |
 | carved_pumpkin | Head Azalea Person |
 | carved_pumpkin | Head Azalea Sapling |
 | carved_pumpkin | Head Azalea Squid |
+| carved_pumpkin | Head Azalea Stone |
 | carved_pumpkin | Head Azalea Tree Leaves |
 | carved_pumpkin | Head Azure Bluets |
 | carved_pumpkin | Head Baby Armadillo |
@@ -392,15 +477,22 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Baby Wolf Striped |
 | carved_pumpkin | Head Baby Wolf Woods |
 | carved_pumpkin | Head Baby Yellow Sheep |
+| carved_pumpkin | Head Backwater Belt |
+| carved_pumpkin | Head Backwater Gloves |
+| carved_pumpkin | Head Backwater Necklace |
 | carved_pumpkin | Head Bacon Brown Sugar Muffin |
 | carved_pumpkin | Head Bacon Pizza |
 | carved_pumpkin | Head Bacon Soup |
 | carved_pumpkin | Head Bacon Soup Can |
 | carved_pumpkin | Head Bag Of Churros |
 | carved_pumpkin | Head Bag Of Flour |
+| carved_pumpkin | Head Bag Of Leather |
+| carved_pumpkin | Head Bag Of Prismarine Crystals |
+| carved_pumpkin | Head Bag Of Prismarine Shards |
 | carved_pumpkin | Head Bag Of Salt |
 | carved_pumpkin | Head Bag Of Semolina |
 | carved_pumpkin | Head Bag Of Sugar |
+| carved_pumpkin | Head Bag Of Vines |
 | carved_pumpkin | Head Bagels In Display Box |
 | carved_pumpkin | Head Baguette |
 | carved_pumpkin | Head Baja Blast |
@@ -409,12 +501,28 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Baked Potato |
 | carved_pumpkin | Head Baklava |
 | carved_pumpkin | Head Bald Eagle |
+| carved_pumpkin | Head Ball O Hurt |
+| carved_pumpkin | Head Ball Of Cloth |
+| carved_pumpkin | Head Balloon Aqua 6 |
+| carved_pumpkin | Head Balloon Black 6 |
+| carved_pumpkin | Head Balloon Boy Balloon |
+| carved_pumpkin | Head Balloon Boy Mask |
+| carved_pumpkin | Head Balloon Green 6 |
+| carved_pumpkin | Head Balloon Lime 6 |
+| carved_pumpkin | Head Balloon Orange 6 |
+| carved_pumpkin | Head Balloon Pink 6 |
+| carved_pumpkin | Head Balloon Purple 6 |
+| carved_pumpkin | Head Balloon Red 6 |
+| carved_pumpkin | Head Balloon Yellow 6 |
+| carved_pumpkin | Head Ballot Box |
 | carved_pumpkin | Head Balsamic Vinegar |
 | carved_pumpkin | Head Bamboo |
 | carved_pumpkin | Head Bamboo Block |
 | carved_pumpkin | Head Bamboo Block Old Design |
 | carved_pumpkin | Head Bamboo Charcoal Cake |
 | carved_pumpkin | Head Bamboo Charcoal Cupcake |
+| carved_pumpkin | Head Bamboo Crate |
+| carved_pumpkin | Head Bamboo Cup |
 | carved_pumpkin | Head Bamboo Mosaic |
 | carved_pumpkin | Head Bamboo Mosaic Tessera |
 | carved_pumpkin | Head Bamboo Planks |
@@ -439,24 +547,56 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Barbecue Grill |
 | carved_pumpkin | Head Barilla Pasta |
 | carved_pumpkin | Head Barley |
+| carved_pumpkin | Head Barn |
 | carved_pumpkin | Head Barnaby B Beagle |
 | carved_pumpkin | Head Barney |
+| carved_pumpkin | Head Barrel |
+| carved_pumpkin | Head Barrel Closed |
+| carved_pumpkin | Head Barrel Of Dynamite |
+| carved_pumpkin | Head Barrel Of Water |
+| carved_pumpkin | Head Barrel With Trapdoor |
 | carved_pumpkin | Head Barrier |
 | carved_pumpkin | Head Barrier Block |
 | carved_pumpkin | Head Basalt |
 | carved_pumpkin | Head Basalt Horizontal |
 | carved_pumpkin | Head Basalt Sideways |
 | carved_pumpkin | Head Basalt Tile |
+| carved_pumpkin | Head Baseball |
 | carved_pumpkin | Head Basic Bee |
+| carved_pumpkin | Head Basicallywrk Plushie |
+| carved_pumpkin | Head Basket Of Red Mushrooms |
 | carved_pumpkin | Head Basket With Bread Rolls |
 | carved_pumpkin | Head Basket With Glow Berries |
+| carved_pumpkin | Head Basket With Grass |
 | carved_pumpkin | Head Basket With Pumpkins |
+| carved_pumpkin | Head Basketball |
 | carved_pumpkin | Head Bass |
 | carved_pumpkin | Head Bastet |
 | carved_pumpkin | Head Bat |
 | carved_pumpkin | Head Bat Grayed |
 | carved_pumpkin | Head Batman Lunch Box |
+| carved_pumpkin | Head Batman Plushie |
+| carved_pumpkin | Head Battery |
+| carved_pumpkin | Head Battery Fully Charged |
+| carved_pumpkin | Head Bayou Water Orb |
 | carved_pumpkin | Head Bbq Pringles |
+| carved_pumpkin | Head Beach Bag Blue |
+| carved_pumpkin | Head Beach Bag Green |
+| carved_pumpkin | Head Beach Bag Orange |
+| carved_pumpkin | Head Beach Bag Pink |
+| carved_pumpkin | Head Beach Bag Purple |
+| carved_pumpkin | Head Beach Bag Red |
+| carved_pumpkin | Head Beach Bag Yellow |
+| carved_pumpkin | Head Beach Ball |
+| carved_pumpkin | Head Beach Ball Gray |
+| carved_pumpkin | Head Beach Bucket |
+| carved_pumpkin | Head Beach Towels Dolphin |
+| carved_pumpkin | Head Beach Towels Fish |
+| carved_pumpkin | Head Beach Towels Palm Tree |
+| carved_pumpkin | Head Beach Towels Shell |
+| carved_pumpkin | Head Beach Towels Sun |
+| carved_pumpkin | Head Beachside Resort |
+| carved_pumpkin | Head Beacon |
 | carved_pumpkin | Head Beagle |
 | carved_pumpkin | Head Beans |
 | carved_pumpkin | Head Beans Can Golden |
@@ -466,16 +606,20 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Bear Engineer |
 | carved_pumpkin | Head Bear Knight |
 | carved_pumpkin | Head Bear Pumpkin |
+| carved_pumpkin | Head Bear Statue |
 | carved_pumpkin | Head Beaver |
 | carved_pumpkin | Head Beaver Pilot |
+| carved_pumpkin | Head Bed |
 | carved_pumpkin | Head Bedrock |
 | carved_pumpkin | Head Bedrock Diamond Ore |
 | carved_pumpkin | Head Bee |
+| carved_pumpkin | Head Bee Action Figure |
 | carved_pumpkin | Head Bee Bandit |
 | carved_pumpkin | Head Bee Body |
 | carved_pumpkin | Head Bee Bread |
 | carved_pumpkin | Head Bee Grayed |
 | carved_pumpkin | Head Bee In Bush |
+| carved_pumpkin | Head Bee In Minecart |
 | carved_pumpkin | Head Bee King |
 | carved_pumpkin | Head Bee Lime |
 | carved_pumpkin | Head Bee Mushroom |
@@ -495,8 +639,21 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Beetroot Crops |
 | carved_pumpkin | Head Beetroot Sliced |
 | carved_pumpkin | Head Beetroot Soup |
+| carved_pumpkin | Head Bell |
 | carved_pumpkin | Head Bell Pepper |
 | carved_pumpkin | Head Bell Pepper Pizza |
+| carved_pumpkin | Head Bend To Left |
+| carved_pumpkin | Head Bending Priority Road Bottom To Left Type 1 |
+| carved_pumpkin | Head Bending Priority Road Bottom To Left Type 2 |
+| carved_pumpkin | Head Bending Priority Road Bottom To Left Type 3 |
+| carved_pumpkin | Head Bending Priority Road Bottom To Right Type 1 |
+| carved_pumpkin | Head Bending Priority Road Bottom To Right Type 2 |
+| carved_pumpkin | Head Bending Priority Road Bottom To Right Type 3 |
+| carved_pumpkin | Head Bending Priority Road Top To Left Type 1 |
+| carved_pumpkin | Head Bending Priority Road Top To Left Type 2 |
+| carved_pumpkin | Head Bending Priority Road Top To Right Type 1 |
+| carved_pumpkin | Head Bending Priority Road Top To Right Type 2 |
+| carved_pumpkin | Head Bendy Statue |
 | carved_pumpkin | Head Bengal Cat |
 | carved_pumpkin | Head Bento Box |
 | carved_pumpkin | Head Bento Box Blue |
@@ -518,14 +675,23 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Betty Crocker Confetti Frosting |
 | carved_pumpkin | Head Betty Crocker Lemon Frosting |
 | carved_pumpkin | Head Betty Crocker Strawberry Frosting |
+| carved_pumpkin | Head Beverage Cooler |
+| carved_pumpkin | Head Beware Of Crosswind China |
 | carved_pumpkin | Head Bibekthelegend |
+| carved_pumpkin | Head Bidybab Plushie |
 | carved_pumpkin | Head Big |
 | carved_pumpkin | Head Big Grin Pumpkin |
 | carved_pumpkin | Head Big Mac |
 | carved_pumpkin | Head Bilberry |
+| carved_pumpkin | Head Bing Bong Plushie Peak |
+| carved_pumpkin | Head Bingo Blue Dye |
 | carved_pumpkin | Head Bingus |
+| carved_pumpkin | Head Bioanalysis Artifact |
+| carved_pumpkin | Head Bioanalysis Ring |
+| carved_pumpkin | Head Bioanalysis Talisman |
 | carved_pumpkin | Head Bionic |
 | carved_pumpkin | Head Birch Bark |
+| carved_pumpkin | Head Birch Crate |
 | carved_pumpkin | Head Birch Leaves |
 | carved_pumpkin | Head Birch Leaves Orange |
 | carved_pumpkin | Head Birch Log |
@@ -542,6 +708,7 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Bird |
 | carved_pumpkin | Head Bird Pirate |
 | carved_pumpkin | Head Bird Samurai |
+| carved_pumpkin | Head Bird Scarecrow |
 | carved_pumpkin | Head Bird Scientist |
 | carved_pumpkin | Head Bird Skull |
 | carved_pumpkin | Head Birthday Cake |
@@ -570,9 +737,9 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Biscuits |
 | carved_pumpkin | Head Bite Late Night |
 | carved_pumpkin | Head Black Apple |
-| carved_pumpkin | Head Black Butterfly Wings |
 | carved_pumpkin | Head Black Cake |
 | carved_pumpkin | Head Black Cake Slice |
+| carved_pumpkin | Head Black Candle |
 | carved_pumpkin | Head Black Cat |
 | carved_pumpkin | Head Black Collared Ashen Wolf |
 | carved_pumpkin | Head Black Collared Black Wolf |
@@ -584,13 +751,20 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Black Collared Woods Wolf |
 | carved_pumpkin | Head Black Currant |
 | carved_pumpkin | Head Black Currants |
+| carved_pumpkin | Head Black Eye Runes |
 | carved_pumpkin | Head Black Flower |
 | carved_pumpkin | Head Black Forest Cake |
 | carved_pumpkin | Head Black Grape |
+| carved_pumpkin | Head Black Heart Bonnie Plushie |
+| carved_pumpkin | Head Black Hole |
 | carved_pumpkin | Head Black Hole Sheep |
 | carved_pumpkin | Head Black Ice Cream Sundae |
+| carved_pumpkin | Head Black Ice Dye |
+| carved_pumpkin | Head Black Ice Frostbear Plushie |
 | carved_pumpkin | Head Black Mushroom |
 | carved_pumpkin | Head Black Opal Dye |
+| carved_pumpkin | Head Black Padding |
+| carved_pumpkin | Head Black Pipe Cap |
 | carved_pumpkin | Head Black Pumpkin |
 | carved_pumpkin | Head Black Rabbit |
 | carved_pumpkin | Head Black Rose |
@@ -599,6 +773,8 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Black Sheep Baby |
 | carved_pumpkin | Head Black Stained Glass |
 | carved_pumpkin | Head Black Stitch |
+| carved_pumpkin | Head Black Telephone |
+| carved_pumpkin | Head Black Traffic Light Left Arrow On |
 | carved_pumpkin | Head Black Wolf |
 | carved_pumpkin | Head Black Wolf Angry |
 | carved_pumpkin | Head Black Wool |
@@ -611,15 +787,27 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Blackberry Lattice |
 | carved_pumpkin | Head Blackberry Leaf |
 | carved_pumpkin | Head Blackberry Muffin |
+| carved_pumpkin | Head Blacklight Bonnie Plushie |
+| carved_pumpkin | Head Blacklight Chica Plushie |
+| carved_pumpkin | Head Blacklight Foxy Plushie |
+| carved_pumpkin | Head Blacklight Freddy Plushie |
 | carved_pumpkin | Head Blackstone |
 | carved_pumpkin | Head Blackstone Bricks |
+| carved_pumpkin | Head Blackstone Skull |
+| carved_pumpkin | Head Blahaj Plushie |
 | carved_pumpkin | Head Blaidd |
 | carved_pumpkin | Head Blair Beer |
 | carved_pumpkin | Head Blast Fungus |
+| carved_pumpkin | Head Blast Furnace |
 | carved_pumpkin | Head Blastberry |
+| carved_pumpkin | Head Blaster |
+| carved_pumpkin | Head Blastoisinite |
 | carved_pumpkin | Head Blaze |
+| carved_pumpkin | Head Blaze Action Figure |
 | carved_pumpkin | Head Blaze Block |
+| carved_pumpkin | Head Blaze Powder |
 | carved_pumpkin | Head Blazewood |
+| carved_pumpkin | Head Blizzard In A Bottle |
 | carved_pumpkin | Head Block Blue |
 | carved_pumpkin | Head Block Green |
 | carved_pumpkin | Head Block Of Bamboo |
@@ -634,12 +822,17 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Block Of Tofu |
 | carved_pumpkin | Head Block Purple |
 | carved_pumpkin | Head Block Red |
+| carved_pumpkin | Head Block Ring |
 | carved_pumpkin | Head Block White |
 | carved_pumpkin | Head Block Yellow |
+| carved_pumpkin | Head Blocks |
 | carved_pumpkin | Head Blondie Brownie |
 | carved_pumpkin | Head Blood Donut |
+| carved_pumpkin | Head Blood Fishtank |
 | carved_pumpkin | Head Blood Flower |
+| carved_pumpkin | Head Blood God Sigil |
 | carved_pumpkin | Head Blood Hawk |
+| carved_pumpkin | Head Blood In Glass |
 | carved_pumpkin | Head Blood Lime |
 | carved_pumpkin | Head Blood Orange |
 | carved_pumpkin | Head Blood Orange Sliced |
@@ -647,12 +840,16 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Blood Vines |
 | carved_pumpkin | Head Bloody Bird |
 | carved_pumpkin | Head Bloody Gingerbread Man |
+| carved_pumpkin | Head Bloody Hand |
+| carved_pumpkin | Head Bloody Monitor |
 | carved_pumpkin | Head Bloody Pumpkin |
 | carved_pumpkin | Head Bloody Technoblade |
 | carved_pumpkin | Head Blooper |
 | carved_pumpkin | Head Blossom |
+| carved_pumpkin | Head Blossom Belt |
 | carved_pumpkin | Head Blossom Blue |
 | carved_pumpkin | Head Blossom Lime |
+| carved_pumpkin | Head Blossom Necklace |
 | carved_pumpkin | Head Blossom Orange |
 | carved_pumpkin | Head Blossom Purple |
 | carved_pumpkin | Head Blossom Red |
@@ -661,13 +858,16 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Blossoms |
 | carved_pumpkin | Head Blt Sandwich |
 | carved_pumpkin | Head Blue Amethyst |
+| carved_pumpkin | Head Blue Battery |
 | carved_pumpkin | Head Blue Berry |
 | carved_pumpkin | Head Blue Bird |
 | carved_pumpkin | Head Blue Block |
+| carved_pumpkin | Head Blue Boots |
+| carved_pumpkin | Head Blue Box |
 | carved_pumpkin | Head Blue Brick |
 | carved_pumpkin | Head Blue Bricks |
-| carved_pumpkin | Head Blue Butterfly Wings |
 | carved_pumpkin | Head Blue Cake |
+| carved_pumpkin | Head Blue Candle |
 | carved_pumpkin | Head Blue Candy |
 | carved_pumpkin | Head Blue Cat |
 | carved_pumpkin | Head Blue Cheese Goblin Omlette |
@@ -676,6 +876,8 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Blue Chocolate Cake Black |
 | carved_pumpkin | Head Blue Chocolate Cake Blue |
 | carved_pumpkin | Head Blue Chocolate Cupcake Blue |
+| carved_pumpkin | Head Blue Clock |
+| carved_pumpkin | Head Blue Coin |
 | carved_pumpkin | Head Blue Collared Ashen Wolf |
 | carved_pumpkin | Head Blue Collared Black Wolf |
 | carved_pumpkin | Head Blue Collared Chestnut Wolf |
@@ -684,17 +886,19 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Blue Collared Spotted Wolf |
 | carved_pumpkin | Head Blue Collared Stripped Wolf |
 | carved_pumpkin | Head Blue Collared Woods Wolf |
+| carved_pumpkin | Head Blue Core |
 | carved_pumpkin | Head Blue Corn |
 | carved_pumpkin | Head Blue Crystal Bee |
 | carved_pumpkin | Head Blue Cupcake |
 | carved_pumpkin | Head Blue Cupcake Black |
 | carved_pumpkin | Head Blue Cupcake Blue |
+| carved_pumpkin | Head Blue Dice |
 | carved_pumpkin | Head Blue Dog |
+| carved_pumpkin | Head Blue Egg |
 | carved_pumpkin | Head Blue Egg In Eggcup |
 | carved_pumpkin | Head Blue Fish |
 | carved_pumpkin | Head Blue Flower |
 | carved_pumpkin | Head Blue Fox |
-| carved_pumpkin | Head Blue Glazed Donut |
 | carved_pumpkin | Head Blue Glowstone |
 | carved_pumpkin | Head Blue Gummy Bear |
 | carved_pumpkin | Head Blue Hedgehog |
@@ -703,13 +907,18 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Blue Ice |
 | carved_pumpkin | Head Blue Jam |
 | carved_pumpkin | Head Blue Marshmallow |
+| carved_pumpkin | Head Blue Metro Sign Four Sided |
+| carved_pumpkin | Head Blue Monitor |
+| carved_pumpkin | Head Blue Moon |
 | carved_pumpkin | Head Blue Moon Ice Cream Scoop |
 | carved_pumpkin | Head Blue Mooshroom |
 | carved_pumpkin | Head Blue Mushroom |
 | carved_pumpkin | Head Blue Mushroom Texcture |
+| carved_pumpkin | Head Blue Orb |
 | carved_pumpkin | Head Blue Orchid |
 | carved_pumpkin | Head Blue Orchids |
 | carved_pumpkin | Head Blue Parrot |
+| carved_pumpkin | Head Blue Part |
 | carved_pumpkin | Head Blue Planks |
 | carved_pumpkin | Head Blue Pumpkin |
 | carved_pumpkin | Head Blue Raspberry |
@@ -722,12 +931,15 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Blue Stained Glass |
 | carved_pumpkin | Head Blue Stonebrick |
 | carved_pumpkin | Head Blue Team Block |
+| carved_pumpkin | Head Blue Telephone |
+| carved_pumpkin | Head Blue Tennis Ball |
 | carved_pumpkin | Head Blue Tortillas |
 | carved_pumpkin | Head Blue Vanilla Cake |
 | carved_pumpkin | Head Blue Vanilla Cake Black |
 | carved_pumpkin | Head Blue Vanilla Cake Blue |
 | carved_pumpkin | Head Blue Vanilla Cupcake Blue |
 | carved_pumpkin | Head Blue Waffles |
+| carved_pumpkin | Head Blue Whale Plushie |
 | carved_pumpkin | Head Blue Wool |
 | carved_pumpkin | Head Blueberry |
 | carved_pumpkin | Head Blueberry Bubble Tea |
@@ -745,6 +957,7 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Blueberry Shortcake |
 | carved_pumpkin | Head Blueberry Shortcake Blue |
 | carved_pumpkin | Head Bluejay |
+| carved_pumpkin | Head Bluertooth Ring |
 | carved_pumpkin | Head Bluestar |
 | carved_pumpkin | Head Bluestone Block |
 | carved_pumpkin | Head Bluestone Block Full |
@@ -758,40 +971,72 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Bob |
 | carved_pumpkin | Head Boba Bubble Tea |
 | carved_pumpkin | Head Boba Fett |
+| carved_pumpkin | Head Boba Fett Plushie |
+| carved_pumpkin | Head Bogged Action Figure |
 | carved_pumpkin | Head Boiled Blue Egg In Eggcup |
 | carved_pumpkin | Head Boiled Brown Egg In Eggcup |
 | carved_pumpkin | Head Boiled Egg |
 | carved_pumpkin | Head Boiled Egg In Eggcup |
+| carved_pumpkin | Head Bomb |
 | carved_pumpkin | Head Bomb Flower |
+| carved_pumpkin | Head Bombchu |
 | carved_pumpkin | Head Bomu Bomu No Mi |
+| carved_pumpkin | Head Bone |
 | carved_pumpkin | Head Bone Block |
 | carved_pumpkin | Head Bone Block Sideways |
+| carved_pumpkin | Head Bone Die |
+| carved_pumpkin | Head Bone Dye |
 | carved_pumpkin | Head Bone Piranha Plant |
 | carved_pumpkin | Head Bone Piranha Plant Facing Up |
 | carved_pumpkin | Head Bonk Atomic Punch |
 | carved_pumpkin | Head Bonnie Bites |
+| carved_pumpkin | Head Bonnie Desk Toy Body |
+| carved_pumpkin | Head Bonnie Desk Toy Head |
+| carved_pumpkin | Head Bonnie Mask |
+| carved_pumpkin | Head Bonnie Poster |
 | carved_pumpkin | Head Bonsai Wood Log |
+| carved_pumpkin | Head Boober Plushie |
+| carved_pumpkin | Head Book |
+| carved_pumpkin | Head Book And Quill |
+| carved_pumpkin | Head Book Gem |
+| carved_pumpkin | Head Book Left Page |
+| carved_pumpkin | Head Book Right Page |
+| carved_pumpkin | Head Books |
+| carved_pumpkin | Head Books Anatomy |
+| carved_pumpkin | Head Books Gray |
+| carved_pumpkin | Head Books Inquisitor |
+| carved_pumpkin | Head Bookshelf |
+| carved_pumpkin | Head Bookshelf With Hole |
 | carved_pumpkin | Head Boomerang Flower |
+| carved_pumpkin | Head Boots Of Swiftness |
 | carved_pumpkin | Head Border Block |
 | carved_pumpkin | Head Border Wall |
+| carved_pumpkin | Head Boris Plushie |
 | carved_pumpkin | Head Borneo Elephant |
 | carved_pumpkin | Head Borscht |
 | carved_pumpkin | Head Bossk |
 | carved_pumpkin | Head Boston Cream Pie |
+| carved_pumpkin | Head Bottle |
+| carved_pumpkin | Head Bottle Cap |
 | carved_pumpkin | Head Bottle Of Butterbeer |
 | carved_pumpkin | Head Bottle Of Champagne |
+| carved_pumpkin | Head Bottle Of Entity |
 | carved_pumpkin | Head Bottle Of Honey |
 | carved_pumpkin | Head Bottle Of Tequila |
+| carved_pumpkin | Head Bottle Of Void |
 | carved_pumpkin | Head Bottle Of Water |
 | carved_pumpkin | Head Bottle Of Whiskey |
 | carved_pumpkin | Head Bottle Of Wine |
 | carved_pumpkin | Head Bottles |
 | carved_pumpkin | Head Bottles Of Wine |
 | carved_pumpkin | Head Boulder |
+| carved_pumpkin | Head Boulder Toy Bonnie Plushie |
 | carved_pumpkin | Head Bouquet |
 | carved_pumpkin | Head Bowl Christmas Edition Salad |
 | carved_pumpkin | Head Bowl Of Cereal |
+| carved_pumpkin | Head Bowl Of Eucalyptus Bath Salt |
 | carved_pumpkin | Head Bowl Of Hummus |
+| carved_pumpkin | Head Bowl Of Lavender Bath Salt |
 | carved_pumpkin | Head Bowl Of Lemon Soup |
 | carved_pumpkin | Head Bowl Of Noodles |
 | carved_pumpkin | Head Bowl Of Pancake Batter |
@@ -807,14 +1052,22 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Bowl Of Takoyaki |
 | carved_pumpkin | Head Bowl Of Tomato And Radish |
 | carved_pumpkin | Head Bowl With Soup |
+| carved_pumpkin | Head Box |
 | carved_pumpkin | Head Box Of Chocolate Closed |
 | carved_pumpkin | Head Box Of Chocolate Open |
+| carved_pumpkin | Head Boxed Gamecube Purple |
+| carved_pumpkin | Head Boxed Gamecube Silver |
+| carved_pumpkin | Head Boxed Kirby Amiibo |
+| carved_pumpkin | Head Boxed Mario Amiibo |
+| carved_pumpkin | Head Boy In Bed |
+| carved_pumpkin | Head Boy In Spawner |
 | carved_pumpkin | Head Boykisser |
 | carved_pumpkin | Head Brachs Candy Corn |
 | carved_pumpkin | Head Brachs Mellowcreme Pumpkins |
 | carved_pumpkin | Head Brain |
 | carved_pumpkin | Head Brain Coral |
 | carved_pumpkin | Head Brain Coral Dead |
+| carved_pumpkin | Head Brain In A Jar |
 | carved_pumpkin | Head Brain On A Plate |
 | carved_pumpkin | Head Bran Muffin |
 | carved_pumpkin | Head Bread |
@@ -836,19 +1089,34 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Bread With Sunglasses |
 | carved_pumpkin | Head Breadfruit |
 | carved_pumpkin | Head Breakfast Meal |
+| carved_pumpkin | Head Breeze Action Figure |
 | carved_pumpkin | Head Brian Griffin |
 | carved_pumpkin | Head Brick |
 | carved_pumpkin | Head Brick Block |
 | carved_pumpkin | Head Brick Block Smooth |
 | carved_pumpkin | Head Brick Bordure |
+| carved_pumpkin | Head Brick Eye |
+| carved_pumpkin | Head Brick Red Dye |
 | carved_pumpkin | Head Bricks |
+| carved_pumpkin | Head Bricks Plushie |
+| carved_pumpkin | Head Bricks With Graffiti |
+| carved_pumpkin | Head Bridge Sign Korean |
+| carved_pumpkin | Head Brittle Powder |
 | carved_pumpkin | Head Broccoli |
+| carved_pumpkin | Head Broiler Baby Plushie |
 | carved_pumpkin | Head Broken Blue Egg |
 | carved_pumpkin | Head Broken Brown Egg |
 | carved_pumpkin | Head Broken Egg |
+| carved_pumpkin | Head Broken Heart Grayscale |
 | carved_pumpkin | Head Bronze Block |
+| carved_pumpkin | Head Bronze Bowl |
+| carved_pumpkin | Head Bronze Coil |
+| carved_pumpkin | Head Bronze Ship Engine |
+| carved_pumpkin | Head Bronze Ship Helm |
+| carved_pumpkin | Head Bronze Ship Hull |
+| carved_pumpkin | Head Bronze Statue |
 | carved_pumpkin | Head Brown Axolotl |
-| carved_pumpkin | Head Brown Butterfly Wings |
+| carved_pumpkin | Head Brown Candle |
 | carved_pumpkin | Head Brown Collared Ashen Wolf |
 | carved_pumpkin | Head Brown Collared Black Wolf |
 | carved_pumpkin | Head Brown Collared Chestnut Wolf |
@@ -859,6 +1127,7 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Brown Collared Woods Wolf |
 | carved_pumpkin | Head Brown Cow |
 | carved_pumpkin | Head Brown Doge |
+| carved_pumpkin | Head Brown Egg |
 | carved_pumpkin | Head Brown Egg In Eggcup |
 | carved_pumpkin | Head Brown Mooshroom |
 | carved_pumpkin | Head Brown Mushroom |
@@ -890,8 +1159,60 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Bubblegum Yellow |
 | carved_pumpkin | Head Bubbly Pop Soda Can |
 | carved_pumpkin | Head Buccaneer Bounty |
+| carved_pumpkin | Head Bucharest Mirror |
+| carved_pumpkin | Head Bucket |
+| carved_pumpkin | Head Bucket Of Dye Aquamarine |
+| carved_pumpkin | Head Bucket Of Dye Archfiend |
+| carved_pumpkin | Head Bucket Of Dye Bingo Blue |
+| carved_pumpkin | Head Bucket Of Dye Bone |
+| carved_pumpkin | Head Bucket Of Dye Brick Red |
+| carved_pumpkin | Head Bucket Of Dye Byzantium |
+| carved_pumpkin | Head Bucket Of Dye Carmine |
+| carved_pumpkin | Head Bucket Of Dye Celadon |
+| carved_pumpkin | Head Bucket Of Dye Celeste |
+| carved_pumpkin | Head Bucket Of Dye Chocolate |
+| carved_pumpkin | Head Bucket Of Dye Copper |
+| carved_pumpkin | Head Bucket Of Dye Cyclamen |
+| carved_pumpkin | Head Bucket Of Dye Dark Purple |
+| carved_pumpkin | Head Bucket Of Dye Dung |
+| carved_pumpkin | Head Bucket Of Dye Emerald |
+| carved_pumpkin | Head Bucket Of Dye Empty |
+| carved_pumpkin | Head Bucket Of Dye Flame |
+| carved_pumpkin | Head Bucket Of Dye Fossil |
+| carved_pumpkin | Head Bucket Of Dye Frostbitten |
+| carved_pumpkin | Head Bucket Of Dye Holly |
+| carved_pumpkin | Head Bucket Of Dye Iceberg |
+| carved_pumpkin | Head Bucket Of Dye Jade |
+| carved_pumpkin | Head Bucket Of Dye Livid |
+| carved_pumpkin | Head Bucket Of Dye Lucky |
+| carved_pumpkin | Head Bucket Of Dye Mango |
+| carved_pumpkin | Head Bucket Of Dye Matcha |
+| carved_pumpkin | Head Bucket Of Dye Midnight |
+| carved_pumpkin | Head Bucket Of Dye Mocha |
+| carved_pumpkin | Head Bucket Of Dye Mythological |
+| carved_pumpkin | Head Bucket Of Dye Nadeshiko |
+| carved_pumpkin | Head Bucket Of Dye Necron |
+| carved_pumpkin | Head Bucket Of Dye Nyanza |
+| carved_pumpkin | Head Bucket Of Dye Pearlescent |
+| carved_pumpkin | Head Bucket Of Dye Pelt |
+| carved_pumpkin | Head Bucket Of Dye Periwinkle |
+| carved_pumpkin | Head Bucket Of Dye Portal |
+| carved_pumpkin | Head Bucket Of Dye Pure Black |
+| carved_pumpkin | Head Bucket Of Dye Pure Blue |
+| carved_pumpkin | Head Bucket Of Dye Pure White |
+| carved_pumpkin | Head Bucket Of Dye Pure Yellow |
+| carved_pumpkin | Head Bucket Of Dye Rose |
+| carved_pumpkin | Head Bucket Of Dye Sangria |
+| carved_pumpkin | Head Bucket Of Dye Secret |
+| carved_pumpkin | Head Bucket Of Dye Tentacle |
+| carved_pumpkin | Head Bucket Of Dye Treasure |
+| carved_pumpkin | Head Bucket Of Dye Warden |
+| carved_pumpkin | Head Bucket Of Dye Wild Strawberry |
+| carved_pumpkin | Head Bucket Of Honey |
 | carved_pumpkin | Head Bucket Of Milk With Berries |
+| carved_pumpkin | Head Bucket Of Powdered Snow |
 | carved_pumpkin | Head Bucket Of Slop |
+| carved_pumpkin | Head Bucket Of Tropical Fish |
 | carved_pumpkin | Head Buckeye |
 | carved_pumpkin | Head Bud Light |
 | carved_pumpkin | Head Budding Amethyst |
@@ -899,6 +1220,7 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Buddy Fruits Apple Sauce Pouch |
 | carved_pumpkin | Head Budgie Blue |
 | carved_pumpkin | Head Buffalo Ranch Pringles |
+| carved_pumpkin | Head Bug Book |
 | carved_pumpkin | Head Builder Bear |
 | carved_pumpkin | Head Builder Bee |
 | carved_pumpkin | Head Bull |
@@ -1246,6 +1568,162 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Cherry Log Rounded |
 | carved_pumpkin | Head Cherry Milkshake |
 | carved_pumpkin | Head Cherry Muffin |
+| carved_pumpkin | Head Cherry Plank |
+| carved_pumpkin | Head Cherry Plank 0 |
+| carved_pumpkin | Head Cherry Plank 1 |
+| carved_pumpkin | Head Cherry Plank 10 |
+| carved_pumpkin | Head Cherry Plank 100 |
+| carved_pumpkin | Head Cherry Plank 11 |
+| carved_pumpkin | Head Cherry Plank 12 |
+| carved_pumpkin | Head Cherry Plank 13 |
+| carved_pumpkin | Head Cherry Plank 14 |
+| carved_pumpkin | Head Cherry Plank 15 |
+| carved_pumpkin | Head Cherry Plank 16 |
+| carved_pumpkin | Head Cherry Plank 17 |
+| carved_pumpkin | Head Cherry Plank 18 |
+| carved_pumpkin | Head Cherry Plank 19 |
+| carved_pumpkin | Head Cherry Plank 2 |
+| carved_pumpkin | Head Cherry Plank 20 |
+| carved_pumpkin | Head Cherry Plank 21 |
+| carved_pumpkin | Head Cherry Plank 22 |
+| carved_pumpkin | Head Cherry Plank 23 |
+| carved_pumpkin | Head Cherry Plank 24 |
+| carved_pumpkin | Head Cherry Plank 25 |
+| carved_pumpkin | Head Cherry Plank 26 |
+| carved_pumpkin | Head Cherry Plank 27 |
+| carved_pumpkin | Head Cherry Plank 28 |
+| carved_pumpkin | Head Cherry Plank 29 |
+| carved_pumpkin | Head Cherry Plank 3 |
+| carved_pumpkin | Head Cherry Plank 30 |
+| carved_pumpkin | Head Cherry Plank 31 |
+| carved_pumpkin | Head Cherry Plank 4 |
+| carved_pumpkin | Head Cherry Plank 5 |
+| carved_pumpkin | Head Cherry Plank 6 |
+| carved_pumpkin | Head Cherry Plank 7 |
+| carved_pumpkin | Head Cherry Plank 8 |
+| carved_pumpkin | Head Cherry Plank 9 |
+| carved_pumpkin | Head Cherry Plank A |
+| carved_pumpkin | Head Cherry Plank Alpha |
+| carved_pumpkin | Head Cherry Plank Ampersand |
+| carved_pumpkin | Head Cherry Plank Apostrophe |
+| carved_pumpkin | Head Cherry Plank Aquarius |
+| carved_pumpkin | Head Cherry Plank Aries |
+| carved_pumpkin | Head Cherry Plank Arrow Backward |
+| carved_pumpkin | Head Cherry Plank Arrow Backward Ii |
+| carved_pumpkin | Head Cherry Plank Arrow Down |
+| carved_pumpkin | Head Cherry Plank Arrow Forward |
+| carved_pumpkin | Head Cherry Plank Arrow Forward Ii |
+| carved_pumpkin | Head Cherry Plank Arrow Left |
+| carved_pumpkin | Head Cherry Plank Arrow Left Down |
+| carved_pumpkin | Head Cherry Plank Arrow Left Up |
+| carved_pumpkin | Head Cherry Plank Arrow Right |
+| carved_pumpkin | Head Cherry Plank Arrow Right Down |
+| carved_pumpkin | Head Cherry Plank Arrow Right Up |
+| carved_pumpkin | Head Cherry Plank Arrow Up |
+| carved_pumpkin | Head Cherry Plank B |
+| carved_pumpkin | Head Cherry Plank Backslash |
+| carved_pumpkin | Head Cherry Plank C |
+| carved_pumpkin | Head Cherry Plank Cancer |
+| carved_pumpkin | Head Cherry Plank Capricorn |
+| carved_pumpkin | Head Cherry Plank Checkmark |
+| carved_pumpkin | Head Cherry Plank Colon |
+| carved_pumpkin | Head Cherry Plank Comma |
+| carved_pumpkin | Head Cherry Plank Curly Bracket Closed |
+| carved_pumpkin | Head Cherry Plank Curly Bracket Open |
+| carved_pumpkin | Head Cherry Plank D |
+| carved_pumpkin | Head Cherry Plank Degree |
+| carved_pumpkin | Head Cherry Plank Dollar |
+| carved_pumpkin | Head Cherry Plank E |
+| carved_pumpkin | Head Cherry Plank Ellipses |
+| carved_pumpkin | Head Cherry Plank Equals |
+| carved_pumpkin | Head Cherry Plank Euro |
+| carved_pumpkin | Head Cherry Plank Exclamation Mark |
+| carved_pumpkin | Head Cherry Plank F |
+| carved_pumpkin | Head Cherry Plank Female |
+| carved_pumpkin | Head Cherry Plank Font Base |
+| carved_pumpkin | Head Cherry Plank G |
+| carved_pumpkin | Head Cherry Plank Gemini |
+| carved_pumpkin | Head Cherry Plank H |
+| carved_pumpkin | Head Cherry Plank Heart |
+| carved_pumpkin | Head Cherry Plank I |
+| carved_pumpkin | Head Cherry Plank J |
+| carved_pumpkin | Head Cherry Plank K |
+| carved_pumpkin | Head Cherry Plank L |
+| carved_pumpkin | Head Cherry Plank Lambda |
+| carved_pumpkin | Head Cherry Plank Leo |
+| carved_pumpkin | Head Cherry Plank Libra |
+| carved_pumpkin | Head Cherry Plank M |
+| carved_pumpkin | Head Cherry Plank Male |
+| carved_pumpkin | Head Cherry Plank Minus |
+| carved_pumpkin | Head Cherry Plank N |
+| carved_pumpkin | Head Cherry Plank Note |
+| carved_pumpkin | Head Cherry Plank O |
+| carved_pumpkin | Head Cherry Plank Octothorpe |
+| carved_pumpkin | Head Cherry Plank Omega |
+| carved_pumpkin | Head Cherry Plank P |
+| carved_pumpkin | Head Cherry Plank Percent Sign |
+| carved_pumpkin | Head Cherry Plank Period |
+| carved_pumpkin | Head Cherry Plank Pi |
+| carved_pumpkin | Head Cherry Plank Pisces |
+| carved_pumpkin | Head Cherry Plank Plus |
+| carved_pumpkin | Head Cherry Plank Pound |
+| carved_pumpkin | Head Cherry Plank Q |
+| carved_pumpkin | Head Cherry Plank Question Mark |
+| carved_pumpkin | Head Cherry Plank Quote |
+| carved_pumpkin | Head Cherry Plank R |
+| carved_pumpkin | Head Cherry Plank Refresh |
+| carved_pumpkin | Head Cherry Plank Reverse Exclamation Mark |
+| carved_pumpkin | Head Cherry Plank Reverse Question Mark |
+| carved_pumpkin | Head Cherry Plank Round Bracket Closed |
+| carved_pumpkin | Head Cherry Plank Round Bracket Open |
+| carved_pumpkin | Head Cherry Plank S |
+| carved_pumpkin | Head Cherry Plank Sagittarius |
+| carved_pumpkin | Head Cherry Plank Scorpio |
+| carved_pumpkin | Head Cherry Plank Semicolon |
+| carved_pumpkin | Head Cherry Plank Settings |
+| carved_pumpkin | Head Cherry Plank Sigma |
+| carved_pumpkin | Head Cherry Plank Slash |
+| carved_pumpkin | Head Cherry Plank Square Bracket Closed |
+| carved_pumpkin | Head Cherry Plank Square Bracket Open |
+| carved_pumpkin | Head Cherry Plank Standard Galactic Alphabet A |
+| carved_pumpkin | Head Cherry Plank Standard Galactic Alphabet B |
+| carved_pumpkin | Head Cherry Plank Standard Galactic Alphabet C |
+| carved_pumpkin | Head Cherry Plank Standard Galactic Alphabet D |
+| carved_pumpkin | Head Cherry Plank Standard Galactic Alphabet E |
+| carved_pumpkin | Head Cherry Plank Standard Galactic Alphabet F |
+| carved_pumpkin | Head Cherry Plank Standard Galactic Alphabet G |
+| carved_pumpkin | Head Cherry Plank Standard Galactic Alphabet H |
+| carved_pumpkin | Head Cherry Plank Standard Galactic Alphabet I |
+| carved_pumpkin | Head Cherry Plank Standard Galactic Alphabet J |
+| carved_pumpkin | Head Cherry Plank Standard Galactic Alphabet K |
+| carved_pumpkin | Head Cherry Plank Standard Galactic Alphabet L |
+| carved_pumpkin | Head Cherry Plank Standard Galactic Alphabet M |
+| carved_pumpkin | Head Cherry Plank Standard Galactic Alphabet N |
+| carved_pumpkin | Head Cherry Plank Standard Galactic Alphabet O |
+| carved_pumpkin | Head Cherry Plank Standard Galactic Alphabet P |
+| carved_pumpkin | Head Cherry Plank Standard Galactic Alphabet Q |
+| carved_pumpkin | Head Cherry Plank Standard Galactic Alphabet R |
+| carved_pumpkin | Head Cherry Plank Standard Galactic Alphabet S |
+| carved_pumpkin | Head Cherry Plank Standard Galactic Alphabet T |
+| carved_pumpkin | Head Cherry Plank Standard Galactic Alphabet U |
+| carved_pumpkin | Head Cherry Plank Standard Galactic Alphabet V |
+| carved_pumpkin | Head Cherry Plank Standard Galactic Alphabet W |
+| carved_pumpkin | Head Cherry Plank Standard Galactic Alphabet X |
+| carved_pumpkin | Head Cherry Plank Standard Galactic Alphabet Y |
+| carved_pumpkin | Head Cherry Plank Standard Galactic Alphabet Z |
+| carved_pumpkin | Head Cherry Plank T |
+| carved_pumpkin | Head Cherry Plank Taurus |
+| carved_pumpkin | Head Cherry Plank Terminal Icon |
+| carved_pumpkin | Head Cherry Plank Timer |
+| carved_pumpkin | Head Cherry Plank U |
+| carved_pumpkin | Head Cherry Plank Underscore |
+| carved_pumpkin | Head Cherry Plank V |
+| carved_pumpkin | Head Cherry Plank Virgo |
+| carved_pumpkin | Head Cherry Plank W |
+| carved_pumpkin | Head Cherry Plank X |
+| carved_pumpkin | Head Cherry Plank Y |
+| carved_pumpkin | Head Cherry Plank Yen |
+| carved_pumpkin | Head Cherry Plank Z |
 | carved_pumpkin | Head Cherry Planks |
 | carved_pumpkin | Head Cherry Slushie |
 | carved_pumpkin | Head Cherry Wood |
@@ -1310,8 +1788,157 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Chiseled Polished Blackstone |
 | carved_pumpkin | Head Chiseled Quartz |
 | carved_pumpkin | Head Chiseled Red Sandstone |
+| carved_pumpkin | Head Chiseled Red Sandstone 0 |
+| carved_pumpkin | Head Chiseled Red Sandstone 1 |
+| carved_pumpkin | Head Chiseled Red Sandstone 2 |
+| carved_pumpkin | Head Chiseled Red Sandstone 3 |
+| carved_pumpkin | Head Chiseled Red Sandstone 4 |
+| carved_pumpkin | Head Chiseled Red Sandstone 5 |
+| carved_pumpkin | Head Chiseled Red Sandstone 6 |
+| carved_pumpkin | Head Chiseled Red Sandstone 7 |
+| carved_pumpkin | Head Chiseled Red Sandstone 8 |
+| carved_pumpkin | Head Chiseled Red Sandstone 9 |
+| carved_pumpkin | Head Chiseled Red Sandstone A |
+| carved_pumpkin | Head Chiseled Red Sandstone Ampersand |
+| carved_pumpkin | Head Chiseled Red Sandstone Apostrophe |
+| carved_pumpkin | Head Chiseled Red Sandstone Arrow Facing Down |
+| carved_pumpkin | Head Chiseled Red Sandstone Arrow Facing Down Left |
+| carved_pumpkin | Head Chiseled Red Sandstone Arrow Facing Down Right |
+| carved_pumpkin | Head Chiseled Red Sandstone Arrow Facing Up Left |
+| carved_pumpkin | Head Chiseled Red Sandstone Arrow Facing Up Right |
+| carved_pumpkin | Head Chiseled Red Sandstone Arrow Up |
+| carved_pumpkin | Head Chiseled Red Sandstone Asterisk |
+| carved_pumpkin | Head Chiseled Red Sandstone B |
+| carved_pumpkin | Head Chiseled Red Sandstone Backslash |
+| carved_pumpkin | Head Chiseled Red Sandstone Blank |
+| carved_pumpkin | Head Chiseled Red Sandstone C |
+| carved_pumpkin | Head Chiseled Red Sandstone Caret |
+| carved_pumpkin | Head Chiseled Red Sandstone Cent |
+| carved_pumpkin | Head Chiseled Red Sandstone Colon |
+| carved_pumpkin | Head Chiseled Red Sandstone D |
+| carved_pumpkin | Head Chiseled Red Sandstone Division |
+| carved_pumpkin | Head Chiseled Red Sandstone Dollar |
+| carved_pumpkin | Head Chiseled Red Sandstone Dot |
+| carved_pumpkin | Head Chiseled Red Sandstone Double Quotations |
+| carved_pumpkin | Head Chiseled Red Sandstone E |
+| carved_pumpkin | Head Chiseled Red Sandstone Ellipsis |
+| carved_pumpkin | Head Chiseled Red Sandstone Euro |
+| carved_pumpkin | Head Chiseled Red Sandstone Exclamation Point |
+| carved_pumpkin | Head Chiseled Red Sandstone F |
+| carved_pumpkin | Head Chiseled Red Sandstone G |
+| carved_pumpkin | Head Chiseled Red Sandstone Grave |
+| carved_pumpkin | Head Chiseled Red Sandstone Greater Than |
+| carved_pumpkin | Head Chiseled Red Sandstone H |
+| carved_pumpkin | Head Chiseled Red Sandstone Hashtag |
+| carved_pumpkin | Head Chiseled Red Sandstone I |
+| carved_pumpkin | Head Chiseled Red Sandstone J |
+| carved_pumpkin | Head Chiseled Red Sandstone K |
+| carved_pumpkin | Head Chiseled Red Sandstone L |
+| carved_pumpkin | Head Chiseled Red Sandstone Left Arrow |
+| carved_pumpkin | Head Chiseled Red Sandstone Left Bracket |
+| carved_pumpkin | Head Chiseled Red Sandstone Left Curly Bracket |
+| carved_pumpkin | Head Chiseled Red Sandstone Less Than |
+| carved_pumpkin | Head Chiseled Red Sandstone M |
+| carved_pumpkin | Head Chiseled Red Sandstone N |
+| carved_pumpkin | Head Chiseled Red Sandstone O |
+| carved_pumpkin | Head Chiseled Red Sandstone P |
+| carved_pumpkin | Head Chiseled Red Sandstone Plus |
+| carved_pumpkin | Head Chiseled Red Sandstone Pound |
+| carved_pumpkin | Head Chiseled Red Sandstone Q |
+| carved_pumpkin | Head Chiseled Red Sandstone Question Mark |
+| carved_pumpkin | Head Chiseled Red Sandstone R |
+| carved_pumpkin | Head Chiseled Red Sandstone Right Arrow |
+| carved_pumpkin | Head Chiseled Red Sandstone Right Bracket |
+| carved_pumpkin | Head Chiseled Red Sandstone Right Curly Bracket |
+| carved_pumpkin | Head Chiseled Red Sandstone S |
+| carved_pumpkin | Head Chiseled Red Sandstone Slash |
+| carved_pumpkin | Head Chiseled Red Sandstone T |
+| carved_pumpkin | Head Chiseled Red Sandstone U |
+| carved_pumpkin | Head Chiseled Red Sandstone Underscore |
+| carved_pumpkin | Head Chiseled Red Sandstone V |
+| carved_pumpkin | Head Chiseled Red Sandstone Vertical Bar |
+| carved_pumpkin | Head Chiseled Red Sandstone W |
+| carved_pumpkin | Head Chiseled Red Sandstone X |
+| carved_pumpkin | Head Chiseled Red Sandstone Y |
+| carved_pumpkin | Head Chiseled Red Sandstone Yen |
+| carved_pumpkin | Head Chiseled Red Sandstone Z |
 | carved_pumpkin | Head Chiseled Resin Bricks |
 | carved_pumpkin | Head Chiseled Sandstone |
+| carved_pumpkin | Head Chiseled Sandstone 0 |
+| carved_pumpkin | Head Chiseled Sandstone 1 |
+| carved_pumpkin | Head Chiseled Sandstone 2 |
+| carved_pumpkin | Head Chiseled Sandstone 3 |
+| carved_pumpkin | Head Chiseled Sandstone 4 |
+| carved_pumpkin | Head Chiseled Sandstone 5 |
+| carved_pumpkin | Head Chiseled Sandstone 6 |
+| carved_pumpkin | Head Chiseled Sandstone 7 |
+| carved_pumpkin | Head Chiseled Sandstone 8 |
+| carved_pumpkin | Head Chiseled Sandstone 9 |
+| carved_pumpkin | Head Chiseled Sandstone A |
+| carved_pumpkin | Head Chiseled Sandstone Ampersand |
+| carved_pumpkin | Head Chiseled Sandstone Apostrophe |
+| carved_pumpkin | Head Chiseled Sandstone Arrow Facing Down |
+| carved_pumpkin | Head Chiseled Sandstone Arrow Facing Down Left |
+| carved_pumpkin | Head Chiseled Sandstone Arrow Facing Down Right |
+| carved_pumpkin | Head Chiseled Sandstone Arrow Facing Left |
+| carved_pumpkin | Head Chiseled Sandstone Arrow Facing Right |
+| carved_pumpkin | Head Chiseled Sandstone Arrow Facing Upwards |
+| carved_pumpkin | Head Chiseled Sandstone Arrow Facing Upwards Left |
+| carved_pumpkin | Head Chiseled Sandstone Arrow Facing Upwards Right |
+| carved_pumpkin | Head Chiseled Sandstone Asterisk |
+| carved_pumpkin | Head Chiseled Sandstone B |
+| carved_pumpkin | Head Chiseled Sandstone Backslash |
+| carved_pumpkin | Head Chiseled Sandstone Blank |
+| carved_pumpkin | Head Chiseled Sandstone C |
+| carved_pumpkin | Head Chiseled Sandstone Caret |
+| carved_pumpkin | Head Chiseled Sandstone Cent |
+| carved_pumpkin | Head Chiseled Sandstone Colon |
+| carved_pumpkin | Head Chiseled Sandstone Comma |
+| carved_pumpkin | Head Chiseled Sandstone Curly Bracket Left |
+| carved_pumpkin | Head Chiseled Sandstone D |
+| carved_pumpkin | Head Chiseled Sandstone Division |
+| carved_pumpkin | Head Chiseled Sandstone Dollar |
+| carved_pumpkin | Head Chiseled Sandstone Dot |
+| carved_pumpkin | Head Chiseled Sandstone E |
+| carved_pumpkin | Head Chiseled Sandstone Ellipsis |
+| carved_pumpkin | Head Chiseled Sandstone Equal |
+| carved_pumpkin | Head Chiseled Sandstone Euro |
+| carved_pumpkin | Head Chiseled Sandstone F |
+| carved_pumpkin | Head Chiseled Sandstone G |
+| carved_pumpkin | Head Chiseled Sandstone Grave |
+| carved_pumpkin | Head Chiseled Sandstone Greater Than |
+| carved_pumpkin | Head Chiseled Sandstone H |
+| carved_pumpkin | Head Chiseled Sandstone I |
+| carved_pumpkin | Head Chiseled Sandstone J |
+| carved_pumpkin | Head Chiseled Sandstone K |
+| carved_pumpkin | Head Chiseled Sandstone L |
+| carved_pumpkin | Head Chiseled Sandstone Left Bracket |
+| carved_pumpkin | Head Chiseled Sandstone Less Than |
+| carved_pumpkin | Head Chiseled Sandstone M |
+| carved_pumpkin | Head Chiseled Sandstone N |
+| carved_pumpkin | Head Chiseled Sandstone O |
+| carved_pumpkin | Head Chiseled Sandstone Octothorpe |
+| carved_pumpkin | Head Chiseled Sandstone P |
+| carved_pumpkin | Head Chiseled Sandstone Percent |
+| carved_pumpkin | Head Chiseled Sandstone Plus |
+| carved_pumpkin | Head Chiseled Sandstone Pound |
+| carved_pumpkin | Head Chiseled Sandstone Q |
+| carved_pumpkin | Head Chiseled Sandstone Question Mark |
+| carved_pumpkin | Head Chiseled Sandstone Quotation Mark |
+| carved_pumpkin | Head Chiseled Sandstone R |
+| carved_pumpkin | Head Chiseled Sandstone Right Bracket |
+| carved_pumpkin | Head Chiseled Sandstone S |
+| carved_pumpkin | Head Chiseled Sandstone Semicolon |
+| carved_pumpkin | Head Chiseled Sandstone Slash |
+| carved_pumpkin | Head Chiseled Sandstone T |
+| carved_pumpkin | Head Chiseled Sandstone U |
+| carved_pumpkin | Head Chiseled Sandstone V |
+| carved_pumpkin | Head Chiseled Sandstone Vertical Bar |
+| carved_pumpkin | Head Chiseled Sandstone W |
+| carved_pumpkin | Head Chiseled Sandstone X |
+| carved_pumpkin | Head Chiseled Sandstone Y |
+| carved_pumpkin | Head Chiseled Sandstone Yen |
+| carved_pumpkin | Head Chiseled Sandstone Z |
 | carved_pumpkin | Head Chiseled Stone |
 | carved_pumpkin | Head Chiseled Stone Brick |
 | carved_pumpkin | Head Chiseled Stone Bricks |
@@ -1370,7 +1997,6 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Chocolate Frappe |
 | carved_pumpkin | Head Chocolate Frog Box |
 | carved_pumpkin | Head Chocolate Furby |
-| carved_pumpkin | Head Chocolate Glazed Donut |
 | carved_pumpkin | Head Chocolate Heart |
 | carved_pumpkin | Head Chocolate Heart Unwrapped |
 | carved_pumpkin | Head Chocolate Ice Cream Scoop |
@@ -1749,7 +2375,6 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Cut Sandstone |
 | carved_pumpkin | Head Cute Bee |
 | carved_pumpkin | Head Cute Bread |
-| carved_pumpkin | Head Cyan Butterfly Wings |
 | carved_pumpkin | Head Cyan Collared Ashen Wolf |
 | carved_pumpkin | Head Cyan Collared Black Wolf |
 | carved_pumpkin | Head Cyan Collared Chestnut Wolf |
@@ -2584,7 +3209,6 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Gravity Crystal |
 | carved_pumpkin | Head Gray Bear |
 | carved_pumpkin | Head Gray Brick |
-| carved_pumpkin | Head Gray Butterfly Wings |
 | carved_pumpkin | Head Gray Collared Ashen Wolf |
 | carved_pumpkin | Head Gray Collared Black Wolf |
 | carved_pumpkin | Head Gray Collared Chestnut Wolf |
@@ -2609,7 +3233,6 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Green Bean Bundle |
 | carved_pumpkin | Head Green Block |
 | carved_pumpkin | Head Green Brick |
-| carved_pumpkin | Head Green Butterfly Wings |
 | carved_pumpkin | Head Green Coconut |
 | carved_pumpkin | Head Green Collared Ashen Wolf |
 | carved_pumpkin | Head Green Collared Black Wolf |
@@ -2654,6 +3277,347 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Gryphon |
 | carved_pumpkin | Head Guava |
 | carved_pumpkin | Head Guava Sliced |
+| carved_pumpkin | Head Gui Black Blue 01 |
+| carved_pumpkin | Head Gui Black Blue 02 |
+| carved_pumpkin | Head Gui Black Blue 03 |
+| carved_pumpkin | Head Gui Black Blue 04 |
+| carved_pumpkin | Head Gui Black Blue 05 |
+| carved_pumpkin | Head Gui Black Blue 06 |
+| carved_pumpkin | Head Gui Black Blue 07 |
+| carved_pumpkin | Head Gui Black Blue 08 |
+| carved_pumpkin | Head Gui Black Blue 09 |
+| carved_pumpkin | Head Gui Black Blue 10 |
+| carved_pumpkin | Head Gui Black Blue 11 |
+| carved_pumpkin | Head Gui Black Blue 12 |
+| carved_pumpkin | Head Gui Black Blue 13 |
+| carved_pumpkin | Head Gui Black Blue 14 |
+| carved_pumpkin | Head Gui Black Blue 15 |
+| carved_pumpkin | Head Gui Black Blue 16 |
+| carved_pumpkin | Head Gui Black Blue 17 |
+| carved_pumpkin | Head Gui Black Blue 18 |
+| carved_pumpkin | Head Gui Black Blue 19 |
+| carved_pumpkin | Head Gui Black Blue 20 |
+| carved_pumpkin | Head Gui Black Blue 21 |
+| carved_pumpkin | Head Gui Black Blue 22 |
+| carved_pumpkin | Head Gui Black Blue 23 |
+| carved_pumpkin | Head Gui Black Blue 24 |
+| carved_pumpkin | Head Gui Black Blue 25 |
+| carved_pumpkin | Head Gui Black Blue 26 |
+| carved_pumpkin | Head Gui Black Blue 27 |
+| carved_pumpkin | Head Gui Black Blue 28 |
+| carved_pumpkin | Head Gui Black Blue 29 |
+| carved_pumpkin | Head Gui Black Blue 30 |
+| carved_pumpkin | Head Gui Black Blue 31 |
+| carved_pumpkin | Head Gui Black Green 01 |
+| carved_pumpkin | Head Gui Black Green 02 |
+| carved_pumpkin | Head Gui Black Green 03 |
+| carved_pumpkin | Head Gui Black Green 04 |
+| carved_pumpkin | Head Gui Black Green 05 |
+| carved_pumpkin | Head Gui Black Green 06 |
+| carved_pumpkin | Head Gui Black Green 07 |
+| carved_pumpkin | Head Gui Black Green 08 |
+| carved_pumpkin | Head Gui Black Green 09 |
+| carved_pumpkin | Head Gui Black Green 10 |
+| carved_pumpkin | Head Gui Black Green 11 |
+| carved_pumpkin | Head Gui Black Green 12 |
+| carved_pumpkin | Head Gui Black Green 13 |
+| carved_pumpkin | Head Gui Black Green 14 |
+| carved_pumpkin | Head Gui Black Green 15 |
+| carved_pumpkin | Head Gui Black Green 16 |
+| carved_pumpkin | Head Gui Black Green 17 |
+| carved_pumpkin | Head Gui Black Green 18 |
+| carved_pumpkin | Head Gui Black Green 19 |
+| carved_pumpkin | Head Gui Black Green 20 |
+| carved_pumpkin | Head Gui Black Green 21 |
+| carved_pumpkin | Head Gui Black Green 22 |
+| carved_pumpkin | Head Gui Black Green 23 |
+| carved_pumpkin | Head Gui Black Green 24 |
+| carved_pumpkin | Head Gui Black Green 25 |
+| carved_pumpkin | Head Gui Black Green 26 |
+| carved_pumpkin | Head Gui Black Green 27 |
+| carved_pumpkin | Head Gui Black Green 28 |
+| carved_pumpkin | Head Gui Black Green 29 |
+| carved_pumpkin | Head Gui Black Green 30 |
+| carved_pumpkin | Head Gui Black Green 31 |
+| carved_pumpkin | Head Gui Black Orange 01 |
+| carved_pumpkin | Head Gui Black Orange 02 |
+| carved_pumpkin | Head Gui Black Orange 03 |
+| carved_pumpkin | Head Gui Black Orange 04 |
+| carved_pumpkin | Head Gui Black Orange 05 |
+| carved_pumpkin | Head Gui Black Orange 06 |
+| carved_pumpkin | Head Gui Black Orange 07 |
+| carved_pumpkin | Head Gui Black Orange 08 |
+| carved_pumpkin | Head Gui Black Orange 09 |
+| carved_pumpkin | Head Gui Black Orange 10 |
+| carved_pumpkin | Head Gui Black Orange 11 |
+| carved_pumpkin | Head Gui Black Orange 12 |
+| carved_pumpkin | Head Gui Black Orange 13 |
+| carved_pumpkin | Head Gui Black Orange 14 |
+| carved_pumpkin | Head Gui Black Orange 15 |
+| carved_pumpkin | Head Gui Black Orange 16 |
+| carved_pumpkin | Head Gui Black Orange 17 |
+| carved_pumpkin | Head Gui Black Orange 18 |
+| carved_pumpkin | Head Gui Black Orange 19 |
+| carved_pumpkin | Head Gui Black Orange 20 |
+| carved_pumpkin | Head Gui Black Orange 21 |
+| carved_pumpkin | Head Gui Black Orange 22 |
+| carved_pumpkin | Head Gui Black Orange 23 |
+| carved_pumpkin | Head Gui Black Orange 24 |
+| carved_pumpkin | Head Gui Black Orange 25 |
+| carved_pumpkin | Head Gui Black Orange 26 |
+| carved_pumpkin | Head Gui Black Orange 27 |
+| carved_pumpkin | Head Gui Black Orange 28 |
+| carved_pumpkin | Head Gui Black Orange 29 |
+| carved_pumpkin | Head Gui Black Orange 30 |
+| carved_pumpkin | Head Gui Black Orange 31 |
+| carved_pumpkin | Head Gui Black Red 01 |
+| carved_pumpkin | Head Gui Black Red 02 |
+| carved_pumpkin | Head Gui Black Red 03 |
+| carved_pumpkin | Head Gui Black Red 04 |
+| carved_pumpkin | Head Gui Black Red 05 |
+| carved_pumpkin | Head Gui Black Red 06 |
+| carved_pumpkin | Head Gui Black Red 07 |
+| carved_pumpkin | Head Gui Black Red 08 |
+| carved_pumpkin | Head Gui Black Red 09 |
+| carved_pumpkin | Head Gui Black Red 10 |
+| carved_pumpkin | Head Gui Black Red 11 |
+| carved_pumpkin | Head Gui Black Red 12 |
+| carved_pumpkin | Head Gui Black Red 13 |
+| carved_pumpkin | Head Gui Black Red 14 |
+| carved_pumpkin | Head Gui Black Red 15 |
+| carved_pumpkin | Head Gui Black Red 16 |
+| carved_pumpkin | Head Gui Black Red 17 |
+| carved_pumpkin | Head Gui Black Red 18 |
+| carved_pumpkin | Head Gui Black Red 19 |
+| carved_pumpkin | Head Gui Black Red 20 |
+| carved_pumpkin | Head Gui Black Red 21 |
+| carved_pumpkin | Head Gui Black Red 22 |
+| carved_pumpkin | Head Gui Black Red 23 |
+| carved_pumpkin | Head Gui Black Red 24 |
+| carved_pumpkin | Head Gui Black Red 25 |
+| carved_pumpkin | Head Gui Black Red 26 |
+| carved_pumpkin | Head Gui Black Red 27 |
+| carved_pumpkin | Head Gui Black Red 28 |
+| carved_pumpkin | Head Gui Black Red 29 |
+| carved_pumpkin | Head Gui Black Red 30 |
+| carved_pumpkin | Head Gui Black Red 31 |
+| carved_pumpkin | Head Gui Black White 01 |
+| carved_pumpkin | Head Gui Black White 02 |
+| carved_pumpkin | Head Gui Black White 03 |
+| carved_pumpkin | Head Gui Black White 04 |
+| carved_pumpkin | Head Gui Black White 05 |
+| carved_pumpkin | Head Gui Black White 06 |
+| carved_pumpkin | Head Gui Black White 07 |
+| carved_pumpkin | Head Gui Black White 08 |
+| carved_pumpkin | Head Gui Black White 09 |
+| carved_pumpkin | Head Gui Black White 10 |
+| carved_pumpkin | Head Gui Black White 11 |
+| carved_pumpkin | Head Gui Black White 12 |
+| carved_pumpkin | Head Gui Black White 13 |
+| carved_pumpkin | Head Gui Black White 14 |
+| carved_pumpkin | Head Gui Black White 15 |
+| carved_pumpkin | Head Gui Black White 16 |
+| carved_pumpkin | Head Gui Black White 17 |
+| carved_pumpkin | Head Gui Black White 18 |
+| carved_pumpkin | Head Gui Black White 19 |
+| carved_pumpkin | Head Gui Black White 20 |
+| carved_pumpkin | Head Gui Black White 21 |
+| carved_pumpkin | Head Gui Black White 22 |
+| carved_pumpkin | Head Gui Black White 23 |
+| carved_pumpkin | Head Gui Black White 24 |
+| carved_pumpkin | Head Gui Black White 25 |
+| carved_pumpkin | Head Gui Black White 26 |
+| carved_pumpkin | Head Gui Black White 27 |
+| carved_pumpkin | Head Gui Black White 28 |
+| carved_pumpkin | Head Gui Black White 29 |
+| carved_pumpkin | Head Gui Black White 30 |
+| carved_pumpkin | Head Gui Black White 31 |
+| carved_pumpkin | Head Gui Blue Black 01 |
+| carved_pumpkin | Head Gui Blue Black 02 |
+| carved_pumpkin | Head Gui Blue Black 03 |
+| carved_pumpkin | Head Gui Blue Black 04 |
+| carved_pumpkin | Head Gui Blue Black 05 |
+| carved_pumpkin | Head Gui Blue Black 06 |
+| carved_pumpkin | Head Gui Blue Black 07 |
+| carved_pumpkin | Head Gui Blue Black 08 |
+| carved_pumpkin | Head Gui Blue Black 09 |
+| carved_pumpkin | Head Gui Blue Black 10 |
+| carved_pumpkin | Head Gui Blue Black 11 |
+| carved_pumpkin | Head Gui Blue Black 12 |
+| carved_pumpkin | Head Gui Blue Black 13 |
+| carved_pumpkin | Head Gui Blue Black 14 |
+| carved_pumpkin | Head Gui Blue Black 15 |
+| carved_pumpkin | Head Gui Blue Black 16 |
+| carved_pumpkin | Head Gui Blue Black 17 |
+| carved_pumpkin | Head Gui Blue Black 18 |
+| carved_pumpkin | Head Gui Blue Black 19 |
+| carved_pumpkin | Head Gui Blue Black 20 |
+| carved_pumpkin | Head Gui Blue Black 21 |
+| carved_pumpkin | Head Gui Blue Black 22 |
+| carved_pumpkin | Head Gui Blue Black 23 |
+| carved_pumpkin | Head Gui Blue Black 24 |
+| carved_pumpkin | Head Gui Blue Black 25 |
+| carved_pumpkin | Head Gui Blue Black 26 |
+| carved_pumpkin | Head Gui Blue Black 27 |
+| carved_pumpkin | Head Gui Blue Black 28 |
+| carved_pumpkin | Head Gui Blue Black 29 |
+| carved_pumpkin | Head Gui Blue Black 30 |
+| carved_pumpkin | Head Gui Blue Black 31 |
+| carved_pumpkin | Head Gui Blue White 01 |
+| carved_pumpkin | Head Gui Blue White 02 |
+| carved_pumpkin | Head Gui Blue White 03 |
+| carved_pumpkin | Head Gui Blue White 04 |
+| carved_pumpkin | Head Gui Blue White 05 |
+| carved_pumpkin | Head Gui Blue White 06 |
+| carved_pumpkin | Head Gui Blue White 07 |
+| carved_pumpkin | Head Gui Blue White 08 |
+| carved_pumpkin | Head Gui Blue White 09 |
+| carved_pumpkin | Head Gui Blue White 10 |
+| carved_pumpkin | Head Gui Blue White 11 |
+| carved_pumpkin | Head Gui Blue White 12 |
+| carved_pumpkin | Head Gui Blue White 13 |
+| carved_pumpkin | Head Gui Blue White 14 |
+| carved_pumpkin | Head Gui Blue White 15 |
+| carved_pumpkin | Head Gui Blue White 16 |
+| carved_pumpkin | Head Gui Blue White 17 |
+| carved_pumpkin | Head Gui Blue White 18 |
+| carved_pumpkin | Head Gui Blue White 19 |
+| carved_pumpkin | Head Gui Blue White 20 |
+| carved_pumpkin | Head Gui Blue White 21 |
+| carved_pumpkin | Head Gui Blue White 22 |
+| carved_pumpkin | Head Gui Blue White 23 |
+| carved_pumpkin | Head Gui Blue White 24 |
+| carved_pumpkin | Head Gui Blue White 25 |
+| carved_pumpkin | Head Gui Blue White 26 |
+| carved_pumpkin | Head Gui Blue White 27 |
+| carved_pumpkin | Head Gui Blue White 28 |
+| carved_pumpkin | Head Gui Blue White 29 |
+| carved_pumpkin | Head Gui Blue White 30 |
+| carved_pumpkin | Head Gui Blue White 31 |
+| carved_pumpkin | Head Gui Green Black 01 |
+| carved_pumpkin | Head Gui Green Black 02 |
+| carved_pumpkin | Head Gui Green Black 03 |
+| carved_pumpkin | Head Gui Green Black 04 |
+| carved_pumpkin | Head Gui Green Black 05 |
+| carved_pumpkin | Head Gui Green Black 06 |
+| carved_pumpkin | Head Gui Green Black 07 |
+| carved_pumpkin | Head Gui Green Black 08 |
+| carved_pumpkin | Head Gui Green Black 09 |
+| carved_pumpkin | Head Gui Green Black 10 |
+| carved_pumpkin | Head Gui Green Black 11 |
+| carved_pumpkin | Head Gui Green Black 12 |
+| carved_pumpkin | Head Gui Green Black 13 |
+| carved_pumpkin | Head Gui Green Black 14 |
+| carved_pumpkin | Head Gui Green Black 15 |
+| carved_pumpkin | Head Gui Green Black 16 |
+| carved_pumpkin | Head Gui Green Black 17 |
+| carved_pumpkin | Head Gui Green Black 18 |
+| carved_pumpkin | Head Gui Green Black 19 |
+| carved_pumpkin | Head Gui Green Black 20 |
+| carved_pumpkin | Head Gui Green Black 21 |
+| carved_pumpkin | Head Gui Green Black 22 |
+| carved_pumpkin | Head Gui Green Black 23 |
+| carved_pumpkin | Head Gui Green Black 24 |
+| carved_pumpkin | Head Gui Green Black 25 |
+| carved_pumpkin | Head Gui Green Black 26 |
+| carved_pumpkin | Head Gui Green Black 27 |
+| carved_pumpkin | Head Gui Green Black 28 |
+| carved_pumpkin | Head Gui Green Black 29 |
+| carved_pumpkin | Head Gui Green Black 30 |
+| carved_pumpkin | Head Gui Green Black 31 |
+| carved_pumpkin | Head Gui Orange Black 01 |
+| carved_pumpkin | Head Gui Orange Black 02 |
+| carved_pumpkin | Head Gui Orange Black 03 |
+| carved_pumpkin | Head Gui Orange Black 04 |
+| carved_pumpkin | Head Gui Orange Black 05 |
+| carved_pumpkin | Head Gui Orange Black 06 |
+| carved_pumpkin | Head Gui Orange Black 07 |
+| carved_pumpkin | Head Gui Orange Black 08 |
+| carved_pumpkin | Head Gui Orange Black 09 |
+| carved_pumpkin | Head Gui Orange Black 10 |
+| carved_pumpkin | Head Gui Orange Black 11 |
+| carved_pumpkin | Head Gui Orange Black 12 |
+| carved_pumpkin | Head Gui Orange Black 13 |
+| carved_pumpkin | Head Gui Orange Black 14 |
+| carved_pumpkin | Head Gui Orange Black 15 |
+| carved_pumpkin | Head Gui Orange Black 16 |
+| carved_pumpkin | Head Gui Orange Black 17 |
+| carved_pumpkin | Head Gui Orange Black 18 |
+| carved_pumpkin | Head Gui Orange Black 19 |
+| carved_pumpkin | Head Gui Orange Black 20 |
+| carved_pumpkin | Head Gui Orange Black 21 |
+| carved_pumpkin | Head Gui Orange Black 22 |
+| carved_pumpkin | Head Gui Orange Black 23 |
+| carved_pumpkin | Head Gui Orange Black 24 |
+| carved_pumpkin | Head Gui Orange Black 25 |
+| carved_pumpkin | Head Gui Orange Black 26 |
+| carved_pumpkin | Head Gui Orange Black 27 |
+| carved_pumpkin | Head Gui Orange Black 28 |
+| carved_pumpkin | Head Gui Orange Black 29 |
+| carved_pumpkin | Head Gui Orange Black 30 |
+| carved_pumpkin | Head Gui Orange Black 31 |
+| carved_pumpkin | Head Gui Orange White 01 |
+| carved_pumpkin | Head Gui Orange White 02 |
+| carved_pumpkin | Head Gui Orange White 03 |
+| carved_pumpkin | Head Gui Orange White 04 |
+| carved_pumpkin | Head Gui Orange White 05 |
+| carved_pumpkin | Head Gui Orange White 06 |
+| carved_pumpkin | Head Gui Orange White 07 |
+| carved_pumpkin | Head Gui Orange White 08 |
+| carved_pumpkin | Head Gui Orange White 09 |
+| carved_pumpkin | Head Gui Orange White 10 |
+| carved_pumpkin | Head Gui Orange White 11 |
+| carved_pumpkin | Head Gui Orange White 12 |
+| carved_pumpkin | Head Gui Orange White 13 |
+| carved_pumpkin | Head Gui Orange White 14 |
+| carved_pumpkin | Head Gui Orange White 15 |
+| carved_pumpkin | Head Gui Orange White 16 |
+| carved_pumpkin | Head Gui Orange White 17 |
+| carved_pumpkin | Head Gui Orange White 18 |
+| carved_pumpkin | Head Gui Orange White 19 |
+| carved_pumpkin | Head Gui Orange White 20 |
+| carved_pumpkin | Head Gui Orange White 21 |
+| carved_pumpkin | Head Gui Orange White 22 |
+| carved_pumpkin | Head Gui Orange White 23 |
+| carved_pumpkin | Head Gui Orange White 24 |
+| carved_pumpkin | Head Gui Orange White 25 |
+| carved_pumpkin | Head Gui Orange White 26 |
+| carved_pumpkin | Head Gui Orange White 27 |
+| carved_pumpkin | Head Gui Orange White 28 |
+| carved_pumpkin | Head Gui Orange White 29 |
+| carved_pumpkin | Head Gui Orange White 30 |
+| carved_pumpkin | Head Gui Orange White 31 |
+| carved_pumpkin | Head Gui Red Black 01 |
+| carved_pumpkin | Head Gui Red Black 02 |
+| carved_pumpkin | Head Gui Red Black 03 |
+| carved_pumpkin | Head Gui Red Black 04 |
+| carved_pumpkin | Head Gui Red Black 05 |
+| carved_pumpkin | Head Gui Red Black 06 |
+| carved_pumpkin | Head Gui Red Black 07 |
+| carved_pumpkin | Head Gui Red Black 08 |
+| carved_pumpkin | Head Gui Red Black 09 |
+| carved_pumpkin | Head Gui Red Black 10 |
+| carved_pumpkin | Head Gui Red Black 11 |
+| carved_pumpkin | Head Gui Red Black 12 |
+| carved_pumpkin | Head Gui Red Black 13 |
+| carved_pumpkin | Head Gui Red Black 14 |
+| carved_pumpkin | Head Gui Red Black 15 |
+| carved_pumpkin | Head Gui Red Black 16 |
+| carved_pumpkin | Head Gui Red Black 17 |
+| carved_pumpkin | Head Gui Red Black 18 |
+| carved_pumpkin | Head Gui Red Black 19 |
+| carved_pumpkin | Head Gui Red Black 20 |
+| carved_pumpkin | Head Gui Red Black 21 |
+| carved_pumpkin | Head Gui Red Black 22 |
+| carved_pumpkin | Head Gui Red Black 23 |
+| carved_pumpkin | Head Gui Red Black 24 |
+| carved_pumpkin | Head Gui Red Black 25 |
+| carved_pumpkin | Head Gui Red Black 26 |
+| carved_pumpkin | Head Gui Red Black 27 |
+| carved_pumpkin | Head Gui Red Black 28 |
+| carved_pumpkin | Head Gui Red Black 29 |
+| carved_pumpkin | Head Gui Red Black 30 |
+| carved_pumpkin | Head Gui Red Black 31 |
 | carved_pumpkin | Head Guinea Pig |
 | carved_pumpkin | Head Gummy Fruit |
 | carved_pumpkin | Head Habanero Chili |
@@ -2928,7 +3892,6 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Lemon Tree |
 | carved_pumpkin | Head Leopard |
 | carved_pumpkin | Head Lettuce |
-| carved_pumpkin | Head Light Blue Butterfly Wings |
 | carved_pumpkin | Head Light Blue Collared Ashen Wolf |
 | carved_pumpkin | Head Light Blue Collared Black Wolf |
 | carved_pumpkin | Head Light Blue Collared Chestnut Wolf |
@@ -2940,7 +3903,6 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Light Blue Rose |
 | carved_pumpkin | Head Light Blue Stained Glass |
 | carved_pumpkin | Head Light Blue Wool |
-| carved_pumpkin | Head Light Gray Butterfly Wings |
 | carved_pumpkin | Head Light Gray Collared Ashen Wolf |
 | carved_pumpkin | Head Light Gray Collared Black Wolf |
 | carved_pumpkin | Head Light Gray Collared Chestnut Wolf |
@@ -2966,7 +3928,6 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Lilies Of The Valley |
 | carved_pumpkin | Head Lily Pad |
 | carved_pumpkin | Head Lime |
-| carved_pumpkin | Head Lime Butterfly Wings |
 | carved_pumpkin | Head Lime Collared Ashen Wolf |
 | carved_pumpkin | Head Lime Collared Black Wolf |
 | carved_pumpkin | Head Lime Collared Chestnut Wolf |
@@ -3033,7 +3994,6 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Lynx |
 | carved_pumpkin | Head Macaw Light Blue |
 | carved_pumpkin | Head Mae Borowski |
-| carved_pumpkin | Head Magenta Butterfly Wings |
 | carved_pumpkin | Head Magenta Collared Ashen Wolf |
 | carved_pumpkin | Head Magenta Collared Black Wolf |
 | carved_pumpkin | Head Magenta Collared Chestnut Wolf |
@@ -3390,7 +4350,6 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Open Melon |
 | carved_pumpkin | Head Opened Melon |
 | carved_pumpkin | Head Orange |
-| carved_pumpkin | Head Orange Butterfly Wings |
 | carved_pumpkin | Head Orange Collared Ashen Wolf |
 | carved_pumpkin | Head Orange Collared Black Wolf |
 | carved_pumpkin | Head Orange Collared Chestnut Wolf |
@@ -3578,7 +4537,6 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Pink Bee |
 | carved_pumpkin | Head Pink Berry |
 | carved_pumpkin | Head Pink Brick |
-| carved_pumpkin | Head Pink Butterfly Wings |
 | carved_pumpkin | Head Pink Cat |
 | carved_pumpkin | Head Pink Collared Ashen Wolf |
 | carved_pumpkin | Head Pink Collared Black Wolf |
@@ -3759,7 +4717,6 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Puppy Bee |
 | carved_pumpkin | Head Purple Bee |
 | carved_pumpkin | Head Purple Block |
-| carved_pumpkin | Head Purple Butterfly Wings |
 | carved_pumpkin | Head Purple Cat |
 | carved_pumpkin | Head Purple Collared Ashen Wolf |
 | carved_pumpkin | Head Purple Collared Black Wolf |
@@ -3849,7 +4806,6 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Red Block |
 | carved_pumpkin | Head Red Blue Wood |
 | carved_pumpkin | Head Red Brick |
-| carved_pumpkin | Head Red Butterfly Wings |
 | carved_pumpkin | Head Red Cabbage |
 | carved_pumpkin | Head Red Chili |
 | carved_pumpkin | Head Red Collared Ashen Wolf |
@@ -4609,7 +5565,6 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Wet Sponge |
 | carved_pumpkin | Head Wheat |
 | carved_pumpkin | Head White Bush |
-| carved_pumpkin | Head White Butterfly Wings |
 | carved_pumpkin | Head White Cactus |
 | carved_pumpkin | Head White Collared Ashen Wolf |
 | carved_pumpkin | Head White Collared Black Wolf |
@@ -4716,7 +5671,6 @@ Item: **4737** total custom renames!
 | carved_pumpkin | Head Xnestorio |
 | carved_pumpkin | Head Yak |
 | carved_pumpkin | Head Yami Yami No Mi |
-| carved_pumpkin | Head Yellow Butterfly Wings |
 | carved_pumpkin | Head Yellow Collared Ashen Wolf |
 | carved_pumpkin | Head Yellow Collared Black Wolf |
 | carved_pumpkin | Head Yellow Collared Chestnut Wolf |
@@ -4762,7 +5716,7 @@ Item: **4737** total custom renames!
 
 ## Other
 <details>
-  <summary>Click to view 23 items in Other</summary>
+  <summary>Click to view 16 items in Other</summary>
 
 | ━━━━━━━━ Item ━━━━━━━━ | ━━━━━━━━ Rename ━━━━━━━━ |
 | :--- | :--- |
@@ -4781,19 +5735,7 @@ Item: **4737** total custom renames!
 | diamond_sword | Emerald Sword |
 | diamond_sword | Ruby Sword |
 | diamond_sword | Sapphire Sword |
-| firework_rocket | Aqua Firework Rocket |
-| firework_rocket | Black Firework Rocket |
-| firework_rocket | Blue Firework Rocket |
-| firework_rocket | Green Firework Rocket |
-| firework_rocket | Orange Firework Rocket |
-| firework_rocket | Pink Firework Rocket |
-| firework_rocket | Purple Firework Rocket |
-| firework_rocket | Yellow Firework Rocket |
+| glass_pane | Text A (Beta) |
 
 </details>
-
-
-
-
-
 
