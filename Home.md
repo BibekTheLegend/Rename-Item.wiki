@@ -14,10 +14,10 @@ Total Items: **14330**
 
 ## Navigation
 - [Heads](#heads)
-  - Player → [jump](#heads-player)
-  - Animals → [jump](#heads-animals)
-  - Monsters → [jump](#heads-monsters)
-  - Other → [jump](#heads-other)
+  - [Player](#heads-player)
+  - [Animals](#heads-animals)
+  - [Monsters](#heads-monsters)
+  - [Other](#heads-other)
 - [Golden Food](#golden-food)
 - [Pokeball](#pokeball)
 - [Firework](#firework)
@@ -26,13 +26,29 @@ Total Items: **14330**
 ---
 
 ## Heads
+<a id='heads'></a>
+
+<details>
+<summary>📁 View Heads (0 items)</summary>
+
+
+</details>
 
 ## Golden Food
+<a id='golden-food'></a>
 
-| Item | Rename |
-| :--- | :--- |
+<details>
+<summary>📂 View Golden Food (0 items)</summary>
+
+No items in this group.
+
+</details>
 
 ## Pokeball
+<a id='pokeball'></a>
+
+<details>
+<summary>📂 View Pokeball (50 items)</summary>
 
 | Item | Rename |
 | :--- | :--- |
@@ -87,7 +103,13 @@ Total Items: **14330**
 | ender_pearl | Pokeball Wing |
 | ender_pearl | Pokeball Yellow |
 
+</details>
+
 ## Firework
+<a id='firework'></a>
+
+<details>
+<summary>📂 View Firework (8 items)</summary>
 
 | Item | Rename |
 | :--- | :--- |
@@ -100,7 +122,13 @@ Total Items: **14330**
 | firework_rocket | Firework Rocket Purple |
 | firework_rocket | Firework Rocket Yellow |
 
+</details>
+
 ## Other
+<a id='other'></a>
+
+<details>
+<summary>📂 View Other (14272 items)</summary>
 
 | Item | Rename |
 | :--- | :--- |
@@ -14376,4 +14404,6 @@ Total Items: **14330**
 | rabbit_stew | Golden Rabbit Stew |
 | sweet_berries | Golden Sweet Berries |
 | tropical_fish | Golden Tropical Fish |
+
+</details>
 
