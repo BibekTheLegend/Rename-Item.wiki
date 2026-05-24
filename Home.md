@@ -7,13 +7,14 @@ When you rename an item in an anvil, the resource pack detects the exact name an
 
 ![Demo](https://i.postimg.cc/QtpxzRQY/Rename-Item-Demo.gif)
 
-`Total Items: 5772`
+`Total Items: 5918`
 
 ## Navigation
 - [Head](#head)
 - [Golden](#golden)
 - [Pokeball](#pokeball)
 - [Firework](#firework)
+- [Totem](#totem)
 - [Other](#other)
 
 ---
@@ -732,7 +733,7 @@ When you rename an item in an anvil, the resource pack detects the exact name an
 
 </details>
 <details style='margin-left: 20px; margin-bottom: 10px;'>
-<summary>Block (1307 items)</summary>
+<summary>Block (1329 items)</summary>
 
 <a id='head-block'></a>
 
@@ -2045,10 +2046,32 @@ When you rename an item in an anvil, the resource pack detects the exact name an
 | carved_pumpkin | Head Block Zanite Ore |
 | carved_pumpkin | Head Block Zinc Ore |
 | carved_pumpkin | Head Block Zircon Gem |
+| carved_pumpkin | Head Decoration Block Ring |
+| carved_pumpkin | Head Food Block Of Tofu |
+| carved_pumpkin | Head Food Cake Grass Block |
+| carved_pumpkin | Head Food Dwarven Os Block Bran |
+| carved_pumpkin | Head Plant Leaf Block |
+| carved_pumpkin | Head Plant Mushroom Block Yellow |
+| carved_pumpkin | Head Plant Nether Wart Block |
+| carved_pumpkin | Head Plant Solid Mushroom Block Black |
+| carved_pumpkin | Head Plant Solid Mushroom Block Blue |
+| carved_pumpkin | Head Plant Solid Mushroom Block Brown |
+| carved_pumpkin | Head Plant Solid Mushroom Block Cyan |
+| carved_pumpkin | Head Plant Solid Mushroom Block Gray |
+| carved_pumpkin | Head Plant Solid Mushroom Block Green |
+| carved_pumpkin | Head Plant Solid Mushroom Block Hot Pink |
+| carved_pumpkin | Head Plant Solid Mushroom Block Light Blue |
+| carved_pumpkin | Head Plant Solid Mushroom Block Lime |
+| carved_pumpkin | Head Plant Solid Mushroom Block Magenta |
+| carved_pumpkin | Head Plant Solid Mushroom Block Orange |
+| carved_pumpkin | Head Plant Solid Mushroom Block Pink |
+| carved_pumpkin | Head Plant Solid Mushroom Block Purple |
+| carved_pumpkin | Head Plant Solid Mushroom Block Red |
+| carved_pumpkin | Head Plant Solid Mushroom Block White |
 
 </details>
 <details style='margin-left: 20px; margin-bottom: 10px;'>
-<summary>Decoration (312 items)</summary>
+<summary>Decoration (311 items)</summary>
 
 <a id='head-decoration'></a>
 
@@ -2228,7 +2251,6 @@ When you rename an item in an anvil, the resource pack detects the exact name an
 | carved_pumpkin | Head Decoration Blaze Action Figure |
 | carved_pumpkin | Head Decoration Blaze Powder |
 | carved_pumpkin | Head Decoration Blizzard In A Bottle |
-| carved_pumpkin | Head Decoration Block Ring |
 | carved_pumpkin | Head Decoration Blocks |
 | carved_pumpkin | Head Decoration Blood Fishtank |
 | carved_pumpkin | Head Decoration Blood God Sigil |
@@ -2369,7 +2391,7 @@ When you rename an item in an anvil, the resource pack detects the exact name an
 
 </details>
 <details style='margin-left: 20px; margin-bottom: 10px;'>
-<summary>Food (892 items)</summary>
+<summary>Food (889 items)</summary>
 
 <a id='head-food'></a>
 
@@ -2522,7 +2544,6 @@ When you rename an item in an anvil, the resource pack detects the exact name an
 | carved_pumpkin | Head Food Blackberry Lattice |
 | carved_pumpkin | Head Food Blackberry Muffin |
 | carved_pumpkin | Head Food Blair Beer |
-| carved_pumpkin | Head Food Block Of Tofu |
 | carved_pumpkin | Head Food Blondie Brownie |
 | carved_pumpkin | Head Food Blood Donut |
 | carved_pumpkin | Head Food Blood Potion |
@@ -2683,7 +2704,6 @@ When you rename an item in an anvil, the resource pack detects the exact name an
 | carved_pumpkin | Head Food Cake Clock |
 | carved_pumpkin | Head Food Cake Cyan |
 | carved_pumpkin | Head Food Cake Frosting |
-| carved_pumpkin | Head Food Cake Grass Block |
 | carved_pumpkin | Head Food Cake Green |
 | carved_pumpkin | Head Food Cake Green Blue Candles |
 | carved_pumpkin | Head Food Cake Halloween |
@@ -3130,7 +3150,6 @@ When you rename an item in an anvil, the resource pack detects the exact name an
 | carved_pumpkin | Head Food Dumpling |
 | carved_pumpkin | Head Food Durian |
 | carved_pumpkin | Head Food Durr Burger |
-| carved_pumpkin | Head Food Dwarven Os Block Bran |
 | carved_pumpkin | Head Food Dwarven Os Gemstone Grahams |
 | carved_pumpkin | Head Food Dwarven Os Metallic Minis |
 | carved_pumpkin | Head Food Dwarven Os Ore Oats |
@@ -4630,7 +4649,7 @@ When you rename an item in an anvil, the resource pack detects the exact name an
 
 </details>
 <details style='margin-left: 20px; margin-bottom: 10px;'>
-<summary>Plant (1126 items)</summary>
+<summary>Plant (1108 items)</summary>
 
 <a id='head-plant'></a>
 
@@ -5189,7 +5208,6 @@ When you rename an item in an anvil, the resource pack detects the exact name an
 | carved_pumpkin | Head Plant Korok |
 | carved_pumpkin | Head Plant Lava Mushroom |
 | carved_pumpkin | Head Plant Lavafruit |
-| carved_pumpkin | Head Plant Leaf Block |
 | carved_pumpkin | Head Plant Leaf Litter |
 | carved_pumpkin | Head Plant Leaves |
 | carved_pumpkin | Head Plant Leaves With Golden Apple |
@@ -5277,7 +5295,6 @@ When you rename an item in an anvil, the resource pack detects the exact name an
 | carved_pumpkin | Head Plant Mung Bean Sprout |
 | carved_pumpkin | Head Plant Mushroom |
 | carved_pumpkin | Head Plant Mushroom Black |
-| carved_pumpkin | Head Plant Mushroom Block Yellow |
 | carved_pumpkin | Head Plant Mushroom Blue |
 | carved_pumpkin | Head Plant Mushroom Brown |
 | carved_pumpkin | Head Plant Mushroom Cap |
@@ -5335,7 +5352,6 @@ When you rename an item in an anvil, the resource pack detects the exact name an
 | carved_pumpkin | Head Plant Nekko B |
 | carved_pumpkin | Head Plant Nekko C |
 | carved_pumpkin | Head Plant Nether Wart |
-| carved_pumpkin | Head Plant Nether Wart Block |
 | carved_pumpkin | Head Plant Nether Wart Plant |
 | carved_pumpkin | Head Plant Netherfruit |
 | carved_pumpkin | Head Plant Nettle Mushroom Cap |
@@ -5616,21 +5632,6 @@ When you rename an item in an anvil, the resource pack detects the exact name an
 | carved_pumpkin | Head Plant Snowpea Eyes |
 | carved_pumpkin | Head Plant Snowpea Mouth |
 | carved_pumpkin | Head Plant Soggybud |
-| carved_pumpkin | Head Plant Solid Mushroom Block Black |
-| carved_pumpkin | Head Plant Solid Mushroom Block Blue |
-| carved_pumpkin | Head Plant Solid Mushroom Block Brown |
-| carved_pumpkin | Head Plant Solid Mushroom Block Cyan |
-| carved_pumpkin | Head Plant Solid Mushroom Block Gray |
-| carved_pumpkin | Head Plant Solid Mushroom Block Green |
-| carved_pumpkin | Head Plant Solid Mushroom Block Hot Pink |
-| carved_pumpkin | Head Plant Solid Mushroom Block Light Blue |
-| carved_pumpkin | Head Plant Solid Mushroom Block Lime |
-| carved_pumpkin | Head Plant Solid Mushroom Block Magenta |
-| carved_pumpkin | Head Plant Solid Mushroom Block Orange |
-| carved_pumpkin | Head Plant Solid Mushroom Block Pink |
-| carved_pumpkin | Head Plant Solid Mushroom Block Purple |
-| carved_pumpkin | Head Plant Solid Mushroom Block Red |
-| carved_pumpkin | Head Plant Solid Mushroom Block White |
 | carved_pumpkin | Head Plant Soul Fire Jack Olantern |
 | carved_pumpkin | Head Plant Soul Fire Pumpkin Black |
 | carved_pumpkin | Head Plant Soul Fire Pumpkin Red |
@@ -5866,10 +5867,12 @@ When you rename an item in an anvil, the resource pack detects the exact name an
 ## Firework
 
 <details>
-<summary>View Firework (6 items)</summary>
+<summary>View Firework (8 items)</summary>
 
 | Item | Rename |
 | :--- | :--- |
+| firework_rocket |  Firework Rocket Blue |
+| firework_rocket |  Firework Rocket Pink |
 | firework_rocket | Firework Rocket Aqua |
 | firework_rocket | Firework Rocket Black |
 | firework_rocket | Firework Rocket Green |
@@ -5879,11 +5882,230 @@ When you rename an item in an anvil, the resource pack detects the exact name an
 
 </details>
 
+<a id='totem'></a>
+## Totem
+
+<details>
+<summary>View Totem (146 items)</summary>
+
+- Click on an item to open the dropdown below!
+<details style='margin-left: 20px; margin-bottom: 10px;'>
+<summary>Heart (21 items)</summary>
+
+<a id='totem-heart'></a>
+
+| Item | Rename |
+| :--- | :--- |
+| totem_of_undying | Totem of Heart Frozen |
+| totem_of_undying | Totem of Heart Hardcore Aqua |
+| totem_of_undying | Totem of Heart Hardcore Black |
+| totem_of_undying | Totem of Heart Hardcore Blue |
+| totem_of_undying | Totem of Heart Hardcore Green |
+| totem_of_undying | Totem of Heart Hardcore Orange |
+| totem_of_undying | Totem of Heart Hardcore Pink |
+| totem_of_undying | Totem of Heart Hardcore Purple |
+| totem_of_undying | Totem of Heart Hardcore Red |
+| totem_of_undying | Totem of Heart Hardcore Yellow |
+| totem_of_undying | Totem of Heart Vehicle |
+| totem_of_undying | Totem of Smiple Heart Aqua |
+| totem_of_undying | Totem of Smiple Heart Black |
+| totem_of_undying | Totem of Smiple Heart Blue |
+| totem_of_undying | Totem of Smiple Heart Gray |
+| totem_of_undying | Totem of Smiple Heart Green |
+| totem_of_undying | Totem of Smiple Heart Orange |
+| totem_of_undying | Totem of Smiple Heart Pink |
+| totem_of_undying | Totem of Smiple Heart Purple |
+| totem_of_undying | Totem of Smiple Heart Red |
+| totem_of_undying | Totem of Smiple Heart Yellow |
+
+</details>
+<details style='margin-left: 20px; margin-bottom: 10px;'>
+<summary>Player (69 items)</summary>
+
+<a id='totem-player'></a>
+
+| Item | Rename |
+| :--- | :--- |
+| totem_of_undying | Totem of Player 0ufo |
+| totem_of_undying | Totem of Player Antvenom |
+| totem_of_undying | Totem of Player Aswdxyxzdm |
+| totem_of_undying | Totem of Player Bdoubleo100 |
+| totem_of_undying | Totem of Player Bibekthelegend |
+| totem_of_undying | Totem of Player Bioniclmao |
+| totem_of_undying | Totem of Player Boomerna |
+| totem_of_undying | Totem of Player Boosfer |
+| totem_of_undying | Totem of Player Brick2build2 |
+| totem_of_undying | Totem of Player Camman18yt |
+| totem_of_undying | Totem of Player Captainpuffy |
+| totem_of_undying | Totem of Player Captainsparklez |
+| totem_of_undying | Totem of Player Cellbit |
+| totem_of_undying | Totem of Player Cubfan135 |
+| totem_of_undying | Totem of Player Dantdm |
+| totem_of_undying | Totem of Player Demonjoe |
+| totem_of_undying | Totem of Player Docm77 |
+| totem_of_undying | Totem of Player Dream |
+| totem_of_undying | Totem of Player Etho |
+| totem_of_undying | Totem of Player Falsesymmetry |
+| totem_of_undying | Totem of Player Fundy |
+| totem_of_undying | Totem of Player Geminitay |
+| totem_of_undying | Totem of Player Georgenotfound |
+| totem_of_undying | Totem of Player Goodtimewithscar |
+| totem_of_undying | Totem of Player Grian |
+| totem_of_undying | Totem of Player Gronkh |
+| totem_of_undying | Totem of Player Hbomb94 |
+| totem_of_undying | Totem of Player Ienvixity |
+| totem_of_undying | Totem of Player Ijevin |
+| totem_of_undying | Totem of Player Impulsesv |
+| totem_of_undying | Totem of Player Iskall85 |
+| totem_of_undying | Totem of Player Its Dev |
+| totem_of_undying | Totem of Player Jschlatt |
+| totem_of_undying | Totem of Player Jushushu11 |
+| totem_of_undying | Totem of Player Keralis |
+| totem_of_undying | Totem of Player Lazarcodelazar |
+| totem_of_undying | Totem of Player Michaelmcchill |
+| totem_of_undying | Totem of Player Mrbeastgaming |
+| totem_of_undying | Totem of Player Mumbo |
+| totem_of_undying | Totem of Player Mysticat |
+| totem_of_undying | Totem of Player Nichachu |
+| totem_of_undying | Totem of Player Pearlescentmoon |
+| totem_of_undying | Totem of Player Ph1lza |
+| totem_of_undying | Totem of Player Piothepie |
+| totem_of_undying | Totem of Player Purpled |
+| totem_of_undying | Totem of Player Quackity |
+| totem_of_undying | Totem of Player Seapeekay |
+| totem_of_undying | Totem of Player Sigils |
+| totem_of_undying | Totem of Player Skipthetutorial |
+| totem_of_undying | Totem of Player Slimecicle |
+| totem_of_undying | Totem of Player Slogomans |
+| totem_of_undying | Totem of Player Ssundee |
+| totem_of_undying | Totem of Player Stressmonster101 |
+| totem_of_undying | Totem of Player Suchymigdau |
+| totem_of_undying | Totem of Player Superthestrafer |
+| totem_of_undying | Totem of Player Tango |
+| totem_of_undying | Totem of Player Technoblade |
+| totem_of_undying | Totem of Player Tinfoilchef |
+| totem_of_undying | Totem of Player Tojlyatti |
+| totem_of_undying | Totem of Player Tommyinnit |
+| totem_of_undying | Totem of Player Vareide |
+| totem_of_undying | Totem of Player Vintagebeef |
+| totem_of_undying | Totem of Player Vmario |
+| totem_of_undying | Totem of Player Wemmbu |
+| totem_of_undying | Totem of Player Xisuma |
+| totem_of_undying | Totem of Player Zedaph |
+| totem_of_undying | Totem of Player Zombiecleo |
+| totem_of_undying | Totem of Player Zudbud |
+| totem_of_undying | Totem of Player Zudoia |
+
+</details>
+<details style='margin-left: 20px; margin-bottom: 10px;'>
+<summary>AmongUs (9 items)</summary>
+
+<a id='totem-amongus'></a>
+
+| Item | Rename |
+| :--- | :--- |
+| totem_of_undying | Totem of AmongUs Aqua |
+| totem_of_undying | Totem of AmongUs Blue |
+| totem_of_undying | Totem of AmongUs Green |
+| totem_of_undying | Totem of AmongUs Orange |
+| totem_of_undying | Totem of AmongUs Pink |
+| totem_of_undying | Totem of AmongUs Purple |
+| totem_of_undying | Totem of AmongUs Red |
+| totem_of_undying | Totem of AmongUs White |
+| totem_of_undying | Totem of AmongUs Yellow |
+
+</details>
+<details style='margin-left: 20px; margin-bottom: 10px;'>
+<summary>Old (11 items)</summary>
+
+<a id='totem-old'></a>
+
+| Item | Rename |
+| :--- | :--- |
+| totem_of_undying | Totem of Old Alpha |
+| totem_of_undying | Totem of Old Blue |
+| totem_of_undying | Totem of Old Christmas |
+| totem_of_undying | Totem of Old Corrupt |
+| totem_of_undying | Totem of Old Enderman |
+| totem_of_undying | Totem of Old Evil |
+| totem_of_undying | Totem of Old Hat |
+| totem_of_undying | Totem of Old Purple |
+| totem_of_undying | Totem of Old Red Black |
+| totem_of_undying | Totem of Old Shok |
+| totem_of_undying | Totem of Old Suit |
+
+</details>
+<details style='margin-left: 20px; margin-bottom: 10px;'>
+<summary>Walibear (14 items)</summary>
+
+<a id='totem-walibear'></a>
+
+| Item | Rename |
+| :--- | :--- |
+| totem_of_undying | Totem of Walibear Aqua |
+| totem_of_undying | Totem of Walibear Blue |
+| totem_of_undying | Totem of Walibear Dark Aqua |
+| totem_of_undying | Totem of Walibear Dark Blue |
+| totem_of_undying | Totem of Walibear Dark Gray |
+| totem_of_undying | Totem of Walibear Dark Green |
+| totem_of_undying | Totem of Walibear Dark Purple |
+| totem_of_undying | Totem of Walibear Dark Red |
+| totem_of_undying | Totem of Walibear Gray |
+| totem_of_undying | Totem of Walibear Green |
+| totem_of_undying | Totem of Walibear Orange |
+| totem_of_undying | Totem of Walibear Pink |
+| totem_of_undying | Totem of Walibear Red |
+| totem_of_undying | Totem of Walibear Yellow |
+
+</details>
+<details style='margin-left: 20px; margin-bottom: 10px;'>
+<summary>Vanilla (8 items)</summary>
+
+<a id='totem-vanilla'></a>
+
+| Item | Rename |
+| :--- | :--- |
+| totem_of_undying | Totem of Vanilla Aqua |
+| totem_of_undying | Totem of Vanilla Black |
+| totem_of_undying | Totem of Vanilla Blue |
+| totem_of_undying | Totem of Vanilla Gray |
+| totem_of_undying | Totem of Vanilla Green |
+| totem_of_undying | Totem of Vanilla Orange |
+| totem_of_undying | Totem of Vanilla Purple |
+| totem_of_undying | Totem of Vanilla Red |
+
+</details>
+<details style='margin-left: 20px; margin-bottom: 10px;'>
+<summary>Other (14 items)</summary>
+
+<a id='totem-other'></a>
+
+| Item | Rename |
+| :--- | :--- |
+| totem_of_undying | Totem of Black White |
+| totem_of_undying | Totem of Chad |
+| totem_of_undying | Totem of Hacker |
+| totem_of_undying | Totem of Mini |
+| totem_of_undying | Totem of Plasma |
+| totem_of_undying | Totem of Pokemon Dragonite |
+| totem_of_undying | Totem of Pokemon Eevee |
+| totem_of_undying | Totem of Pokemon Lucario |
+| totem_of_undying | Totem of Pokemon Mudkip |
+| totem_of_undying | Totem of Pokemon Raichu |
+| totem_of_undying | Totem of Pokemon Umbreon |
+| totem_of_undying | Totem of Skeleton Wither |
+| totem_of_undying | Totem of Totem |
+| totem_of_undying | Totem of Troll |
+
+</details>
+
+</details>
+
 <a id='other'></a>
 ## Other
 
 <details>
-<summary>View Other (17 items)</summary>
+<summary>View Other (15 items)</summary>
 
 | Item | Rename |
 | :--- | :--- |
@@ -5902,8 +6124,6 @@ When you rename an item in an anvil, the resource pack detects the exact name an
 | diamond_sword | Emerald Sword |
 | diamond_sword | Ruby Sword |
 | diamond_sword | Sapphire Sword |
-| firework_rocket |  Firework Rocket Blue |
-| firework_rocket |  Firework Rocket Pink |
 
 </details>
 
